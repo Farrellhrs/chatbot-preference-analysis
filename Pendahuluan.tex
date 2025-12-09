@@ -1,0 +1,87 @@
+\chapter{Pendahuluan}
+
+\section{Latar Belakang}
+Di Indonesia, terdapat 139 juta pengguna aktif di media sosial pada tahun 2024, yang menjadikannya platform utama untuk interaksi sosial antar bisnis dan \textit{customer}\cite{datareportal2024indonesia}. Namun, tantangan utama sistem respons otomatis (seperti \textit{chatbot}) dalam platform interaksi tersebut adalah ketidakmampuan sistem untuk memahami konteks emosional pengguna, sehingga respons yang diberikan seringkali generik dan kurang relevan \cite{el2020towards}. Teori \textit{affect-as-information} juga menyatakan bahwa emosi dan suasana hati berperan sebagai petunjuk heuristik dalam proses penilaian dan pengambilan keputusan manusia. Studi menunjukkan bahwa emosi pengguna berpengaruh signifikan terhadap keputusan pembelian \cite{ashtar2024affect, schwarz2012feelings}, sehingga respons yang tidak mempertimbangkan emosi pengguna (seperti kekecewaan atau antusiasme) berisiko gagal meningkatkan kepuasan pengguna terhadap instansi yang memakai respons otomatis tanpa berbasis emosi. 
+
+Penelitian sebelumnya membuktikan bahwa model \textit{ensemble} BERTweet dan Support Vector Machine (SVM) mampu mendeteksi emosi dengan akurasi 94\% pada klasifikasi emosi 4 kelas dan 1 netral \cite{albu2022emotion}, namun tanpa \textit{ensemble} arsitektur \textit{ensemble}, model BERTweet hanya mencapai akurasi 90\% dan SVM 91\%. Sementara Large Language Model (LLM) seperti \textit{Meta's} LLaMA 3 serta Qwen 3 telah terbukti mampu memproses konteks untuk mendeteksi emosi \cite{cheng2024emotion}. LLM juga menunjukkan kemampuan yang baik dalam memahami dan mengenali emosi pada teks pendek, namun mengalami kesulitan saat menangani input yang lebih panjang terutama pada LLM dengan parameter kecil \cite{hosseini2024efficient}. Keterbatasan ini berdampak pada performanya secara keseluruhan dalam tugas-tugas yang memerlukan pemrosesan konteks yang luas \cite{hosseini2024efficient, zhang2024llama}. Selain itu, integrasi antara analisis emosi dan generasi teks LLM dengan parameter kecil (dibawah 10b) masih jarang untuk dieksplorasi. Sehingga metode ini diharapkan dapat menyelesaikan kelemahan dalam mengenali emosi yang ada pada LLM parameter kecil untuk saat ini.
+
+Penelitian ini mengusulkan sistem hibrida yang menggabungkan Bidirectional Encoder Representations from Transformers (BERT) yang di-\textit{fine-tune} dengan dataset GoEmotions dan \textit{Ekman's 6 Emotions} untuk klasifikasi emosi \cite{saputra2025prediksi, basbeth2024klasifikasi}, serta model LLM Qwen 3 1.7B untuk generasi respons yang dipersonalisasi berdasarkan emosi, data historis pengguna, dan tujuan dari sistem respons otomatis \cite{magister2024way}. Metode ini memungkinkan respons otomatis tidak hanya akurat secara emosional tetapi juga kontekstual, seperti menyesuaikan nada bicara (empatik untuk emosi ``sedih'', antusias untuk ``senang''). 
+
+Sistem respons otomatis untuk berbagai kebutuhan seperti pemasaran, respons otomatis untuk bencana alam, \textit{customer support}, layanan kesehatan, dan berbagai sistem respons otomatis saat ini umumnya menggunakan pendekatan berbasis aturan (\textit{rule-based}) atau model terpisah untuk analisis emosi dan generasi respons, sehingga kurang adaptif, kurang mampu melakukan generalisasi, dan cenderung tergantung pada pengembangan manual \cite{el2020towards, thorat2020review, suta2020overview}. Kondisi ideal yang diharapkan adalah sistem terintegrasi yang mampu memproses emosi pengguna, data historis, dan konteks tujuan dibuatnya respons otomatis untuk menghasilkan respons yang lebih personal dan efektif. 
+
+Proses identifikasi masalah dimulai dari observasi bahwa respons otomatis yang bersifat \textit{rule-based} serta sistem respons otomatis LLM biasa tidak mempertimbangkan dinamika emosi pengguna. Studi literatur menunjukkan bahwa BERT efektif untuk klasifikasi emosi \cite{albu2022emotion, saputra2025prediksi, basbeth2024klasifikasi}, tetapi belum dikombinasikan dengan LLM parameter kecil seperti Qwen 3 1.7B untuk personalisasi respons. Analisis kebutuhan menunjukkan perlunya sistem yang menghubungkan hasil analisis emosi dengan kemampuan generatif LLM dan data historis pengguna secara dinamis.
+
+\section{Rumusan Masalah}
+Berdasarkan latar belakang yang telah diuraikan, rumusan masalah penelitian ini adalah sebagai berikut:
+\begin{enumerate}
+    \item Bagaimana mengembangkan sistem respons otomatis yang dipersonalisasi berdasarkan hasil analisis emosi pengguna?
+    \item Bagaimana kinerja model BERT dalam klasifikasi 6 kelas emosi?
+    \item Bagaimana kinerja model BERT dan Qwen 3 1.7B untuk peningkatan kepuasan interaksi pengguna dengan sistem respons otomatis berbasis emosi?
+\end{enumerate}
+
+\section{Tujuan}
+Tujuan dari penelitian ini adalah sebagai berikut:
+\begin{enumerate}
+  \item Mengembangkan sistem respons otomatis berbasis emosi menggunakan BERT dan Qwen 3 1.7B.
+  \item Mengevaluasi kinerja klasifikasi emosi menggunakan F1 Score untuk memastikan keakuratan.
+  \item Menguji efektivitas respons yang dipersonalisasi berdasarkan emosi melalui \textit{A/B testing} menggunakan survey.
+\end{enumerate}
+        
+\section{Batasan Masalah}
+
+Penelitian ini dibatasi pada ruang lingkup sebagai berikut:
+
+\begin{enumerate}  
+    \item Tugas identifikasi emosi dilakukan oleh model BERT
+    \item Model BERT akan di \textit{fine-tuning} dengan dataset GoEmotions dengan 6 kelas emosi ekman
+    \item Hasil analisis emosi dari BERT diintegrasikan ke dalam model Qwen 3 1.7B untuk menghasilkan respons yang dipersonalisasi berdasarkan konteks emosi, data historis chat pengguna, serta tujuan layanan (misalnya dalam bidang kesehatan atau layanan pelanggan.
+    \item Klasifikasi emosi hanya dilakukan pada data \textit{input} teks dan tidak mencakup \textit{input} dalam bentuk video, gambar, atau audio
+    \item Performa model BERT akan di evaluasi menggunakan F1 Score untuk menilai akurasi dari hasil klasifikasi ke 6 kelas emosi
+    \item Personalisasi respons hanya bergantung pada parameter emosi dan konteks domain.
+    \item Efektivitas respons dari model Qwen 3 1.7B akan dievaluasi melalui metode \textit{A/B testing} serta survei kepuasan pengguna untuk menilai relevansi, keterlibatan emosional, dan persepsi terhadap kualitas respons.
+    \item Input dari pengguna saat A/B Testing menggunakan bahasa inggris
+\end{enumerate}
+
+\section{Metode Penelitian}
+Penelitian ini dilakukan dengan menggunakan beberapa pendekatan sistematis untuk mencapai tujuan yang telah ditetapkan. Metode yang digunakan meliputi:
+
+\begin{enumerate}
+    \item \textbf{Studi Literatur}: Melakukan kajian mendalam terhadap teori dan penelitian terdahulu yang relevan, meliputi arsitektur BERT, \textit{Large Language Models} (LLM) khususnya Qwen, teori emosi Ekman, serta teknik \textit{Prompt Engineering}. Referensi diperoleh dari jurnal ilmiah, buku, dan prosiding konferensi internasional.
+    
+    \item \textbf{Pengumpulan dan Pemrosesan Data}: Menggunakan dataset sekunder GoEmotions yang dipetakan ke dalam 6 emosi dasar Ekman. Tahapan ini mencakup pembersihan data (\textit{cleaning}), normalisasi teks, dan penyeimbangan kelas data (\textit{handling imbalanced data}) untuk mempersiapkan input yang optimal bagi model.
+    
+    \item \textbf{Perancangan dan Implementasi}: Merancang arsitektur sistem hibrida yang menggabungkan model BERT untuk klasifikasi emosi dan LLM Qwen 3 1.7B untuk generasi respons. Implementasi dilakukan menggunakan bahasa pemrograman Python dengan kerangka kerja PyTorch dan Transformers.
+    
+    \item \textbf{Pengukuran Empirik}: Melakukan pelatihan (\textit{training}) dan pengujian (\textit{testing}) model BERT. Kinerja model diukur secara kuantitatif menggunakan metrik evaluasi seperti \textit{Precision}, \textit{Recall}, dan \textit{Macro F1-Score} untuk memastikan akurasi deteksi emosi.
+    
+    \item \textbf{Analisis Statistik dan Evaluasi A/B}: Menguji efektivitas sistem melalui eksperimen A/B testing yang melibatkan pengguna manusia. Data preferensi pengguna dianalisis menggunakan uji statistik seperti Uji Binomial, Wilcoxon Signed-Rank, dan Chi-Square untuk memvalidasi hipotesis penelitian secara objektif.
+\end{enumerate}
+
+\section{Jadwal Kegiatan}
+Tabel \ref{tab:jadwal} berikut adalah jadwal kegiatan yang dilaksanakan untuk pembuatan sistem respons otomatis berbasis emosi mulai dari Studi Literatur hingga Pengujian dan Analisis:
+\begin{table}[h!]
+  \centering
+  \caption{Jadwal Kegiatan Tugas Akhir}
+  \label{tab:jadwal}
+  \begin{tabular}{|c|m{3.5cm}|*{6}{m{0.8cm}|}}
+    \hline
+    \multirow{2}{*}{\textbf{No}} & \multirow{2}{*}{\textbf{Kegiatan}} & \multicolumn{6}{c|}{\textbf{Bulan ke-}} \\
+    \hhline{~~------}
+    {} & {} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} \\
+    \hline
+    1 & Kajian Pustaka & \cellcolor{blue!25} & & & & & \\
+    \hline
+    2 & Pemrosesan Data & & \cellcolor{blue!25} & & & & \\
+    \hline
+    3 & Pengembangan Model Deteksi Emosi BERT & & & \cellcolor{blue!25} & & & \\
+    \hline
+    4 & Integrasi BERT dengan Qwen 3 1.7B & & & & \cellcolor{blue!25} & & \\
+    \hline
+    5 & Pengujian dan Evaluasi & & & & & \cellcolor{blue!25} & \\
+    \hline
+    6 & Analisis dan Penulisan Laporan & & & \multicolumn{1}{>{\columncolor{blue!25}}c|}{} & \multicolumn{1}{>{\columncolor{blue!25}}c|}{} & \multicolumn{1}{>{\columncolor{blue!25}}c|}{} & \cellcolor{blue!25} \\
+    \hline
+  \end{tabular}
+\end{table}
+\newpage
+

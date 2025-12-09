@@ -1,0 +1,467 @@
+\chapter{Perancangan Sistem}
+\section{Eksplorasi Data}
+Tahap Eksplorasi data atau \textit{Exploratory Data Analysis} (EDA) dilakukan untuk memahami karakteristik dataset GoEmotions dengan 28 kategori emosi (27 kelas + 1 netral) dengan total 58 ribu baris data. Proses ini akan melibatkan distribusi kelas, Distribusi sentimen yang ada pada kelas emosi, distribusi panjang kelas yang ada pada satu teks, visualisasi kata, dan melihat korelasi serta hubungan antar kelas emosi. Proses ini bertujuan untuk memperoleh wawasan awal terhadap struktur dan distribusi data yang akan digunakan dalam pelatihan model. Berikut di Tabel \ref{tab:sample_data} adalah contoh 5 baris pertama dari dataset GoEmotions:
+
+\begin{table}[H]
+\centering
+\caption{Contoh 5 data teratas dari dataset GoEmotions}
+\vspace{0.5em}
+\begin{tabular}{|c|p{8cm}|c|c|}
+\hline
+\textbf{No} & \textbf{Text} & \textbf{Class} & \textbf{ID} \\
+\hline
+0 & My favourite food is anything I didn't have to make. & 27 & eebbqej \\
+\hline
+1 & Now if he does off himself, everyone will think it's my fault. & 27 & ed00q6i \\
+\hline
+2 & WHY THE FUCK IS BAYLESS ISOING & 2 & eezlygj \\
+\hline
+3 & To make her feel threatened & 14 & ed7ypvh \\
+\hline
+4 & Dirty Southern Wankers & 3 & ed0bdzj \\
+\hline
+\end{tabular}
+\label{tab:sample_data}
+\end{table}
+
+\subsection{Distribusi Jumlah Kelas per Teks}
+
+Dalam dataset GoEmotions, satu teks dapat memiliki lebih dari satu label emosi karena sifat \textit{multi-label} dari anotasinya. Hal ini berarti sebuah teks tidak hanya mengekspresikan satu jenis emosi, melainkan dapat mencerminkan kombinasi beberapa emosi sekaligus.
+
+Gambar \ref{fig:eda-class-number} menunjukkan distribusi jumlah kelas (label) yang dimiliki oleh setiap teks dalam dataset.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{EDAlabel1.png}
+    \caption{Distribusi jumlah label emosi per teks dalam dataset GoEmotions}
+    \label{fig:eda-class-number}
+\end{figure}
+
+Berdasarkan Gambar \ref{fig:eda-class-number}, mayoritas teks dalam dataset hanya memiliki satu label emosi. Sebagian kecil teks memiliki dua label, dan jumlahnya semakin menurun seiring bertambahnya jumlah label. Teks dengan lima label sangat jarang ditemukan, bahkan hanya ada satu kasus dalam keseluruhan dataset. Fenomena ini memperlihatkan bahwa meskipun dataset bersifat \textit{multi-label}, sebagian besar sampel menunjukkan dominasi emosi tunggal.
+
+\subsection{Distribusi Sentimen Positif, Negatif, dan Ambiguous pada Kelas Emosi}
+
+Selain menganalisis distribusi masing-masing kelas emosi terhadap kategori sentimen, dilakukan pula agregasi terhadap seluruh data berdasarkan sentimen utama, yaitu \textbf{positif}, \textbf{negatif}, dan \textbf{ambiguous}. Gambar \ref{fig:eda6} menyajikan hasil distribusi frekuensi data berdasarkan kelompok sentimen tersebut.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{EDA6.png}
+    \caption{Distribusi jumlah data berdasarkan kategori sentimen}
+    \label{fig:eda6}
+\end{figure}
+
+Gambar \ref{fig:eda6} menunjukkan bahwa mayoritas data dalam dataset GoEmotions tergolong ke dalam sentimen \textbf{positif}, dengan total lebih dari 22.000 sampel. Sentimen \textbf{negatif} berada pada posisi kedua dengan lebih dari 12.000 sampel, sementara sentimen \textbf{ambiguous} memiliki jumlah paling sedikit, yaitu sekitar 2.500 sampel. Distribusi ini menunjukkan adanya ketidakseimbangan kelas (\textit{class imbalance}) antar kategori sentimen.
+
+
+\subsection{Distribusi Sentimen Kelas Emosi dalam Dataset GoEmotions}
+
+Pada tahap eksplorasi data, dilakukan analisis distribusi jumlah data untuk masing-masing kelas emosi yang telah dikategorikan ke dalam tiga jenis sentimen, yaitu \textbf{positif}, \textbf{negatif}, dan \textbf{ambiguous}. Gambar \ref{fig:eda4} dan Gambar \ref{fig:eda5} menggambarkan hasil analisis tersebut.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{EDA4.png}
+    \caption{Distribusi jumlah emosi berdasarkan sentimen dalam dataset GoEmotions}
+    \label{fig:eda4}
+\end{figure}
+
+Gambar \ref{fig:eda4} menunjukkan bahwa emosi dengan kategori \textbf{positif} seperti \textit{admiration}, \textit{approval}, \textit{gratitude}, dan \textit{amusement} mendominasi jumlah kemunculan dalam dataset. Di sisi lain, emosi dengan sentimen \textbf{negatif} seperti \textit{annoyance}, \textit{disapproval}, dan \textit{anger} juga memiliki jumlah data yang signifikan. Emosi dengan sentimen \textit{ambiguous} seperti \textit{realization}, \textit{remorse}, dan \textit{surprise} berada di tengah-tengah dari segi frekuensi kemunculan.
+
+Berdasarkan Gambar \ref{fig:eda4}, terlihat bahwa kelas \emph{admiration} memiliki jumlah data yang paling dominan dibandingkan kelas emosi lainnya. Di sisi lain, kelas seperti \emph{nervousness}, \emph{relief}, dan \emph{grief} memiliki jumlah data yang relatif sedikit. Ketimpangan ini menunjukkan adanya ketidakseimbangan kelas yang perlu diperhatikan dalam proses pelatihan model, karena dapat memengaruhi performa klasifikasi, terutama pada kelas minoritas.
+
+\subsection{Hierarchical Clustering Kelas Emosi}
+Selanjutnya, Gambar \ref{fig:eda5} menampilkan hasil klasterisasi kelas emosi berdasarkan kemiripan karakteristik menggunakan metode \textit{hierarchical clustering} dalam bentuk dendrogram.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{EDA1.png}
+    \caption{Klasterisasi kelas emosi berdasarkan sentimen menggunakan dendrogram}
+    \label{fig:eda5}
+\end{figure}
+
+Warna latar belakang menunjukkan kategori sentimen, yaitu hijau (positif), biru (negatif), dan kuning (\textit{ambiguous}). Saya mengevaluasi pengelompokan emosi yang telah didefinisikan berdasarkan korelasi yang ada antara berbagai kelas emosi. Dengan pendekatan ini, dua emosi akan dikelompokkan bersama jika keduanya sering dipilih secara bersamaan oleh para \textit{rater}, dimana \textit{rater} adalah orang yang memberikan rating kelas emosi ke setiap teks. Dari visualisasi tersebut, ditemukan bahwa emosi-emosi yang memiliki sentimen serupa (negatif, positif, atau ambigu) cenderung dikelompokkan bersama, meskipun tidak ada pengkategorian sentimen secara eksplisit dalam taksonomi ini. Hal ini menunjukkan kualitas dan konsistensi dari penilaian para \textit{rater}. Sebagai contoh, jika seorang \textit{rater} memilih label "kegembiraan" (\textit{excitement}) untuk sebuah komentar, maka kemungkinan besar \textit{rater} lain akan memilih emosi dengan sentimen yang berkorelasi, seperti "sukacita" (\textit{joy}), dibandingkan dengan, misalnya, "takut" (\textit{fear}). Yang cukup mengejutkan, semua emosi yang bersifat ambigu juga tergolong dalam satu kelompok, dan bahkan cenderung lebih dekat dengan kelompok emosi positif.
+
+\subsection{Distribusi Kelas Emosi Setelah Mapping ke 6 Emosi Ekman}
+
+Setelah dilakukan pemetaan (mapping) dari 27 kelas emosi pada dataset GoEmotions menjadi 6 emosi dasar berdasarkan teori Ekman yaitu \textbf{Joy}, \textbf{Anger}, \textbf{Sadness}, \textbf{Fear}, \textbf{Disgust}, dan \textbf{Surprise} serta tambahan kategori \textit{Neutral}, dilakukan eksplorasi terhadap distribusi data untuk tiap kategori emosi tersebut. Hasil distribusi dapat dilihat pada Gambar \ref{fig:eda8}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{EDA8.png}
+    \caption{Distribusi kelas emosi setelah dimapping ke 6 emosi dasar Ekman}
+    \label{fig:eda8}
+\end{figure}
+
+Dari Gambar \ref{fig:eda8}, terlihat bahwa emosi \textit{Joy} mendominasi dengan jumlah data lebih dari 500 sampel. Disusul oleh \textit{Anger} dan \textit{Neutral} yang memiliki distribusi seimbang, serta \textit{Surprise} dan \textit{Sadness} yang berada di tingkat menengah. Sementara itu, emosi \textit{Fear} dan \textit{Disgust} memiliki jumlah data yang paling sedikit. Distribusi ini mengindikasikan adanya ketidakseimbangan jumlah data antar kategori emosi setelah pemetaan.
+
+\subsection{Wordcloud Tiap Kelas Emosi Ekman}
+
+Untuk memahami karakteristik kata-kata yang paling sering muncul pada tiap kategori emosi berdasarkan pemetaan ke 6 emosi dasar Ekman, dilakukan visualisasi menggunakan \textit{wordcloud}. Visualisasi ini membantu mengidentifikasi kata-kata yang dominan dan berpotensi menjadi indikator untuk klasifikasi emosi tersebut. Gambar-gambar berikut menunjukkan wordcloud untuk masing-masing emosi.
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}{0.3\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{JoyEDA.png}
+        \caption{\textit{Joy}}
+        \label{fig:joyeda}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.3\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{AngerEDA.png}
+        \caption{\textit{Anger}}
+        \label{fig:angereda}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.3\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{SadnessEDA.png}
+        \caption{\textit{Sadness}}
+        \label{fig:sadnesseda}
+    \end{minipage}
+
+    \vspace{0.5cm}
+
+    \begin{minipage}{0.3\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{FearEDA.png}
+        \caption{\textit{Fear}}
+        \label{fig:feareda}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.3\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{DisgustEDA.png}
+        \caption{\textit{Disgust}}
+        \label{fig:disgusteda}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.3\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{SurpriseEDA.png}
+        \caption{\textit{Surprise}}
+        \label{fig:surpriseeda}
+    \end{minipage}
+    
+    \caption{\textit{Wordcloud} untuk masing-masing kelas emosi Ekman}
+    \label{fig:wordcloud-ekman}
+\end{figure}
+
+Dari visualisasi di atas, terlihat bahwa kata-kata yang dominan bervariasi di tiap kelas emosi. Misalnya, pada kelas \textit{Joy} di gambar \ref{fig:joyeda}, kata-kata seperti “love”, “thanks”, dan “great” sering muncul. Sementara itu, pada kelas \textit{Anger} di gambar \ref{fig:angereda}, terdapat kata-kata seperti “dumb”, “annoying”, dan “stupid”. Di kelas \textit{Sadness} pada gambar \ref{fig:sadnesseda}, kata-kata "sad" dan "sorry" mendominasi. Pada kelas \textit{Fear} di gambar \ref{fig:feareda}, kata-kata "afraid" dan "scared" yang menunjukkan sebuah ketakutan mendominasi. Pada kelas \textit{Disgust} di gambar \ref{fig:disgusteda}, kata-kata seperti "disgusting" dan "nasting" mendominasi. Sedangkan pada kelas \textit{Surprise} di gambar \ref{fig:surpriseeda}, kata-kata seperti "wow" dan "curious" yang menunjukkan ekspresi kaget tentang sesuatu lebih dominan dibanding kata lain. Visualisasi ini dapat memberikan insight penting terhadap pemetaan fitur dalam proses pelatihan model klasifikasi emosi.
+
+\section{Gambaran Umum Sistem}
+
+Gambar berikut menunjukkan gambaran umum sistem yang dikembangkan dalam penelitian ini. Terdapat tiga proses utama yang dilakukan, yaitu:
+
+\begin{enumerate}
+    \item \textbf{Preprocessing:} pada tahapan ini akan dilakukan pembersihan dan persiapan data, seperti penghapusan tanda baca, \textit{lowercasing}, tokenisasi, serta pemetaan label emosi berdasarkan klasifikasi tertentu.
+    \item \textbf{Fine-tuning:} BERT akan di \textit{fine-tuned} dengan dataset hasil \textit{preprocessing} agar mampu memahami konteks dan ekspresi emosi dari data yang diberikan.
+    \item \textbf{Generasi Respons dan A/B Testing:} sistem akan menghasilkan dua tipe respons, satu yang berbasis emosi dan satu lagi bersifat generik yang kemudian dievaluasi melalui pengujian A/B untuk menilai preferensi pengguna terhadap jenis respons.
+\end{enumerate}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{FlowChartTA5.png}
+    \caption{Gambaran umum sistem yang dikembangkan}
+    \label{fig:flowchart-system}
+\end{figure}
+
+Ketiga tahapan tersebut dirancang untuk membuat model BERT yang mampu memahami konteks emosi dalam input pengguna dan memberikan respons dengan Qwen 3 1.7B yang lebih sesuai dengan kondisi emosi pengguna, serta memungkinkan perbandingan objektif antara sistem berbasis emosi dan sistem generik.
+
+\section{Preprocessing}
+
+Tahapan \textit{preprocessing} ini dilakukan untuk mempersiapkan data teks sebelum memasuki pipeline Modeling. Proses terdiri dari enam langkah utama yaitu \textit{Case Folding, Cleaning, Normalization, Stopword Removal, Stemming}, dan \textit{Mapping} 28 Kelas ke 6 Emosi Ekman.
+
+\subsection{Case Folding}
+
+\noindent Mengubah semua karakter menjadi huruf kecil seperti pada tabel \ref{tab:case-folding}.
+
+\begin{table}[H]
+\centering
+\caption{Contoh transformasi Case Folding}
+\vspace{0.5em}
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Sebelum} & \textbf{Sesudah} \\
+\hline
+This is A Sample TEXT! & this is a sample text! \\
+\hline
+HeLLo WoRLd & hello world \\
+\hline
+PYTHON is FUN & python is fun \\
+\hline
+\end{tabular}
+\label{tab:case-folding}
+\end{table}
+
+\subsection{Cleaning}
+
+\noindent Menghapus tanda baca, angka, URL, dan karakter non-alfabet lainnya seperti pada tabel \ref{tab:cleaning}.
+
+\begin{table}[H]
+\centering
+\caption{Contoh transformasi Cleaning}
+\vspace{0.5em}
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Sebelum} & \textbf{Sesudah} \\
+\hline
+visit https://example.com! \#winning123 & visit winning \\
+\hline
+@user123 I can't believe this!!! & i can't believe this \\
+\hline
+Check this out >>> www.coolstuff.io & check this out \\
+\hline
+\end{tabular}
+\label{tab:cleaning}
+\end{table}
+
+\subsection{Normalization}
+
+\noindent Standarisasi istilah atau slang (misal: “gk” → “tidak”, “bdg” → “bandung”) seperti pada tabel \ref{tab:normalization}.
+
+\begin{table}[H]
+\centering
+\caption{Contoh transformasi Normalization}
+\vspace{0.5em}
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Sebelum} & \textbf{Sesudah} \\
+\hline
+gk ngerti apa2 & tidak mengerti apa apa \\
+\hline
+sy lg di rmh & saya lagi di rumah \\
+\hline
+km tdk usah khawatir & kamu tidak usah khawatir \\
+\hline
+\end{tabular}
+\label{tab:normalization}
+\end{table}
+
+\subsection{Stopword Removal}
+
+\noindent Menghapus kata–kata umum yang tidak banyak berkontribusi pada makna (misal “dan”, “yang”, “di”) seperti pada tabel \ref{tab:stopword-removal}.
+
+\begin{table}[H]
+\centering
+\caption{Contoh transformasi Stopword Removal}
+\vspace{0.5em}
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Sebelum} & \textbf{Sesudah} \\
+\hline
+saya pergi ke pasar dan membeli buah & pergi pasar membeli buah \\
+\hline
+dia sedang membaca buku di ruang tamu & membaca buku ruang tamu \\
+\hline
+kamu harus belajar untuk ujian besok & belajar ujian besok \\
+\hline
+\end{tabular}
+\label{tab:stopword-removal}
+\end{table}
+
+\subsection{Stemming}
+
+\noindent Mengubah kata ke bentuk dasarnya (misal “membeli”, “membelinya” → “beli”) seperti pada tabel \ref{tab:stemming}.
+
+\begin{table}[H]
+\centering
+\caption{Contoh transformasi Stemming}
+\vspace{0.5em}
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Sebelum} & \textbf{Sesudah} \\
+\hline
+mereka sedang membeli & mereka sedang beli \\
+\hline
+anak-anak itu berlarian & anak itu lari \\
+\hline
+ada peningkatan keuntungan tahunan & ada alami tingkat untung tahun \\
+\hline
+\end{tabular}
+\label{tab:stemming}
+\end{table}
+
+\subsection{Mapping 28 Kelas ke 6 Emosi Ekman}
+
+\noindent Menggunakan kamus pemetaan dari repository GoEmotions untuk mengelompokkan 28 label asli ke dalam 6 emosi dasar Ekman plus kategori \emph{neutral} seperti pada tabel \ref{tab:mapping-ekman}.
+\begin{table}[H]
+\centering
+\caption{Contoh entri kamus pemetaan 28 label GoEmotions ke 6 emosi Ekman}
+\vspace{0.5em}
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Label Asli} & \textbf{Emosi Ekman} \\
+\hline
+joy, amusement, optimism          & Joy       \\
+anger, annoyance, disapproval     & Anger     \\
+sadness, grief                    & Sadness   \\
+fear, nervousness                 & Fear      \\
+disgust, contempt                 & Disgust   \\
+surprise, realization             & Surprise  \\
+neutral                           & Neutral   \\
+\hline
+\end{tabular}
+\label{tab:mapping-ekman}
+\end{table}
+
+\section{Fine Tuning}
+
+Setelah tahap \textit{preprocessing} selesai, dilakukan \textit{fine tuning} model BERT pada data GoEmotions. Proses ini mencakup pembagian data, pembuatan Embedding, pelatihan (\textit{fine tuning}) BERT, dan evaluasi menggunakan data uji.
+
+\subsection{Pembagian Data}
+
+Data yang telah diproses dibagi menjadi dua subset yaitu \textbf{Train set} (80\%) untuk melakukan \textit{fine tuning} model dan \textbf{Test set} (20\%) untuk mengevaluasi performa model setelah \textit{fine tuning}. Pembagian dilakukan secara stratified agar proporsi setiap kelas emosi tetap terjaga baik di train maupun test set.
+
+\subsection{Embedding}
+
+Sebelum memasuki tahap \textit{fine tuning}, setiap teks pada train dan test set diubah menjadi representasi embedding sesuai arsitektur BERT \cite{devlin2019bert}:
+\begin{enumerate}
+  \item \textbf{Token Embedding:} mewakili setiap token atau kata dengan vektor berdimensi tetap.
+  \item \textbf{Positional Embedding:} memberikan informasi posisi token dalam urutan, agar model dapat membedakan urutan kata \cite{vaswani2017attention}.
+  \item \textbf{Segment Embedding:} menandai apakah token termasuk pada segment A (\textit{input}) atau segment B (untuk tugas \textit{pair}), namun kemungkinan pada klasifikasi tunggal biasanya semua token diberi label segmen yang sama.
+\end{enumerate}
+
+\subsection{Eksperimen dan Optimasi BERT}
+Bagian ini menjelaskan rancangan skenario eksperimen yang digunakan pada tahap pelatihan model BERT untuk optimasi dalam tugas klasifikasi emosi. Tujuan utama dari eksperimen ini adalah untuk mengevaluasi pengaruh berbagai strategi penyeimbangan data (\textit{data balancing}) terhadap performa model BERT, serta membandingkan kinerja antar arsitektur model yang digunakan.
+
+Dalam penelitian ini, dilakukan perbandingan performa antara tiga pendekatan arsitektur model BERT, yaitu \textit{Multi model BERT}, \textit{Single model BERT multi label} dan \textit{Single model BERT multi-class}. Setiap arsitektur model diuji menggunakan tiga strategi penyeimbangan data, yaitu \textit{Original (tanpa balancing)}, \textit{Undersampling}, dan \textit{Weighted Loss}. Rincian lengkap dari skenario eksperimen tersebut disajikan pada Tabel~\ref{tab:skenario-eksperimen}.
+
+\begin{table}[H]
+\centering
+\caption{Matriks Skenario Eksperimen Model BERT}
+\label{tab:skenario-eksperimen}
+\begin{tabular}{|c|P{6cm}|c|}
+\hline
+\textbf{Skenario} & \textbf{Arsitektur Model} & \textbf{Class Handling} \\ \hline
+\multirow{3}{*}{1} & \multirow{3}{=}{6 Binary Classification BERT (Per Emosi)} & Original (Tanpa Balancing) \\ \cline{3-3}
+ &  & Undersampling \\ \cline{3-3}
+ &  & Weighted Loss \\ \hline
+\multirow{3}{*}{2} & \multirow{3}{=}{Single Multi-Label BERT (Sigmoid + Weighted BCE Loss)} & Original (Tanpa Balancing) \\ \cline{3-3}
+ &  & Undersampling \\ \cline{3-3}
+ &  & Weighted Loss \\ \hline
+\multirow{3}{*}{3} & \multirow{3}{=}{Single Multi-Class BERT (Softmax + CrossEntropy Loss)} & Original (Tanpa Balancing) \\ \cline{3-3}
+ &  & Undersampling \\ \cline{3-3}
+ &  & Weighted Loss \\ \hline
+\end{tabular}
+\end{table}
+
+\subsubsection{Strategi Penanganan Ketidakseimbangan Kelas}
+Untuk mengatasi ketidakseimbangan kelas pada dataset GoEmotions, penelitian ini menggunakan tiga strategi:
+\begin{enumerate}
+    \item \textbf{Original (Tanpa Balancing):} Dataset digunakan apa adanya tanpa modifikasi distribusi kelas. Skenario ini berfungsi sebagai baseline.
+    \item \textbf{Undersampling:} Jumlah data pada kelas mayoritas dikurangi agar seimbang dengan kelas minoritas. Teknik ini dapat mengurangi bias namun berisiko kehilangan informasi.
+    \item \textbf{Weighted Loss:} Memberikan bobot lebih besar pada fungsi loss untuk kelas minoritas selama proses pelatihan. Hal ini memaksa model untuk lebih memperhatikan kesalahan pada kelas yang jarang muncul tanpa mengubah distribusi data asli.
+\end{enumerate}
+
+\subsubsection{Arsitektur Model}
+Tiga pendekatan arsitektur model BERT yang dibandingkan adalah:
+\begin{enumerate}
+    \item \textbf{Multi-model BERT (6 Model Terpisah, Binary Classification):} Melibatkan pelatihan enam model BERT secara terpisah, di mana setiap model hanya mendeteksi satu jenis emosi.
+    \item \textbf{Single-model BERT (Multi-Label Classification, Sigmoid Activation):} Satu model BERT mendeteksi keenam emosi sekaligus menggunakan fungsi aktivasi \textit{sigmoid} dan loss \textit{BCEWithLogitsLoss}.
+    \item \textbf{Single-model BERT (Multi-Class Classification, Softmax + CrossEntropy Loss):} Satu model BERT menggunakan fungsi aktivasi \textit{softmax} dengan loss \textit{CrossEntropyLoss}, di mana setiap teks hanya diklasifikasikan ke satu emosi dominan.
+\end{enumerate}
+
+\subsubsection{Hyperparameter Pelatihan}
+Seluruh model dilatih menggunakan konfigurasi hyperparameter berikut:
+\begin{itemize}
+  \item Arsitektur: BERT-base (12 layer, 12 heads, hidden size 768) \cite{devlin2019bert}.
+  \item Learning rate: 2e-5
+  \item Batch size: 32
+  \item Epochs: 50
+  \item Optimizer: AdamW dengan weight decay 0.01 \cite{loshchilov2017decoupled}
+\end{itemize}
+
+\subsection{Evaluasi}
+
+Setelah \textit{fine tuning} selesai, model dievaluasi pada \textit{test set} yang telah melalui proses Embeeding dan Preprocessing yang sama seperti \textit{train set}. Metrik yang digunakan meliputi:
+\begin{itemize}
+  \item \textbf{Precision} untuk mengukur seberapa akurat model dalam memprediksi kelas positif.
+  \item \textbf{Recall} untuk mengukur kemampuan model dalam menemukan kembali informasi yang relevan.
+  \item \textbf{F1-Score} \textit{macro-averaged} untuk mengukur performa keseluruhan tanpa memandang proporsi kelas.
+\end{itemize}
+
+Hasil evaluasi akan disajikan dalam bentuk tabel per kelas dan ringkasan nilai Precision, Recall, dan F1-Score makro, sehingga memudahkan perbandingan performa model pada berbagai aspek agregasi seperti yang ada pada tabel \ref{tab:evaluasi-f1}.
+
+\begin{table}[H]
+\centering
+\caption{Hasil evaluasi model pada test set (dummy)}
+\vspace{0.5em}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Kelas Emosi} & \textbf{Precision} & \textbf{Recall} & \textbf{F1-Score} \\
+\midrule
+Joy       & 0.78 & 0.81 & 0.79 \\
+Anger     & 0.65 & 0.63 & 0.64 \\
+Sadness   & 0.70 & 0.68 & 0.69 \\
+Fear      & 0.66 & 0.62 & 0.64 \\
+Disgust   & 0.60 & 0.58 & 0.59 \\
+Surprise  & 0.75 & 0.70 & 0.72 \\
+Neutral   & 0.80 & 0.84 & 0.82 \\
+\midrule
+\textbf{Macro Avg}    & 0.71 & 0.69 & 0.70 \\
+\bottomrule
+\end{tabular}
+\label{tab:evaluasi-f1}
+\end{table}
+
+\section{Pipeline A/B Testing}
+
+Dalam rangka mengevaluasi efektivitas respons berbasis emosi versus respons generik, digunakan dua jalur (A dan B) yang dimulai dari input pengguna yang sama. Tahapan umum \textit{preprocessing} diasumsikan telah dilakukan seperti pada Bab 3. Berikut rincian setiap \textit{pipeline}:
+
+\subsection{Pipeline A: Respons Berbasis Emosi}
+
+\begin{enumerate}
+  \item \textbf{Input Pengguna}  
+    teks asli dari pengguna (misalnya, keluhan atau pertanyaan).
+  \item \textbf{Deteksi Emosi (Two-Stage Pipeline)}  
+    Proses deteksi emosi dilakukan menggunakan pendekatan dua tahap (\textit{two-stage pipeline}) untuk meningkatkan akurasi deteksi teks netral:
+    \begin{itemize}
+        \item \textbf{Stage 1 (Neutral vs Emotional):} Model pertama bertugas memfilter input untuk menentukan apakah teks bersifat netral atau emosional. Jika diklasifikasikan sebagai netral, proses deteksi selesai.
+        \item \textbf{Stage 2 (Emotion Classification):} Jika teks teridentifikasi emosional, model kedua (Single Multi-Label BERT) akan mengklasifikasikannya ke dalam 6 emosi dasar Ekman (Joy, Anger, Sadness, Fear, Disgust, Surprise).
+    \end{itemize}
+  \item \textbf{Prompt Engineering}  
+    Hasil klasifikasi emosi disisipkan ke dalam \textit{template prompt} berikut:
+    
+    \begin{quote}
+    "You are a helpful and friendly conversational AI assistant. [The user wants to discuss \{topic\}.] A BERT emotion detection model detected that the user is experiencing \{emotion\}. \{specific\_emotion\_instruction\} Keep your response concise (2-3 sentences) and conversational."
+    \end{quote}
+    
+    Variabel \texttt{\{specific\_emotion\_instruction\}} akan diganti berdasarkan emosi yang terdeteksi:
+    \begin{itemize}
+        \item \textbf{Anger:} "The user seems frustrated or angry. Respond with patience, understanding, and de-escalation. Acknowledge their feelings and offer constructive solutions."
+        \item \textbf{Disgust:} "The user seems disgusted or repulsed. Respond with empathy and understanding. Offer alternative perspectives gently."
+        \item \textbf{Fear:} "The user seems anxious or fearful. Respond with reassurance, calm support, and encouragement. Help them feel safe."
+        \item \textbf{Joy:} "The user seems happy and joyful. Respond with enthusiasm, positivity, and share their excitement. Keep the upbeat energy."
+        \item \textbf{Sadness:} "The user seems sad or disappointed. Respond with empathy, warmth, and emotional support. Show that you care and understand."
+        \item \textbf{Surprise:} "The user seems surprised or curious. Respond with engagement and help explore their interest. Provide helpful information."
+    \end{itemize}
+    
+  \item \textbf{Generasi Respons}  
+    \textit{prompt} tersebut dikirim ke LLM Qwen 3 1.7B untuk menghasilkan respons otomatis yang mempertahankan nuansa emosi sesuai deteksi.
+\end{enumerate}
+
+\subsection{Pipeline B: Respons Generik}
+
+\begin{enumerate}
+  \item \textbf{Input Pengguna}  
+    teks asli dari pengguna, sama seperti pada \textit{Pipeline} A.
+  \item \textbf{Prompt Engineering}  
+    Tanpa deteksi emosi, hanya mencantumkan tujuan respons menggunakan \textit{template} berikut:
+    
+    \begin{quote}
+    "You are a helpful and friendly conversational AI assistant. [The user wants to discuss \{topic\}.] Provide a clear, helpful, and natural response. Keep your response concise (2-3 sentences) and conversational."
+    \end{quote}
+    
+    Kalimat "[The user wants to discuss \{topic\}.]" hanya disertakan jika topik spesifik dipilih. Jika topik adalah "Random", bagian tersebut dihilangkan.
+
+  \item \textbf{Generasi Respons}  
+    \textit{prompt} generik ini dikirim ke Qwen 3 1.7B untuk menghasilkan jawaban standar tanpa penyesuaian emosi.
+\end{enumerate}
+
+\subsection{Evaluasi A/B}
+
+Kedua respons (A dan B) kemudian diuji secara A/B kepada pengguna. Aspek yang dinilai adalah preferensi pengguna terhadap kedua sistem (\textit{non emotional} vs \textit{emotional based}).
+
+Analisis statistik dilakukan untuk menguji signifikansi perbedaan preferensi pengguna. \textbf{Uji Binomial} digunakan untuk mengevaluasi preferensi keseluruhan (A vs B) pada tingkat interaksi. \textbf{Uji Wilcoxon Signed-Rank} digunakan untuk menganalisis konsistensi preferensi pada tingkat pengguna. Selain itu, \textbf{Uji Chi-Square} digunakan untuk melihat hubungan antara preferensi dengan kategori emosi atau topik percakapan. Ukuran efek dihitung menggunakan \textbf{Cohen's h} untuk menentukan seberapa besar dampak perbedaan proporsi yang diamati.
+
+Hasil pengujian A/B ini akan memberikan \textit{insight} apakah penambahan nuansa emosi meningkatkan efektivitas dan kualitas interaksi dibandingkan respons generik.

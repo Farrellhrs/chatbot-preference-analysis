@@ -1,0 +1,488 @@
+\chapter{Hasil Percobaan dan Analisis}
+
+\section{Analisis Optimasi Model BERT}
+Berdasarkan metodologi eksperimen dan optimasi yang telah dijelaskan pada Bab 3, bagian ini menyajikan hasil evaluasi kinerja dari berbagai skenario pelatihan model BERT. Evaluasi dilakukan untuk menentukan arsitektur dan strategi penanganan data terbaik dalam klasifikasi emosi.
+
+\subsection{Ringkasan Performa Arsitektur dan Teknik Sampling}
+\label{subsec:overview-bert}
+
+Sebelum memasuki analisis per skenario, bagian ini menyajikan hasil performa seluruh percobaan model BERT yang meliputi \textit{BERT Sigmoid (multi-label)}, \textit{BERT Softmax (multi-class)}, dan \textit{6 BERT terpisah (binary per emosi)} serta tiga strategi penanganan kelas tidak seimbang: \textit{original}, \textit{downsampling}, dan \textit{weighted loss}.  
+
+Tabel~\ref{tab:overview-bert} merangkum performa tiap model berdasarkan \textit{macro F1}, \textit{micro F1}, \textit{weighted F1}, serta skor F1 untuk masing-masing emosi.
+
+\begin{table}[H]
+\centering
+\caption{Hasil Performa Seluruh Eksperimen BERT (nilai F1)}
+\label{tab:overview-bert}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{|l|l|c|c|c|c|c|c|c|}
+\hline
+\textbf{Model BERT} & \textbf{Teknik Sampling} & \textbf{Macro F1 Score} & \textbf{F1 Anger} & \textbf{F1 Disgust} & \textbf{F1 Fear} & \textbf{F1 Joy} & \textbf{F1 Sadness} & \textbf{F1 Surprise} \\ \hline
+BERT Sigmoid & Downsampling  & 0.6030 & 0.5245 & 0.4909 & 0.6784 & 0.7833 & 0.5707 & 0.5704 \\ \hline
+BERT Sigmoid & WeightedLoss  & 0.6065 & 0.5284 & 0.5090 & 0.6504 & 0.7857 & \textbf{0.5838} & 0.5820 \\ \hline
+BERT Sigmoid & Original      & 0.6114 & 0.5640 & 0.4664 & 0.6550 & 0.8058 & 0.5640 & \textbf{0.6129} \\ \hline
+BERT Softmax & Downsampling  & 0.6049 & 0.5735 & 0.5229 & 0.6409 & 0.8162 & 0.5529 & 0.5232 \\ \hline
+BERT Softmax & WeightedLoss  & 0.5944 & 0.5637 & 0.4948 & 0.6378 & 0.8108 & 0.5640 & 0.4950 \\ \hline
+BERT Softmax & Original      & \textbf{0.6203} & \textbf{0.5850} & \textbf{0.5385} & \textbf{0.6851} & \textbf{0.8365} & 0.5599 & 0.5166 \\ \hline
+6 BERT        & Downsampling  & 0.5120 & 0.4740 & 0.4028 & 0.5481 & 0.7839 & 0.5029 & 0.3604 \\ \hline
+6 BERT        & WeightedLoss  & 0.5108 & 0.4593 & 0.3966 & 0.5680 & 0.7785 & 0.4894 & 0.3730 \\ \hline
+6 BERT        & Original      & 0.4864 & 0.4170 & 0.3594 & 0.5584 & 0.7834 & 0.4861 & 0.3142 \\ \hline
+\end{tabular}
+}
+\end{table}
+\noindent
+Berdasarkan hasil pada Tabel~\ref{tab:overview-bert}, performa terbaik secara makro dicapai oleh 
+\textbf{BERT Softmax (Original)} dengan nilai \textbf{Macro F1 = 0.6203}. Untuk performa per kelas, model dengan skor F1 tertinggi adalah sebagai berikut:
+\begin{itemize}
+    \item \textbf{Anger}: 0.5850 (BERT Softmax -- Original)
+    \item \textbf{Disgust}: 0.5385 (BERT Softmax -- Original)
+    \item \textbf{Fear}: 0.6851 (BERT Softmax -- Original)
+    \item \textbf{Joy}: 0.8365 (BERT Softmax -- Original)
+    \item \textbf{Sadness}: 0.5838 (BERT Sigmoid -- WeightedLoss)
+    \item \textbf{Surprise}: 0.6129 (BERT Sigmoid -- Original)
+\end{itemize}
+
+Hasil ini menunjukkan bahwa \textbf{BERT Softmax (Original)} unggul pada sebagian besar emosi, terutama kelas mayoritas, 
+sementara \textbf{BERT Sigmoid} memberikan performa terbaik pada emosi yang relatif lebih minor seperti \textit{sadness} dan \textit{surprise}.
+
+\subsection{Skenario 1: 6 Model BERT Binary}
+Pada skenario ini, enam model BERT dilatih secara terpisah, di mana masing-masing model didedikasikan untuk mendeteksi satu jenis emosi (Binary Classification: \textit{Emotion vs Not Emotion}). Pendekatan ini bertujuan untuk mengisolasi fitur unik dari setiap emosi tanpa interferensi dari kelas lain. Berikut adalah analisis mendalam mengenai hasil eksperimen menggunakan tiga teknik penanganan data: \textit{Original (Nosampling)}, \textit{Desampling (Undersampling)}, dan \textit{Weighted Loss}.
+
+\subsubsection{Hasil Eksperimen Tanpa Balancing (Nosampling)}
+Pada percobaan menggunakan dataset asli tanpa modifikasi distribusi (\textit{Nosampling}), model cenderung bias terhadap kelas mayoritas (seperti \textit{Joy}) dan kesulitan mengenali kelas minoritas.
+\begin{itemize}
+    \item \textbf{Rata-rata Macro F1:} 0.4864.
+    \item \textbf{Karakteristik Performa:} Model menunjukkan presisi yang cukup baik namun \textit{recall} yang rendah pada kelas minoritas. Contohnya pada emosi \textit{Disgust}, presisi mencapai 52.27\% namun \textit{recall} hanya 27.38\%. Hal ini menunjukkan model sangat konservatif; ia jarang memprediksi \textit{Disgust}, namun ketika memprediksi, kemungkinannya benar cukup tinggi.
+    \item \textbf{Konvergensi Epoch:} Sebagian besar model mencapai performa terbaik pada epoch awal (Joy pada epoch 3, Fear pada epoch 5), kecuali \textit{Surprise} yang baru mencapai puncak pada epoch 31 dengan F1 rendah (0.3142).
+\end{itemize}
+Untuk detail hasil performa tiap emosi pada skenario Nosampling, dapat dilihat pada Tabel \ref{tab:detail-nosampling}.
+
+\begin{table}[H]
+\centering
+\caption{Detail Performa Model BERT Binary (Nosampling)}
+\label{tab:detail-nosampling}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+\textbf{Emosi} & \textbf{Best Epoch} & \textbf{F1 Score} & \textbf{Precision} & \textbf{Recall} \\ \hline
+Anger & 18 & 0.4170 & 0.4470 & 0.3909 \\ \hline
+Disgust & 11 & 0.3594 & 0.5227 & 0.2738 \\ \hline
+Fear & 5 & 0.5584 & 0.6615 & 0.4831 \\ \hline
+Joy & 3 & 0.7834 & 0.7807 & 0.7861 \\ \hline
+Sadness & 2 & 0.4861 & 0.5955 & 0.4107 \\ \hline
+Surprise & 31 & 0.3142 & 0.3647 & 0.2760 \\ \hline
+\end{tabular}
+\end{table}
+
+Visualisasi riwayat pelatihan pada Gambar \ref{fig:history_nosampling} memperlihatkan ketidakstabilan pada kelas minoritas. Emosi seperti \textit{Surprise} membutuhkan waktu lama untuk konvergen, mengindikasikan kesulitan model menemukan pola pada data yang sedikit, sementara \textit{Joy} konvergen sangat cepat karena merupakan data dengan jumlah paling banyak.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{image_training/6_bert/training_history_nosampling.png}
+    \caption{Riwayat Pelatihan Model BERT Binary (Nosampling)}
+    \label{fig:history_nosampling}
+\end{figure}
+
+\subsubsection{Hasil Eksperimen dengan Undersampling (Desampling)}
+Teknik \textit{Desampling} dilakukan dengan mengurangi jumlah sampel negatif (\textit{not emotion}) agar seimbang dengan sampel positif untuk setiap model biner.
+\begin{itemize}
+    \item \textbf{Rata-rata Macro F1:} 0.5120 (Meningkat $+2.56\%$ dibanding Nosampling).
+    \item \textbf{Peningkatan Recall:} Strategi ini berhasil meningkatkan \textit{recall} secara signifikan. Pada emosi \textit{Fear}, \textit{recall} melonjak dari 48.31\% (Nosampling) menjadi 64.04\%. Demikian pula pada \textit{Anger}, \textit{recall} naik menjadi 53.92\%.
+    \item \textbf{Trade-off:} Peningkatan \textit{recall} ini diikuti dengan sedikit penurunan presisi pada beberapa kelas, namun secara keseluruhan \textit{F1 Score} meningkat, menunjukkan keseimbangan yang lebih baik antara presisi dan sensitivitas. Detail nilai presisi dan recall untuk setiap emosi disajikan pada Tabel \ref{tab:detail-desampling}.
+\end{itemize}
+\vspace{-10pt}
+\begin{table}[H]
+\centering
+\caption{Detail Performa Model BERT Binary (Desampling)}
+\label{tab:detail-desampling}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+\textbf{Emosi} & \textbf{Best Epoch} & \textbf{F1 Score} & \textbf{Precision} & \textbf{Recall} \\ \hline
+Anger & 5 & 0.4740 & 0.4228 & 0.5392 \\ \hline
+Disgust & 4 & 0.4028 & 0.4833 & 0.3452 \\ \hline
+Fear & 13 & 0.5481 & 0.4790 & 0.6404 \\ \hline
+Joy & 3 & 0.7839 & 0.7927 & 0.7753 \\ \hline
+Sadness & 3 & 0.5029 & 0.4688 & 0.5423 \\ \hline
+Surprise & 4 & 0.3604 & 0.4505 & 0.3003 \\ \hline
+\end{tabular}
+\end{table}
+
+Pada Gambar \ref{fig:history_desampling}, terlihat kurva pelatihan yang lebih stabil dan konvergensi yang lebih seragam antar emosi dibandingkan skenario Nosampling. Pengurangan data mayoritas mencegah model mendominasi loss, sehingga emosi minoritas dapat dipelajari lebih awal (rata-rata Best Epoch $< 10$).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{image_training/6_bert/training_history_desampling.png}
+    \caption{Riwayat Pelatihan Model BERT Binary (Desampling)}
+    \label{fig:history_desampling}
+\end{figure}
+
+\subsubsection{Hasil Eksperimen dengan Weighted Loss}
+Sebagai alternatif dari pengurangan data, teknik \textit{Weighted Loss} memberikan bobot hukuman (\textit{penalty}) yang lebih besar pada kesalahan klasifikasi kelas positif (emosi target).
+\begin{itemize}
+    \item \textbf{Rata-rata Macro F1:} 0.5108 (Setara dengan Desampling).
+    \item \textbf{Sensitivitas Tinggi:} Teknik ini menghasilkan \textit{recall} tertinggi pada beberapa kelas sulit. Contoh paling ekstrem terlihat pada \textit{Anger}, di mana \textit{recall} mencapai 62.77\% (tertinggi di antara ketiga teknik), namun presisinya turun menjadi 36.21\%.
+    \item \textbf{Pola Konvergensi:} Model dengan \textit{Weighted Loss} cenderung konvergen sangat cepat. Model \textit{Anger} mencapai performa terbaiknya hanya dalam 1 epoch, dan \textit{Surprise} dalam 2 epoch. Hal ini mengindikasikan bahwa pembobotan loss memaksa model untuk segera "memperhatikan" kelas target sejak awal pelatihan.
+\end{itemize}
+
+Untuk rincian lengkap mengenai nilai presisi, recall, dan F1 score pada skenario ini, dapat dilihat pada Tabel \ref{tab:detail-weightedloss}.
+
+\begin{table}[H]
+\centering
+\caption{Detail Performa Model BERT Binary (Weighted Loss)}
+\label{tab:detail-weightedloss}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+\textbf{Emosi} & \textbf{Best Epoch} & \textbf{F1 Score} & \textbf{Precision} & \textbf{Recall} \\ \hline
+Anger & 1 & 0.4593 & 0.3621 & 0.6277 \\ \hline
+Disgust & 3 & 0.3966 & 0.7188 & 0.2738 \\ \hline
+Fear & 5 & 0.5680 & 0.6000 & 0.5393 \\ \hline
+Joy & 4 & 0.7785 & 0.7660 & 0.7914 \\ \hline
+Sadness & 4 & 0.4894 & 0.4723 & 0.5078 \\ \hline
+Surprise & 2 & 0.3730 & 0.2945 & 0.5087 \\ \hline
+\end{tabular}
+\end{table}
+
+Gambar \ref{fig:history_weightedloss} menunjukkan konvergensi yang sangat agresif, di mana seluruh model mencapai performa puncak dalam 5 epoch pertama. Pembobotan loss memaksa gradien untuk segera mengarah pada perbaikan kelas minoritas, namun berisiko \textit{overfitting} dini jika tidak dipantau dengan ketat.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{image_training/6_bert/training_history_weightedloss.png}
+    \caption{Riwayat Pelatihan Model BERT Binary (Weighted Loss)}
+    \label{fig:history_weightedloss}
+\end{figure}
+
+\subsubsection{Kesimpulan Skenario 1}
+Secara keseluruhan, pendekatan \textbf{6 Model Terpisah} memberikan performa rata-rata yang lebih rendah (F1 $\approx$ 0.51) dibandingkan pendekatan \textit{Single Model} (F1 $\approx$ 0.60-0.62). Meskipun teknik \textit{Desampling} dan \textit{Weighted Loss} berhasil meningkatkan sensitivitas (\textit{recall}) pada emosi minoritas, isolasi pelatihan pada setiap emosi mencegah model untuk mempelajari korelasi antar-emosi yang kompleks. Selain itu, biaya komputasi untuk melatih dan memelihara enam model terpisah tidak sebanding dengan akurasi yang dihasilkan. Oleh karena itu, pendekatan model tunggal (\textit{Single Model}) terbukti lebih efektif dan efisien untuk tugas ini.
+
+\subsection{Skenario 2: Single Multi-Label BERT (Sigmoid)}
+Pada skenario ini, digunakan satu model BERT tunggal yang dilatih untuk mendeteksi keenam emosi sekaligus (\textit{multi-label classification}). Lapisan keluaran model terdiri dari enam neuron dengan fungsi aktivasi \textit{Sigmoid}, yang memungkinkan setiap teks memiliki lebih dari satu label emosi secara independen. Fungsi loss yang digunakan adalah \textit{BCEWithLogitsLoss}. Berikut adalah analisis performa model menggunakan tiga strategi penanganan data.
+
+\subsubsection{Hasil Eksperimen Tanpa Balancing (Nosampling)}
+Model dilatih menggunakan dataset asli tanpa modifikasi.
+\begin{itemize}
+    \item \textbf{Rata-rata Macro F1:} 0.6114.
+    \item \textbf{Analisis:} Model ini menunjukkan karakteristik yang unik di mana presisi pada kelas mayoritas \textit{Joy} sangat tinggi (0.8879), namun dengan \textit{recall} yang moderat (0.7376). Sebaliknya, pada kelas minoritas seperti \textit{Fear}, model justru memiliki \textit{recall} yang tinggi (0.7653) namun presisi yang lebih rendah (0.5725). Hal ini menunjukkan bahwa meskipun tanpa balancing, model mampu mempelajari fitur emosi minoritas dengan cukup baik, meskipun cenderung menghasilkan lebih banyak \textit{False Positive} pada kelas-kelas tersebut (seperti terlihat pada presisi \textit{Disgust} yang hanya 0.4125).
+    \item \textbf{Konvergensi Epoch:} Model mencapai performa terbaik pada \textbf{Epoch 6}, menunjukkan konvergensi yang cukup cepat.
+\end{itemize}
+
+Detail performa per emosi dapat dilihat pada Tabel \ref{tab:detail-multilabel-nosampling}.
+
+\begin{table}[H]
+\centering
+\caption{Detail Performa Model Multi-Label BERT (Nosampling)}
+\label{tab:detail-multilabel-nosampling}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Emosi} & \textbf{F1 Score} & \textbf{Precision} & \textbf{Recall} \\ \hline
+Anger & 0.5640 & 0.5580 & 0.5702 \\ \hline
+Disgust & 0.4664 & 0.4125 & 0.5366 \\ \hline
+Fear & 0.6550 & 0.5725 & 0.7653 \\ \hline
+Joy & 0.8058 & 0.8879 & 0.7376 \\ \hline
+Sadness & 0.5640 & 0.5289 & 0.6042 \\ \hline
+Surprise & 0.6129 & 0.6084 & 0.6174 \\ \hline
+\end{tabular}
+\end{table}
+
+Visualisasi riwayat pelatihan pada Gambar \ref{fig:history_multilabel_nosampling} menunjukkan kurva loss yang menurun stabil dan metrik evaluasi yang konsisten.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{image_training/multilabel/training_history_multilabel_nosampling.png}
+    \caption{Riwayat Pelatihan Model Multi-Label BERT (Nosampling)}
+    \label{fig:history_multilabel_nosampling}
+\end{figure}
+
+\subsubsection{Hasil Eksperimen dengan Undersampling (Desampling)}
+Pada eksperimen ini, jumlah sampel negatif dikurangi untuk menyeimbangkan proporsi kelas.
+\begin{itemize}
+    \item \textbf{Rata-rata Macro F1:} 0.6030.
+    \item \textbf{Analisis:} Teknik ini terbukti sangat efektif dalam meningkatkan sensitivitas (\textit{recall}) model, terutama pada kelas-kelas yang sulit dideteksi. Emosi \textit{Fear} mencapai recall 78.57\% dan \textit{Anger} mencapai 76.72\%. Namun, peningkatan recall ini harus dibayar dengan penurunan presisi yang signifikan (misalnya presisi \textit{Anger} hanya 39.84\%), yang mengindikasikan model menjadi lebih agresif dalam memprediksi label emosi (lebih banyak \textit{False Positive}). Meskipun demikian, strategi ini menghasilkan F1 Score tertinggi untuk kelas \textit{Fear} (0.6784) dibandingkan skenario lainnya.
+    \item \textbf{Konvergensi Epoch:} Model membutuhkan waktu lebih lama untuk mencapai performa puncak, yaitu pada \textbf{Epoch 9}.
+\end{itemize}
+
+Detail performa per emosi disajikan pada Tabel \ref{tab:detail-multilabel-desampling}.
+
+\begin{table}[H]
+\centering
+\caption{Detail Performa Model Multi-Label BERT (Desampling)}
+\label{tab:detail-multilabel-desampling}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Emosi} & \textbf{F1 Score} & \textbf{Precision} & \textbf{Recall} \\ \hline
+Anger & 0.5245 & 0.3984 & 0.7672 \\ \hline
+Disgust & 0.4909 & 0.5567 & 0.4390 \\ \hline
+Fear & 0.6784 & 0.5969 & 0.7857 \\ \hline
+Joy & 0.7833 & 0.7199 & 0.8588 \\ \hline
+Sadness & 0.5707 & 0.5612 & 0.5805 \\ \hline
+Surprise & 0.5704 & 0.4840 & 0.6942 \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{image_training/multilabel/training_history_multilabel_desampling.png}
+    \caption{Riwayat Pelatihan Model Multi-Label BERT (Desampling)}
+    \label{fig:history_multilabel_desampling}
+\end{figure}
+
+\subsubsection{Hasil Eksperimen dengan Weighted Loss}
+Teknik ini menerapkan pembobotan pada fungsi loss untuk memberikan penalti lebih besar pada kesalahan klasifikasi kelas minoritas.
+\begin{itemize}
+    \item \textbf{Rata-rata Macro F1:} 0.6065.
+    \item \textbf{Analisis:} Pendekatan ini terbukti sangat ampuh dalam meningkatkan sensitivitas model terhadap kelas minoritas tanpa perlu membuang data. Hal ini terlihat jelas pada emosi \textit{Fear} yang mencapai \textit{recall} tertinggi sebesar 81.63\% dan \textit{Disgust} sebesar 69.11\%. Meskipun presisi pada kelas-kelas ini cenderung rendah (sekitar 40-54\%), strategi ini berhasil menjaga keseimbangan performa yang lebih baik dibandingkan \textit{Desampling}, terutama pada kelas mayoritas \textit{Joy} yang tetap memiliki presisi tinggi (88.60\%).
+    \item \textbf{Konvergensi Epoch:} Model konvergen sangat cepat, mencapai performa terbaik hanya dalam \textbf{3 Epoch}. Ini menunjukkan efisiensi pembobotan loss dalam mengarahkan gradien model.
+\end{itemize}
+
+Detail performa per emosi disajikan pada Tabel \ref{tab:detail-multilabel-weightedloss}.
+
+\begin{table}[H]
+\centering
+\caption{Detail Performa Model Multi-Label BERT (Weighted Loss)}
+\label{tab:detail-multilabel-weightedloss}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Emosi} & \textbf{F1 Score} & \textbf{Precision} & \textbf{Recall} \\ \hline
+Anger & 0.5284 & 0.5186 & 0.5386 \\ \hline
+Disgust & 0.5090 & 0.4028 & 0.6911 \\ \hline
+Fear & 0.6504 & 0.5405 & 0.8163 \\ \hline
+Joy & 0.7857 & 0.8860 & 0.7058 \\ \hline
+Sadness & 0.5838 & 0.5792 & 0.5884 \\ \hline
+Surprise & 0.5820 & 0.6114 & 0.5554 \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{image_training/multilabel/training_history_multilabel_weightedloss.png}
+    \caption{Riwayat Pelatihan Model Multi-Label BERT (Weighted Loss)}
+    \label{fig:history_multilabel_weightedloss}
+\end{figure}
+
+\subsubsection{Kesimpulan Skenario 2}
+Pendekatan \textit{Single Multi-Label BERT} terbukti jauh lebih unggul dibandingkan pendekatan 6 model terpisah (Skenario 1), dengan peningkatan rata-rata F1 sekitar +10\% (0.61 vs 0.51). Di antara ketiga strategi balancing, \textbf{Weighted Loss} menawarkan kompromi terbaik: ia meningkatkan deteksi emosi minoritas (Disgust, Sadness) secara efektif tanpa mengorbankan terlalu banyak performa pada kelas mayoritas, serta memiliki efisiensi pelatihan tertinggi (konvergen dalam 3 epoch). Meskipun \textit{Nosampling} memiliki Macro F1 sedikit lebih tinggi, ia cenderung bias pada kelas mayoritas, sedangkan \textit{Weighted Loss} memberikan distribusi performa yang lebih merata.
+
+\subsection{Skenario 3: Single Multi-Class BERT (Softmax)}
+Skenario ketiga mengevaluasi arsitektur BERT standar untuk klasifikasi \textit{multi-class}, di mana setiap teks diasumsikan hanya memiliki satu label emosi dominan. Model ini menggunakan lapisan keluaran dengan fungsi aktivasi \textit{Softmax} dan dilatih menggunakan \textit{CrossEntropyLoss}. Pendekatan ini menjadi \textit{baseline} penting untuk membandingkan apakah pemodelan masalah sebagai \textit{multi-label} (Skenario 2) memberikan keuntungan signifikan dibandingkan klasifikasi tunggal tradisional.
+
+\subsubsection{Hasil Eksperimen Tanpa Balancing (Nosampling)}
+Pada eksperimen ini, model dilatih pada dataset asli yang tidak seimbang.
+\begin{itemize}
+    \item \textbf{Rata-rata Macro F1:} 0.6203.
+    \item \textbf{Analisis:} Secara mengejutkan, pendekatan baseline tanpa balancing ini menghasilkan skor Macro F1 tertinggi di antara seluruh skenario eksperimen dalam penelitian ini. Model menunjukkan performa yang sangat solid pada kelas mayoritas \textit{Joy} (F1: 0.8365) dan juga cukup kompetitif pada kelas minoritas seperti \textit{Fear} (F1: 0.6851). Hal ini mengindikasikan bahwa untuk dataset ini, arsitektur BERT standar sudah cukup \textit{robust} dalam menangani ketidakseimbangan kelas tanpa perlu intervensi sampling eksternal.
+    \item \textbf{Konvergensi Epoch:} Model mencapai performa terbaik sangat cepat, yaitu pada \textbf{Epoch 3}.
+\end{itemize}
+
+Detail performa per emosi disajikan pada Tabel \ref{tab:detail-multiclass-nosampling}.
+
+\begin{table}[H]
+\centering
+\caption{Detail Performa Model Multi-Class BERT (Nosampling)}
+\label{tab:detail-multiclass-nosampling}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Emosi} & \textbf{F1 Score} & \textbf{Precision} & \textbf{Recall} \\ \hline
+Anger & 0.5850 & 0.6222 & 0.5521 \\ \hline
+Disgust & 0.5385 & 0.5833 & 0.5000 \\ \hline
+Fear & 0.6851 & 0.6739 & 0.6966 \\ \hline
+Joy & 0.8365 & 0.8002 & 0.8762 \\ \hline
+Sadness & 0.5599 & 0.6386 & 0.4984 \\ \hline
+Surprise & 0.5166 & 0.5343 & 0.5000 \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{image_training/multiclass/training_history_multiclass_nosampling.png}
+    \caption{Riwayat Pelatihan Model Multi-Class BERT (Nosampling)}
+    \label{fig:history_multiclass_nosampling}
+\end{figure}
+
+\subsubsection{Hasil Eksperimen dengan Undersampling (Desampling)}
+Strategi ini mengurangi jumlah sampel pada kelas mayoritas agar seimbang dengan kelas minoritas sebelum pelatihan.
+\begin{itemize}
+    \item \textbf{Rata-rata Macro F1:} 0.6049.
+    \item \textbf{Analisis:} Penerapan undersampling justru menyebabkan sedikit penurunan performa dibandingkan baseline (0.6049 vs 0.6203). Meskipun teknik ini biasanya diharapkan dapat membantu kelas minoritas, hasil menunjukkan penurunan pada \textit{Joy} (F1 turun ke 0.8162) dan \textit{Fear} (turun ke 0.6409). Hal ini menunjukkan bahwa pengurangan data latih menghilangkan informasi penting yang dibutuhkan model untuk generalisasi yang baik, bahkan untuk kelas minoritas sekalipun.
+    \item \textbf{Konvergensi Epoch:} Model membutuhkan waktu sedikit lebih lama untuk konvergen, mencapai puncak pada \textbf{Epoch 6}.
+\end{itemize}
+
+Detail performa per emosi disajikan pada Tabel \ref{tab:detail-multiclass-desampling}.
+
+\begin{table}[H]
+\centering
+\caption{Detail Performa Model Multi-Class BERT (Desampling)}
+\label{tab:detail-multiclass-desampling}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Emosi} & \textbf{F1 Score} & \textbf{Precision} & \textbf{Recall} \\ \hline
+Anger & 0.5735 & 0.5793 & 0.5678 \\ \hline
+Disgust & 0.5229 & 0.5797 & 0.4762 \\ \hline
+Fear & 0.6409 & 0.6304 & 0.6517 \\ \hline
+Joy & 0.8162 & 0.8598 & 0.7768 \\ \hline
+Sadness & 0.5529 & 0.5208 & 0.5893 \\ \hline
+Surprise & 0.5232 & 0.4604 & 0.6059 \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{image_training/multiclass/training_history_multiclass_desampling.png}
+    \caption{Riwayat Pelatihan Model Multi-Class BERT (Desampling)}
+    \label{fig:history_multiclass_desampling}
+\end{figure}
+
+\subsubsection{Hasil Eksperimen dengan Weighted Loss}
+Pada eksperimen ini, fungsi \textit{CrossEntropyLoss} dimodifikasi dengan bobot kelas yang dihitung secara invers dari frekuensi kemunculan kelas.
+\begin{itemize}
+    \item \textbf{Rata-rata Macro F1:} 0.5944.
+    \item \textbf{Analisis:} Penggunaan \textit{Weighted Loss} menghasilkan performa rata-rata terendah dalam skenario ini. Meskipun teknik ini berhasil meningkatkan \textit{recall} secara signifikan pada kelas \textit{Anger} (mencapai 70.04\%, tertinggi dibanding metode lain), hal ini dibarengi dengan penurunan presisi yang drastis (47.17\%). Model menjadi terlalu sensitif dan cenderung memprediksi kelas minoritas secara berlebihan (\textit{over-prediction}), yang merusak akurasi keseluruhan.
+    \item \textbf{Konvergensi Epoch:} Model mencapai performa terbaik pada \textbf{Epoch 5}.
+\end{itemize}
+
+Detail performa per emosi disajikan pada Tabel \ref{tab:detail-multiclass-weightedloss}.
+
+\begin{table}[H]
+\centering
+\caption{Detail Performa Model Multi-Class BERT (Weighted Loss)}
+\label{tab:detail-multiclass-weightedloss}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Emosi} & \textbf{F1 Score} & \textbf{Precision} & \textbf{Recall} \\ \hline
+Anger & 0.5637 & 0.4717 & 0.7004 \\ \hline
+Disgust & 0.4948 & 0.4364 & 0.5714 \\ \hline
+Fear & 0.6378 & 0.6146 & 0.6629 \\ \hline
+Joy & 0.8108 & 0.8811 & 0.7510 \\ \hline
+Sadness & 0.5640 & 0.5839 & 0.5455 \\ \hline
+Surprise & 0.4950 & 0.5180 & 0.4740 \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{image_training/multiclass/training_history_multiclass_weightedloss.png}
+    \caption{Riwayat Pelatihan Model Multi-Class BERT (Weighted Loss)}
+    \label{fig:history_multiclass_weightedloss}
+\end{figure}
+
+\subsubsection{Kesimpulan Skenario 3}
+Hasil eksperimen menunjukkan bahwa untuk arsitektur \textit{Multi-Class BERT}, strategi terbaik adalah \textbf{tanpa balancing (Nosampling)} dengan Macro F1 0.6203. Upaya penyeimbangan data, baik melalui pengurangan data (\textit{Desampling}) maupun pembobotan loss (\textit{Weighted Loss}), justru menurunkan performa model secara umum. Hal ini berbeda dengan Skenario 1 (Binary Models) di mana balancing sangat membantu. Temuan ini menyarankan bahwa dalam konteks klasifikasi multi-kelas dengan BERT, model mampu mempelajari representasi yang cukup baik dari data asli, dan intervensi artifisial pada distribusi data justru dapat mengganggu proses pembelajaran fitur yang optimal.
+
+\subsection{Pemilihan Model Final untuk Implementasi Chatbot}
+Berdasarkan hasil evaluasi dari ketiga skenario eksperimen, penelitian ini menetapkan untuk menggunakan model \textbf{Single Multi-Label BERT (Sigmoid)} dengan strategi data \textbf{Original (Nosampling)} sebagai modul deteksi emosi yang akan diintegrasikan ke dalam sistem chatbot.
+
+Keputusan ini didasarkan pada pertimbangan \textit{trade-off} antara skor metrik dan fungsionalitas model. Meskipun model \textit{Single Multi-Class BERT (Softmax) - Original} mencatatkan skor Macro F1 tertinggi sebesar 0.6203, selisih performanya sangat tipis dibandingkan model \textit{Sigmoid - Original} yang mencapai 0.6114 (selisih $< 0.01$). Namun, secara fungsional, model Sigmoid memiliki keunggulan krusial yaitu kemampuan \textit{multi-label classification}. Dalam interaksi percakapan yang natural, manusia seringkali mengekspresikan emosi yang kompleks atau campuran (misalnya, rasa takut yang bercampur dengan kesedihan). Model Softmax terbatas pada prediksi satu kelas tunggal (\textit{mutually exclusive}), sedangkan model Sigmoid mampu mendeteksi keberadaan beberapa emosi sekaligus dalam satu input teks. Kemampuan ini dinilai lebih bernilai untuk membangun chatbot yang empatik dan responsif terhadap nuansa perasaan pengguna dibandingkan peningkatan skor F1 yang marginal.
+
+\section{Analisis Kinerja Model Qwen dan Qwen-BERT}
+
+Evaluasi kinerja dilakukan melalui eksperimen A/B testing yang melibatkan partisipan manusia untuk membandingkan kualitas respons antara dua model:
+\begin{itemize}
+    \item \textbf{Model A (Baseline):} Qwen 3 1.7B tanpa modul deteksi emosi (respons generik).
+    \item \textbf{Model B (Proposed):} Qwen 3 1.7B yang diperkuat dengan \textit{emotion-aware prompt} berbasis deteksi emosi menggunakan BERT.
+\end{itemize}
+
+Analisis dilakukan secara komprehensif mencakup demografi partisipan, preferensi pengguna secara keseluruhan, uji signifikansi statistik, serta analisis mendalam berdasarkan kategori emosi dan topik percakapan.
+
+\subsection{Demografi Partisipan}
+Eksperimen ini melibatkan total \textbf{28 partisipan unik} yang memberikan penilaian terhadap respons chatbot. Profil demografis partisipan adalah sebagai berikut:
+\begin{itemize}
+    \item \textbf{Gender:} Mayoritas partisipan adalah Laki-laki (78.6\%), sedangkan Perempuan sebesar 21.4\%.
+    \item \textbf{Usia:} Rata-rata usia partisipan adalah 21.4 tahun (SD = 0.69), dengan rentang usia 20 hingga 23 tahun.
+    \item \textbf{Latar Belakang Akademik:} Sebagian besar partisipan berasal dari program studi Informatika (92.9\%), diikuti oleh Sistem Informasi (3.6\%) dan Desain Komunikasi Visual (3.6\%).
+    \item \textbf{Angkatan:} Mayoritas partisipan berasal dari angkatan 2021 (92.9\%).
+\end{itemize}
+
+Visualisasi distribusi demografi partisipan dapat dilihat pada Gambar \ref{fig:demographics}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{../data/demographics.png}
+    \caption{Distribusi Demografi Partisipan (Gender, Usia, dan Angkatan)}
+    \label{fig:demographics}
+\end{figure}
+
+Data ini menunjukkan bahwa partisipan didominasi oleh mahasiswa tingkat akhir dengan latar belakang teknis, yang mungkin memiliki ekspektasi tertentu terhadap kinerja sistem AI.
+
+\subsection{Preferensi Pengguna Secara Keseluruhan}
+Berdasarkan total interaksi yang terkumpul ($N = 77$), diperoleh hasil preferensi sebagai berikut:
+\begin{itemize}
+    \item \textbf{Model B (Emotion-Based):} Dipilih sebanyak 40 kali ($51.9\%$).
+    \item \textbf{Model A (Generic):} Dipilih sebanyak 37 kali ($48.1\%$).
+\end{itemize}
+Rasio preferensi (B:A) tercatat sebesar \textbf{1.08:1}, yang mengindikasikan kecenderungan pengguna untuk sedikit lebih menyukai respons dengan penyesuaian emosi. Distribusi preferensi ini divisualisasikan pada Gambar \ref{fig:overall_preference}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../data/overall_preference.png}
+    \caption{Distribusi Preferensi Pengguna (Model A vs Model B)}
+    \label{fig:overall_preference}
+\end{figure}
+
+\subsection{Uji Signifikansi Statistik}
+Untuk memvalidasi apakah perbedaan preferensi tersebut signifikan secara statistik dan bukan kebetulan semata, dilakukan serangkaian pengujian statistik.
+
+\subsubsection{Uji Binomial (Interaction-Level)}
+Uji ini menguji hipotesis nol bahwa pengguna tidak memiliki preferensi khusus ($p=0.5$).
+\[
+H_0: p = 0.5
+\]
+Hasil pengujian menghasilkan nilai $p$-value sebesar \textbf{0.8199}. Karena $p > 0.05$, maka perbedaan preferensi ini \textbf{tidak signifikan secara statistik}. Artinya, belum cukup bukti untuk menyatakan bahwa Model B secara konsisten lebih unggul dibandingkan Model A pada populasi umum.
+
+\subsubsection{Uji Hipotesis Tingkat Pengguna (User-Level)}
+Dilakukan uji \textit{Wilcoxon Signed-Rank Test} pada proporsi preferensi per pengguna untuk menghindari bias dari pengguna yang sangat aktif.
+Hasil uji menghasilkan nilai $p$-value sebesar \textbf{0.7587}. Hal ini mengonfirmasi temuan uji binomial bahwa pada tingkat individu pun, tidak terdapat preferensi yang signifikan secara statistik terhadap salah satu model.
+
+\subsubsection{Ukuran Efek (Effect Size)}
+Nilai \textit{Cohen's h} yang diperoleh adalah \textbf{0.0390}. Berdasarkan standar Cohen, nilai ini masuk dalam kategori \textbf{negligible} (dapat diabaikan). Ini menunjukkan bahwa perbedaan performa antara kedua model, meskipun ada, memiliki dampak praktis yang sangat kecil dalam eksperimen ini.
+
+\subsection{Analisis Berdasarkan Kategori Emosi}
+Analisis lebih dalam dilakukan untuk melihat performa model pada kondisi emosional tertentu. Distribusi preferensi per emosi dapat dilihat pada Gambar \ref{fig:emotion_analysis}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{../data/emotion_analysis.png}
+    \caption{Analisis Preferensi Pengguna Berdasarkan Emosi yang Terdeteksi}
+    \label{fig:emotion_analysis}
+\end{figure}
+
+Uji \textit{Chi-Square of Independence} menghasilkan $\chi^2 = 4.3705$ dengan $p = 0.6267$, yang berarti preferensi pengguna tidak bergantung secara signifikan pada jenis emosi. Namun, terdapat pola deskriptif yang menarik:
+\begin{itemize}
+    \item \textbf{Neutral ($N=38$):} Model B lebih disukai ($57.9\%$). Ini menunjukkan bahwa mekanisme \textit{emotion-aware} tidak mengganggu kualitas respons pada percakapan netral, bahkan cenderung meningkatkannya.
+    \item \textbf{Surprise ($N=25$):} Model A lebih disukai ($60.0\%$). Emosi \textit{surprise} seringkali ambigu (bisa positif atau negatif), dan respons generik mungkin lebih aman dibandingkan respons yang mencoba menebak sentimen di balik kejutan tersebut.
+    \item \textbf{Emosi Negatif Kuat (Anger, Disgust, Fear):} Meskipun jumlah sampel sedikit ($N \le 5$), pengguna cenderung memilih Model B (hingga $100\%$ untuk Disgust dan Fear). Ini mengindikasikan potensi Model B dalam menangani situasi emosional yang intens, di mana empati sangat dibutuhkan.
+\end{itemize}
+
+\subsection{Analisis Berdasarkan Topik Percakapan}
+Konteks topik percakapan juga mempengaruhi preferensi pengguna:
+\begin{itemize}
+    \item \textbf{Politics ($N=8$):} Preferensi tertinggi terhadap Model B ($75.0\%$). Pada topik sensitif, respons yang lebih berhati-hati dan bernuansa (karakteristik Model B) lebih dihargai.
+    \item \textbf{Random/Chitchat ($N=36$):} Model B unggul dengan preferensi $58.3\%$. Dalam percakapan santai, variasi dan "kepribadian" tambahan dari Model B memberikan pengalaman yang lebih menarik.
+    \item \textbf{Games ($N=22$):} Model A lebih disukai ($63.6\%$). Topik ini cenderung membutuhkan jawaban faktual dan objektif, di mana respons generik yang lugas lebih disukai daripada respons yang "berbunga-bunga".
+\end{itemize}
+
+\subsection{Konsistensi Preferensi Pengguna}
+Analisis tingkat pengguna mengungkapkan segmentasi preferensi:
+\begin{itemize}
+    \item \textbf{35.7\% Pengguna} (10 orang) cenderung menyukai Model B (memilih B pada $>60\%$ interaksi).
+    \item \textbf{39.3\% Pengguna} (11 orang) cenderung menyukai Model A (memilih A pada $>60\%$ interaksi).
+    \item \textbf{25.0\% Pengguna} (7 orang) memiliki preferensi campuran (40-60\%).
+\end{itemize}
+Distribusi yang hampir seimbang ini menunjukkan bahwa preferensi terhadap gaya respons chatbot bersifat subjektif. Tidak ada satu model yang "menang mutlak" untuk semua orang; sebagian pengguna menyukai gaya empatik Model B, sementara yang lain lebih nyaman dengan gaya lugas Model A.
+
+\subsection{Analisis Two-Stage Pipeline}
+Sistem menggunakan pendekatan dua tahap: klasifikasi awal \textit{neutral vs. emotional}, kemudian pemetaan emosi spesifik. Analisis ini bertujuan mengevaluasi efektivitas mekanisme \textit{gating} tersebut.
+
+Statistik klasifikasi tahap pertama:
+\begin{itemize}
+    \item \textbf{Emotional:} $50.6\%$ pesan.
+    \item \textbf{Neutral:} $49.4\%$ pesan.
+    \item Rata-rata \textit{confidence score}: \textbf{0.782}.
+\end{itemize}
+
+Visualisasi lengkap mengenai analisis ini disajikan pada Gambar \ref{fig:comprehensive_analysis}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{../data/comprehensive_analysis.png}
+    \caption{Ringkasan Analisis Komprehensif Eksperimen A/B Testing}
+    \label{fig:comprehensive_analysis}
+\end{figure}
+
+

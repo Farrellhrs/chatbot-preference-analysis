@@ -1,0 +1,192 @@
+\chapter{Studi literatur}
+\section{Tinjauan Pustaka}
+Di tabel \ref{tab:literature_review}, terdapat beberapa jurnal yang digunakan sebagai referensi dalam penelitian tentang BERT, LLM seperti Qwen dan LLaMA, Personalisasi LLM, dan berbagai penelitian yang dijadikan sebagai acuan dalam penelitian ini. Setiap baris tabel berisi informasi tentang judul jurnal, penulis, tahun penerbitan, dan ringkasan tentang konten jurnal tersebut.
+\begin{longtable}{|p{0.5cm}|p{3.5cm}|p{10cm}|}
+\caption{Literature Review} \label{tab:literature_review} \\
+\hline
+\textbf{No} & \textbf{Referensi} & \textbf{Ulasan} \\
+\hline
+\endfirsthead
+
+\hline
+\hline
+\textbf{No} & \textbf{Referensi} & \textbf{Ulasan} \\
+\hline
+\endhead
+
+\hline
+1 & Emotion Detection from Tweets Using a Bert and SVM Ensemble Model. U.P.B. Sci. Bull., Series C, Vol. 84, Iss. 1, 2022. Ionuţ-Alexandru Albu, Stelian Spînu & Studi ini membahas deteksi emosi dari tweet menggunakan model ensemble BERT dan SVM. Dataset diperluas dari WASSA dengan menambahkan 1.500 tweet kelas netral agar seimbang. Model SVM menggunakan TF-IDF dan preprocessing konvensional, sedangkan BERT (vanilla, RoBERTa, BERTweet) melalui fine-tuning dengan tokenisasi khusus dan layer dense. Hasil terbaik dicapai oleh model ensemble BERTweet + SVM dengan akurasi 0.91, melebihi model individual (SVM: 0.84, BERTweet: 0.89), serta mencapai 0.94 pada dataset tanpa kelas netral. Keunggulan utama terletak pada kemampuan kombinasi model yang saling melengkapi, namun tantangan muncul dalam performa pada kelas netral dan komputasi model BERT yang intensif. \\
+\hline
+2 & When Large Language Models Meet Personalization: Perspectives of Challenges and Opportunities. Jin Chen et al. (2023) & Artikel ini merupakan studi literatur yang membahas bagaimana LLM dapat merevolusi sistem personalisasi, dengan mengidentifikasi tantangan serta peluang yang muncul. Tidak menggunakan dataset spesifik, melainkan mengkaji berbagai pendekatan dan teori yang ada. Kekuatan utamanya adalah kerangka konseptual yang luas dan eksplorasi mendalam tentang potensi LLM untuk meningkatkan interaksi dan rekomendasi pengguna. Namun, tidak dilakukan eksperimen langsung atau validasi empiris. \\
+\hline
+3 & Efficient Solutions For An Intriguing Failure of LLMs: Long Context Window Does Not Mean LLMs Can Analyze Long Sequences Flawlessly. Peyman Hosseini, Ignacio Castro, Iacopo Ghinassi, Matthew Purver (2024) & Studi ini mengungkap keterbatasan LLM dalam menganalisis teks panjang meskipun memiliki context window besar. Evaluasi dilakukan pada tugas analisis sentimen dan kategorisasi berita menggunakan Claude 3, Gemini Pro, GPT-3.5 Turbo, Llama 3 Instruct, dan Mistral Instruct dengan tiga dataset (GameSpot, 20NewsGroup, BBC News). Ditemukan bahwa performa LLM menurun pada input panjang, dan pendekatan seperti ekstraksi kalimat penting (TextRank) dan diverse summarization meningkatkan akurasi hingga 50\%, sambil menurunkan biaya API hingga 93\% dan latensi 50\%. Studi ini menyoroti bahwa LLM tidak optimal pada input panjang tanpa ringkasan dan mendorong penggunaan strategi penyederhanaan input sebagai solusi praktis. \\
+\hline
+4 & Document Analysis with LLMs: Assessing Performance, Bias, and Nondeterminism in Decision Making. Stephen Price, Danielle L. Cote (2025) & Studi ini mengevaluasi performa LLM (Llama3.1 8B) dalam tugas analisis dokumen dan rekomendasi kandidat berbasis resume. Dengan 30 pertanyaan pada 5 resume, model mencapai akurasi 99.56\% untuk pertanyaan objektif, namun performa menurun drastis pada pertanyaan subjektif. Ditemukan adanya bias terhadap urutan input (primacy bias), preferensi terhadap pengalaman manajerial, dan nondeterminisme tinggi (entropy hingga 1.91). Penyesuaian temperatur mempengaruhi konsistensi tetapi tidak menghilangkan bias. Studi menyimpulkan bahwa meskipun LLM efektif dalam ekstraksi informasi objektif, mereka belum andal untuk pengambilan keputusan subjektif seperti seleksi kandidat. \\
+\hline
+5 & BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova (2019) & Studi ini memperkenalkan BERT (Bidirectional Encoder Representations from Transformers), model pre-training berbasis Transformer yang menyerap konteks dua arah secara mendalam melalui dua tugas: Masked Language Modeling (MLM) dan Next Sentence Prediction (NSP). Berbeda dari GPT (unidirectional) dan ELMo (shallow bidirectional), BERT dilatih menggunakan 3.3 miliar kata dari Wikipedia dan BookCorpus. Hasilnya, BERTLARGE mencetak skor GLUE 80.5, SQuAD 1.1 F1 93.2, dan SQuAD 2.0 F1 83.1, mengungguli state-of-the-art saat itu. Keunggulan utamanya terletak pada arsitektur terpadu dan efektivitas dalam \textit{fine-tuning} di banyak tugas Natural Language Processing (NLP), meskipun pelatihan memerlukan sumber daya komputasi tinggi dan waktu yang lama. \\
+\hline
+\end{longtable}
+
+\section{BERT Untuk Emotion Analysis}
+BERT adalah model \textit{pre-trained deep learning} yang dirancang untuk tugas-tugas NLP. Model ini menggunakan arsitektur Transformer untuk memahami konteks kata dalam sebuah kalimat dengan melihat kata-kata sebelum dan sesudahnya, sehingga mampu menangkap makna kata-kata yang ambigu dengan lebih akurat \cite{kazi2023leveraging}. Seperti yang terlihat pada gambar \ref{fig:arsitektur-bert}, arsitektur transformer BERT merepresentasikan kata berdasarkan hubungan dua arah (kiri-kanan dan kanan-kiri), sehingga mampu menangkap nuansa makna yang kompleks dalam teks. 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.4\textwidth]{Screenshot 2025-05-09 091058.png}
+    \caption{Arsitektur BERT \cite{devlin2019bert}}
+    \label{fig:arsitektur-bert}
+\end{figure}
+
+\subsection{Arsitektur}
+\begin{enumerate}
+\item \textbf{Transformer Structure:} BERT dibangun berdasarkan arsitektur Transformer, yang mengandalkan mekanisme \textit{self-attention} untuk memproses urutan teks. Mekanisme ini memungkinkan BERT untuk memahami keseluruhan konteks dari suatu kata dalam kalimat, tidak hanya kata-kata sebelumnya \cite{devlin2019bert}.
+
+\item \textbf{Bidirectional} adalah hal yang membuat BERT berbeda dengan model NLP tradisional yang hanya membaca teks secara satu arah (kiri ke kanan atau kanan ke kiri), BERT memproses teks secara dua arah (\textit{bidirectional}). Pendekatan ini membuat BERT mampu menangkap makna kata berdasarkan konteks di sekelilingnya, sehingga menghasilkan representasi bahasa yang lebih akurat \cite{podkorytov2020effects}.
+
+\item \textbf{Layers dan Embedding}: arsitektur BERT terdiri dari beberapa lapisan Transformer. Setiap lapisan bertugas untuk memperdalam pemahaman terhadap representasi teks input dengan menangkap berbagai tingkat informasi linguistik. Embedding yang dihasilkan oleh BERT bersifat kontekstual, artinya representasi dari suatu kata dapat berubah tergantung pada konteks kemunculannya \cite{podkorytov2020effects}.
+\end{enumerate}
+
+\subsection{Pre-training dan Fine-tuning}
+
+Pada tahap pre-training, BERT dilatih menggunakan dua tugas utama, yaitu:
+
+\begin{enumerate}
+  \item \textbf{Masked Language Modeling (MLM)}, sebagian kata dalam kalimat input akan di mask, lalu model akan dilatih untuk menebak kata yang hilang tersebut berdasarkan konteks yang ada di sekitar kata tersebut. Proses ini akan melatih BERT untuk memahami hubungan antar kata dalam kalimat \cite{uribe2022fine}.
+
+  \item \textbf{Next Sentence Prediction (NSP)} di mana BERT juga dilatih untuk memprediksi apakah dua kalimat saling berurutan dalam sebuah teks. Hal ini membantu BERT memahami hubungan antar kalimat dan berguna untuk tugas-tugas seperti \textit{Question Answering} dan \textit{Natural Language Inference} \cite{devlin2019bert}.
+
+  \item \textbf{Fine Tuning}, setelah proses \textit{pretraining} selesai, BERT dapat disesuaikan \textit{(fine-tuned)} untuk berbagai tugas NLP spesifik dengan menambahkan lapisan klasifikasi atau layer tambahan sesuai kebutuhan di atas model yang telah dilatih sebelumnya. Proses \textit{fine-tuning} ini memungkinkan BERT untuk digunakan dalam berbagai aplikasi seperti analisis sentimen, Named Entity Recognition (NER), dan klasifikasi teks \cite{devlin2019bert}.
+\end{enumerate}
+
+BERT telah menjadi model standard dalam analisis emosi karena kemampuannya memahami konteks kata secara mendalam. Dalam konteks klasifikasi emosi, BERT dapat digunakan untuk mengklasifikasikan teks ke dalam kategori emosi seperti \textit{Ekman’s 6 Emotions (happy, sad, angry, fear, surprise, disgust)} atau varian lain seperti 28 kategori dari dataset GoEmotions \cite{ramakrishnan2025improving}. Sebuah studi menunjukkan bahwa Klasifier BERT dengan taksonomi emosi Ekman menggunakan dataset GoEmotion yang mencakup emosi netral memiliki rata-rata presisi makro sebesar 55\% dan sensitivitas sebesar 68\% \cite{soujanya2023comparative}.
+
+\section{Large Language Model}
+
+LLM adalah jaringan neural yang dirancang untuk memahami dan menghasilkan bahasa layaknya manusia. Umumnya, LLM dibangun menggunakan \textit{transformer architecture}, yang telah merevolusi tugas-tugas dalam bidang NLP \cite{sindhu2024evolution}.
+
+\subsection*{Komponen dari LLM}
+\begin{enumerate}
+    \item \textbf{Transformers} adalah dasar arsitektur atau tulang punggung dari LLM, arsitektur transformer menggunakan mekanisme \textit{self-attention} untuk memproses data masukan seperti yang terlihat pada gambar \ref{fig:transformer}. Ini memungkinkan model untuk memberikan bobot pada kata-kata tertentu dalam kalimat, sehingga memahami konteks dan menghasilkan teks yang koheren \cite{sindhu2024evolution}.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.4\textwidth]{transformer architecture.png}
+        \caption{Arsitektur Transformer \cite{vaswani2017attention}}
+        \label{fig:transformer}
+    \end{figure}
+    
+    \item \textbf{Parameter} LLM memiliki jumlah parameter yang sangat besar yang dapat mecapai ratusan miliar. Parameter ini memungkinkan model menangkap pola bahasa yang kompleks sehingga mampu melakukan berbagai tugas seperti generasi teks, penerjemahan, dan menjawab pertanyaan \cite{sindhu2024evolution}.
+    
+    \item \textbf{Self-Attention Mechanism} merupakan mekanisme yang memungkinkan model untuk fokus pada bagian - bagian tertentu dari input teks, memahami hubungan antar kata tanpa bergantung pada urutan posisi dalam kalimat \cite{chen2024research}.
+\end{enumerate}
+
+\subsection*{Teknik Pelatihan dan Optimisasi untuk LLM}
+\begin{enumerate}
+    \item \textbf{Pre-training dan Fine-tuning}, LLM awalnya dilatih pada sejumlah besar data teks untuk mempelajari pola bahasa secara umum (\textit{pre-training}). Setelah itu, model dapat disesuaikan pada tugas atau domain tertentu untuk meningkatkan kinerja spesifik (\textit{fine-tuning}) \cite{singh2024building, h2024technical}.
+    
+    \item \textbf{Parameter Efficient Fine Tuning (PEFT)}, teknik ini digunakan untuk melakukan \textit{fine-tuning} tanpa memerlukan sumber daya komputasi yang besar, sangat berguna untuk tugas yang bersifat domain-spesifik \cite{h2024technical}.
+    
+    \item \textbf{Sparsity Techniques}, dengan menerapkan \textit{sparsity}, model dapat mengurangi jumlah parameter dan beban komputasi tanpa mengorbankan performa secara signifikan. Contohnya adalah \textit{sparse matrix multiplication} dan \textit{pruning} \cite{chen2024research}.
+    
+    \item \textbf{Quantization} yaitu Mengubah bobot model dan fungsi aktivasi dari representasi presisi tinggi ke presisi rendah untuk mengurangi penggunaan memori dan meningkatkan efisiensi komputasi \cite{chen2024research}.
+    
+    \item \textbf{Distributed Training} dengan menggunakan \textit{data parallelism} dan \textit{model parallelism} untuk mengoptimalkan pemanfaatan sumber daya komputasi lintas beberapa mesin, sehingga waktu pelatihan dapat dikurangi secara signifikan \cite{chen2024research}.
+\end{enumerate}
+
+\section{Model Emosi Ekman}
+
+\textbf{Paul Ekman} mengemukakan bahwa terdapat enam emosi dasar yang dikenali secara universal di berbagai budaya. Keenam emosi tersebut adalah \textit{happy, sad, angry, fear, surprise,} dan \textit{disgust} \cite{martinez2021identification}.
+
+\subsection*{Karakteristik dan Universalitas}
+Teori Ekman menyatakan bahwa keenam emosi ini bersifat bawaan (\textit{innate}) dan memiliki fungsi adaptif, yakni berevolusi untuk membantu manusia merespons tantangan maupun peluang dari lingkungan sekitar. Keenam emosi ini dianggap sebagai kategori yang terpisah dan menjadi unit dasar dalam sistem emosi \cite{wang2019perceptual}. Berbagai studi lintas budaya telah mendukung bahwa ekspresi dan pengenalan terhadap emosi-emosi ini bersifat universal \cite{burke2017there}.
+
+\subsection*{Dasar Neural dan Fisiologis}
+
+Penelitian menunjukkan bahwa emosi-emosi dasar ini dapat dibedakan melalui respons fisiologis dan aktivitas saraf tertentu. Misalnya, tiap emosi memicu area otak yang berbeda, dan aktivitas ini dapat diamati menggunakan alat seperti \textit{Electroencephalogram} (EEG) \cite{xie2022brain}. Studi \textit{functional imaging} juga telah berhasil mengidentifikasi subsistem neural yang terkait dengan pengenalan emosi, terutama pada emosi seperti ketakutan dan jijik \cite{hennenlotter2006partly}.
+
+\subsection*{Kompleksitas Emosi}
+
+Meskipun secara teoretis emosi-emosi dasar bersifat terpisah, beberapa di antaranya dapat saling tertukar karena memiliki ciri yang mirip. Contohnya, emosi terkejut dan takut sering kali membingungkan dalam berbagai studi \cite{wang2019perceptual}. Selain itu, meskipun model Ekman berfokus pada enam emosi dasar, ada bukti bahwa emosi yang lebih kompleks dapat muncul sebagai hasil perpaduan atau variasi dari emosi dasar tersebut \cite{strachan2017psychological}.
+
+\section{Dataset GoEmotions}
+Dataset GoEmotions, yang dikembangkan oleh Google Research, merupakan sumber data kunci dalam penelitian ini. Dataset ini berisi 58.000 komentar Reddit yang dilabeli secara manual ke dalam 28 kategori emosi \cite{zhang2024performance}. Untuk menyederhanakan analisis, terdapat pemetaan untuk 28 kategori tersebut ke dalam enam emosi dasar Ekman. Misalnya, emosi seperti \textit{excitement} (kegembiraan) dan \textit{gratitude} (terima kasih) digabungkan ke dalam kategori \textit{joy} \cite{ramakrishnan2025improving}.
+
+\section{Precision}
+Precision adalah metrik yang mengukur seberapa akurat model dalam memprediksi kelas positif. Precision ($P$) dirumuskan dengan rumus matematis \ref{eq:precision}:
+\begin{equation}
+  P = \frac{\mathrm{TP}}{\mathrm{TP} + \mathrm{FP}} \label{eq:precision}
+\end{equation}
+di mana:
+\begin{enumerate}
+  \item \textbf{True Positive (TP)}: jumlah data positif yang diprediksi benar sebagai positif \cite{van1979information,sokolova2009systematic}.
+  \item \textbf{False Positive (FP)}: jumlah data negatif yang salah diprediksi sebagai positif \cite{van1979information,sokolova2009systematic}.
+\end{enumerate}
+
+\section{Recall}
+Recall adalah metrik yang mengukur kemampuan model dalam menemukan kembali informasi yang relevan. Recall ($R$) dirumuskan dengan rumus matematis \ref{eq:recall}:
+\begin{equation}
+  R = \frac{\mathrm{TP}}{\mathrm{TP} + \mathrm{FN}} \label{eq:recall}
+\end{equation}
+di mana:
+\begin{enumerate}
+  \item \textbf{True Positive (TP)}: jumlah data positif yang diprediksi benar sebagai positif \cite{van1979information,sokolova2009systematic}.
+  \item \textbf{False Negative (FN)}: jumlah data positif yang salah diprediksi sebagai negatif \cite{van1979information,sokolova2009systematic}.
+\end{enumerate}
+
+\section{F1 Score}
+F1 Score atau $F_1$ adalah rata‑rata harmonik dari Precision dan Recall, yang memberikan gambaran keseimbangan antara kedua metrik tersebut. Rumus F1 Score ditunjukkan pada persamaan \ref{eq:F1rumus}:
+\begin{align}
+  F_{1}
+  = 2 \cdot \frac{P\,R}{P + R}
+  = \frac{2\,\mathrm{TP}}{2\,\mathrm{TP} + \mathrm{FP} + \mathrm{FN}},
+  \label{eq:F1rumus}
+\end{align}
+Dalam klasifikasi multi‑kelas, F1 Score yang digunakan adalah \textbf{Macro‑Average}, yaitu rata‑rata aritmetika F1 per kelas, yang memperlakukan semua kelas sama pentingnya \cite{sokolova2009systematic}.
+
+\section{A/B Testing}
+A/B testing, yang juga dikenal sebagai pengujian \textit{split} atau \textit{bucket}, adalah metode yang digunakan untuk membandingkan dua versi dari suatu produk atau fitur guna mengetahui mana yang memberikan hasil lebih baik berdasarkan keterlibatan atau kepuasan pengguna \cite{watanabe2017automated}. Dalam proses ini, pengguna secara acak dibagi ke dalam dua kelompok: Grup A (kontrol) dan Grup B (perlakuan), lalu respons mereka diukur untuk menilai efektivitas perubahan yang dilakukan \cite{hoffmann2024b}, misalnya respons generik atau respons emosi. Tujuan utamanya adalah untuk mengidentifikasi varian yang secara signifikan meningkatkan metrik kinerja tertentu, seperti tingkat klik (\emph{click-through rate}), retensi, atau kepuasan pengguna \cite{kohavi2007practical}.
+
+\subsection*{Desain Eksperimen}
+Desain A/B testing terdiri dari beberapa langkah kunci:
+\begin{enumerate}
+  \item \textbf{Penentuan hipotesis:} merumuskan hipotesis nol (\(H_0\)) dan hipotesis alternatif (\(H_1\)) terkait perbandingan varian \cite{chow2017sample}.
+  \item \textbf{Pembagian sampel:} randomisasi pengguna ke dalam grup kontrol (A) dan grup perlakuan (B) untuk menghindari bias seleksi \cite{kohavi2015online}.
+  \item \textbf{Pengumpulan data:} menyusun metrik primer (misalnya skor kepuasan) dan metrik sekunder (misalnya waktu respons) yang akan diukur \cite{kohavi2015online}.
+  \item \textbf{Analisis statistik:} melakukan uji-t, chi-square, atau Bayesian analysis untuk menentukan signifikansi perbedaan hasil antar varian \cite{kohavi2015online}.
+  \item \textbf{Interpretasi dan keputusan:} memutuskan varian mana yang akan diadopsi berdasarkan signifikansi dan \textit{effect size} \cite{kohavi2015online}.
+\end{enumerate}
+
+\subsection*{Rumus dan Analisis Statistik}
+Untuk melakukan analisis hasil A/B testing secara kuantitatif, penelitian ini menggunakan beberapa uji statistik yang relevan dengan distribusi data non-parametrik dan data kategorikal. Uji yang digunakan meliputi \textit{Binomial Test}, \textit{Wilcoxon Signed-Rank Test}, \textit{Chi-Square Test}, dan \textit{Cohen's h} untuk mengukur \textit{effect size}.
+
+\subsubsection*{Uji Binomial (Binomial Test)}
+Uji Binomial digunakan untuk menguji hipotesis pada data biner (dua kategori), seperti preferensi pengguna antara Respons A dan Respons B. Rumus probabilitas binomial adalah:
+\begin{equation}
+  P(X=k) = \binom{n}{k} p^k (1-p)^{n-k}
+  \label{eq:binomial}
+\end{equation}
+di mana $n$ adalah jumlah total percobaan, $k$ adalah jumlah keberhasilan (memilih B), dan $p$ adalah probabilitas hipotesis nol (biasanya 0.5 untuk peluang acak).
+
+\subsubsection*{Uji Wilcoxon Signed-Rank}
+Karena data preferensi pengguna mungkin tidak berdistribusi normal, digunakan uji non-parametrik Wilcoxon Signed-Rank untuk membandingkan dua sampel berpasangan (proporsi pilihan A vs B per pengguna). Statistik uji $W$ dihitung sebagai:
+\begin{equation}
+  W = \sum_{i=1}^{N_r} [\text{sgn}(x_{2,i} - x_{1,i}) \cdot R_i]
+  \label{eq:wilcoxon}
+\end{equation}
+di mana $R_i$ adalah peringkat dari selisih absolut pasangan data, dan sgn adalah fungsi tanda.
+
+\subsubsection*{Uji Chi-Square ($\chi^2$)}
+Uji Chi-Square digunakan untuk menentukan apakah ada perbedaan signifikan dalam preferensi pengguna berdasarkan kategori tertentu (misalnya, jenis emosi atau topik percakapan). Rumusnya adalah:
+\begin{equation}
+  \chi^2 = \sum \frac{(O_i - E_i)^2}{E_i}
+  \label{eq:chisquare}
+\end{equation}
+di mana $O_i$ adalah frekuensi observasi dan $E_i$ adalah frekuensi ekspektasi.
+
+\subsubsection*{Cohen’s h (Effect Size)}
+Untuk mengukur besarnya perbedaan antara dua proporsi, digunakan Cohen's h. Berbeda dengan Cohen's d yang digunakan untuk rata-rata, Cohen's h dirumuskan sebagai:
+\begin{equation}
+  h = 2(\arcsin\sqrt{p_1} - \arcsin\sqrt{p_2})
+  \label{eq:cohenh}
+\end{equation}
+Nilai $h$ memberikan interpretasi seberapa besar efek perbedaan proporsi tersebut (misal: 0.2 kecil, 0.5 sedang, 0.8 besar) \cite{cohen2013statistical}.
+.

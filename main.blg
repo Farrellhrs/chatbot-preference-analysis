@@ -1,0 +1,82 @@
+This is BibTeX, Version 0.99d
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+Reallocating 'name_of_file' (item size: 1) to 10 items.
+A level-1 auxiliary file: Cover.aux
+Reallocating 'name_of_file' (item size: 1) to 22 items.
+A level-1 auxiliary file: Lembar-Pengesahan.aux
+Reallocating 'name_of_file' (item size: 1) to 24 items.
+A level-1 auxiliary file: lembar-orisinalitas.aux
+Reallocating 'name_of_file' (item size: 1) to 17 items.
+A level-1 auxiliary file: Abstrak-Indo.aux
+Reallocating 'name_of_file' (item size: 1) to 20 items.
+A level-1 auxiliary file: Abstrak-English.aux
+Reallocating 'name_of_file' (item size: 1) to 19 items.
+A level-1 auxiliary file: kata-pengantar.aux
+Reallocating 'name_of_file' (item size: 1) to 16 items.
+A level-1 auxiliary file: Pendahuluan.aux
+Reallocating 'name_of_file' (item size: 1) to 19 items.
+A level-1 auxiliary file: Kajian-Pustaka.aux
+Reallocating 'name_of_file' (item size: 1) to 15 items.
+A level-1 auxiliary file: Metodologi.aux
+Reallocating 'name_of_file' (item size: 1) to 20 items.
+A level-1 auxiliary file: Hasil-Percobaan.aux
+Reallocating 'name_of_file' (item size: 1) to 25 items.
+A level-1 auxiliary file: Kesimpulan-Dan-Saran.aux
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+The style file: IEEEtran.bst
+Reallocating 'name_of_file' (item size: 1) to 11 items.
+Reallocating 'name_of_file' (item size: 1) to 13 items.
+A level-1 auxiliary file: Lampiran.aux
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'wiz_functions' (item size: 4) to 6000 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Database file #1: References.bib
+-- IEEEtran.bst version 1.14 (2015/08/26) by Michael Shell.
+-- http://www.michaelshell.org/tex/ieeetran/bibtex/
+-- See the "IEEEtran_bst_HOWTO.pdf" manual for usage information.
+
+Done.
+You've used 40 entries,
+            4087 wiz_defined-function locations,
+            1053 strings with 16211 characters,
+and the built_in function-call counts, 30025 in all, are:
+= -- 2370
+> -- 707
+< -- 254
++ -- 390
+- -- 124
+* -- 1394
+:= -- 4418
+add.period$ -- 90
+call.type$ -- 40
+change.case$ -- 37
+chr.to.int$ -- 618
+cite$ -- 40
+duplicate$ -- 2134
+empty$ -- 2543
+format.name$ -- 147
+if$ -- 7052
+int.to.chr$ -- 0
+int.to.str$ -- 40
+missing$ -- 361
+newline$ -- 145
+num.names$ -- 40
+pop$ -- 881
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 2
+skip$ -- 2327
+stack$ -- 0
+substring$ -- 1490
+swap$ -- 1703
+text.length$ -- 48
+text.prefix$ -- 0
+top$ -- 5
+type$ -- 40
+warning$ -- 0
+while$ -- 152
+width$ -- 42
+write$ -- 390

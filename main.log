@@ -1,0 +1,3591 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.12.6)  9 DEC 2025 14:31
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**./main.tex
+(main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-11-06>
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/base\book.cls
+Document Class: book 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/base\bk12.clo
+File: bk12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count275
+\c@chapter=\count276
+\c@section=\count277
+\c@subsection=\count278
+\c@subsubsection=\count279
+\c@paragraph=\count280
+\c@subparagraph=\count281
+\c@figure=\count282
+\c@table=\count283
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen148
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks17
+\inpenc@posthook=\toks18
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/sectsty\sectsty.sty
+Package: sectsty 2002/02/25 v2.0.2 Commands to change all sectional heading sty
+les
+
+
+LaTeX Warning: Command \underbar  has changed.
+               Check if current package is valid.
+
+
+LaTeX Warning: Command \underline  has changed.
+               Check if current package is valid.
+
+) (C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks19
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen149
+\Gin@req@width=\dimen150
+) (C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count284
+\float@exts=\toks20
+\float@box=\box53
+\@float@everytoks=\toks21
+\@floatcapt=\box54
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf.s
+ty
+Package: epstopdf 2020-01-24 v2.11 Conversion with epstopdf on the fly (HO)
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+) (C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/grfext\grfext.sty
+Package: grfext 2019/12/03 v1.3 Manage graphics extensions (HO)
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+))
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+))
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+ (C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+Package grfext Info: Graphics extension search list:
+(grfext)             [.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPE
+G,.JBIG2,.JB2,.eps]
+(grfext)             \AppendGraphicsExtensions on input line 504.
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+)))
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/algorithms\algorithm.st
+y
+Package: algorithm 2009/08/24 v0.1 Document Style `algorithm' - floating enviro
+nment
+ (C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+)
+\@float@every@algorithm=\toks22
+\c@algorithm=\count285
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/algorithmicx\algpseudoc
+ode.sty
+Package: algpseudocode 
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/algorithmicx\algorithmi
+cx.sty
+Package: algorithmicx 2005/04/27 v1.2 Algorithmicx
+
+Document Style algorithmicx 1.2 - a greatly improved `algorithmic' style
+\c@ALG@line=\count286
+\c@ALG@rem=\count287
+\c@ALG@nested=\count288
+\ALG@tlm=\skip51
+\ALG@thistlm=\skip52
+\c@ALG@Lnr=\count289
+\c@ALG@blocknr=\count290
+\c@ALG@storecount=\count291
+\c@ALG@tmpcounter=\count292
+\ALG@tmplength=\skip53
+)
+Document Style - pseudocode environments for use with the `algorithmicx' style
+) (C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
+\col@sep=\dimen151
+\ar@mcellbox=\box55
+\extrarowheight=\dimen152
+\NC@list=\toks23
+\extratabsurround=\skip54
+\backup@length=\skip55
+\ar@cellbox=\box56
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+) (C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colortbl.sty
+Package: colortbl 2024/10/29 v1.0k Color table columns (DPC)
+\everycr=\toks24
+\minrowclearance=\skip56
+\rownum=\count293
+) (C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/anysize\anysize.sty
+Package: anysize 1994/08/13 setting margin sizes
+
+document style option `anysize' loaded
+Michael Salzenberg, Thomas Esser, Dirk Hillbrecht
+Version 1.0, Aug 13, 1994
+\@Leftmargin=\dimen153
+\@Rightmargin=\dimen154
+\@Topmargin=\dimen155
+\@Bottommargin=\dimen156
+) (C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2025/07/09 v2.17z AMS math features
+\@mathmargin=\skip57
+
+For additional information on amsmath, use the `?' option.
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks25
+\ex@=\dimen157
+))
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen158
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count294
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count295
+\leftroot@=\count296
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count297
+\DOTSCASE@=\count298
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box57
+\strutbox@=\box58
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen159
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count299
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count300
+\dotsspace@=\muskip17
+\c@parentequation=\count301
+\dspbrk@lvl=\count302
+\tag@help=\toks26
+\row@=\count303
+\column@=\count304
+\maxfields@=\count305
+\andhelp@=\toks27
+\eqnshift@=\dimen160
+\alignsep@=\dimen161
+\tagshift@=\dimen162
+\tagwidth@=\dimen163
+\totwidth@=\dimen164
+\lineht@=\dimen165
+\@envbody=\toks28
+\multlinegap=\skip58
+\multlinetaggap=\skip59
+\mathdisplay@stack=\toks29
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
+Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
+\LTleft=\skip60
+\LTright=\skip61
+\LTpre=\skip62
+\LTpost=\skip63
+\LTchunksize=\count306
+\LTcapwidth=\dimen166
+\LT@head=\box59
+\LT@firsthead=\box60
+\LT@foot=\box61
+\LT@lastfoot=\box62
+\LT@gbox=\box63
+\LT@cols=\count307
+\LT@rows=\count308
+\c@LT@tables=\count309
+\c@LT@chunks=\count310
+\LT@p@ftn=\toks30
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+Package: babel 2025/11/09 v25.15 The multilingual framework for LuaLaTeX, pdfLa
+TeX and XeLaTeX
+\babel@savecnt=\count311
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input li
+ne 2050.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input li
+ne 2052.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input lin
+e 2054.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input lin
+e 2055.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) 
+on input line 2056.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) 
+on input line 2058.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) 
+on input line 2083.
+\U@D=\dimen167
+\l@unhyphenated=\language79
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count312
+Package babel Info: Configuration files are deprecated, as
+(babel)             they can break document portability.
+(babel)             Reported on input line 4175.
+
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of
+ babel
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/invalid\
+babel-bahasa.tex)
+
+Package babel Warning: Name 'bahasa' is deprecated.
+(babel)                Use 'indonesian' instead.
+(babel)                Reported on input line 4298.
+
+Package babel Info: Importing font and identification data for bahasa
+(babel)             from babel-id.ini. Reported on input line 4298.
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/babel-indonesian\indone
+sian.ldf
+Language: indonesian 2025/06/01 v1.0n Bahasa Indonesia support from the babel s
+ystem
+))
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/tools\indentfirst.sty
+Package: indentfirst 2023/07/02 v1.03 Indent first paragraph (DPC)
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+)
+\Gm@cnth=\count313
+\Gm@cntv=\count314
+\c@Gm@tempcnt=\count315
+\Gm@bindingoffset=\dimen168
+\Gm@wd@mp=\dimen169
+\Gm@odd@mp=\dimen170
+\Gm@even@mp=\dimen171
+\Gm@layoutwidth=\dimen172
+\Gm@layoutheight=\dimen173
+\Gm@layouthoffset=\dimen174
+\Gm@layoutvoffset=\dimen175
+\Gm@dimlist=\toks31
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
+Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
+\multirow@colwidth=\skip64
+\multirow@cntb=\count316
+\multirow@dima=\skip65
+\bigstrutjot=\dimen176
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/tools\hhline.sty
+Package: hhline 2020/01/04 v2.04 Table rule package (DPC)
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.sty
+Package: titlesec 2025/01/04 v2.17 Sectioning titles
+\ttl@box=\box64
+\beforetitleunit=\skip66
+\aftertitleunit=\skip67
+\ttl@plus=\dimen177
+\ttl@minus=\dimen178
+\ttl@toksa=\toks32
+\titlewidth=\dimen179
+\titlewidthlast=\dimen180
+\titlewidthfirst=\dimen181
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count317
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen182
+\lightrulewidth=\dimen183
+\cmidrulewidth=\dimen184
+\belowrulesep=\dimen185
+\belowbottomsep=\dimen186
+\aboverulesep=\dimen187
+\abovetopsep=\dimen188
+\cmidrulesep=\dimen189
+\cmidrulekern=\dimen190
+\defaultaddspace=\dimen191
+\@cmidla=\count318
+\@cmidlb=\count319
+\@aboverulesep=\dimen192
+\@belowrulesep=\dimen193
+\@thisruleclass=\count320
+\@lastruleclass=\count321
+\@thisrulewidth=\dimen194
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+) (C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+) (C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2025-06-21 v2.57 Cross-referencing by name of section
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+)
+\c@section@level=\count322
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen195
+\Hy@linkcounter=\count323
+\Hy@pagecounter=\count324
+ (C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2025-07-12 v7.01o Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+) (C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count325
+ (C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2025-07-12 v7.01o Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Option `bookmarks' set `true' on input line 4066.
+Package hyperref Info: Option `hypertexnames' set `false' on input line 4066.
+Package hyperref Info: Option `debug' set `true' on input line 4066.
+Package hyperref Info: Hyper figures OFF on input line 4195.
+Package hyperref Info: Link nesting OFF on input line 4200.
+Package hyperref Info: Hyper index ON on input line 4203.
+Package hyperref Info: Plain pages OFF on input line 4210.
+Package hyperref Info: Backreferencing OFF on input line 4215.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4462.
+\c@Hy@tempcnt=\count326
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4801.
+\XeTeXLinkMargin=\dimen196
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count327
+\Field@Width=\dimen197
+\Fld@charsize=\dimen198
+Package hyperref Info: Hyper figures OFF on input line 6078.
+Package hyperref Info: Link nesting OFF on input line 6083.
+Package hyperref Info: Hyper index ON on input line 6086.
+Package hyperref Info: backreferencing OFF on input line 6093.
+Package hyperref Info: Link coloring OFF on input line 6098.
+Package hyperref Info: Link coloring with OCG OFF on input line 6103.
+Package hyperref Info: PDF/A mode OFF on input line 6108.
+\Hy@abspage=\count328
+\c@Item=\count329
+\c@Hfootnote=\count330
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2025-07-12 v7.01o Hyperref driver for pdfTeX
+\Fld@listcount=\count331
+\c@bookmark@seq@number=\count332
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+84.
+)
+\Hy@SectionHShift=\skip68
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/bookmark\bookmark.sty
+Package: bookmark 2023-12-10 v1.31 PDF bookmarks (HO)
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/bookmark\bkm-pdftex.def
+File: bkm-pdftex.def 2023-12-10 v1.31 bookmark driver for pdfTeX and luaTeX (HO
+)
+\BKM@id=\count333
+)) (C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
+Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
+\TX@col@width=\dimen199
+\TX@old@table=\dimen256
+\TX@old@col=\dimen257
+\TX@target=\dimen258
+\TX@delta=\dimen259
+\TX@cols=\count334
+\TX@ftn=\toks33
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip69
+\enit@outerparindent=\dimen260
+\enit@toks=\toks34
+\enit@inbox=\box65
+\enit@count@id=\count335
+\enitdp@description=\count336
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.
+sty
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.st
+y
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
+-common.tex
+\pgfutil@everybye=\toks35
+\pgfutil@tempdima=\dimen261
+\pgfutil@tempdimb=\dimen262
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
+-latex.def
+\pgfutil@abb=\box66
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.
+code.tex
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
+Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
+))
+Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.
+sty
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.
+sty
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s.code.tex
+Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+.code.tex
+\pgfkeys@pathtoks=\toks36
+\pgfkeys@temptoks=\toks37
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+libraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks38
+))
+\pgf@x=\dimen263
+\pgf@y=\dimen264
+\pgf@xa=\dimen265
+\pgf@ya=\dimen266
+\pgf@xb=\dimen267
+\pgf@yb=\dimen268
+\pgf@xc=\dimen269
+\pgf@yc=\dimen270
+\pgf@xd=\dimen271
+\pgf@yd=\dimen272
+\w@pgf@writea=\write3
+\r@pgf@reada=\read3
+\c@pgf@counta=\count337
+\c@pgf@countb=\count338
+\c@pgf@countc=\count339
+\c@pgf@countd=\count340
+\t@pgf@toka=\toks39
+\t@pgf@tokb=\toks40
+\t@pgf@tokc=\toks41
+\pgf@sys@id@count=\count341
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.c
+fg
+File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
+)
+Driver file for pgf: pgfsys-pdftex.def
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s-pdftex.def
+File: pgfsys-pdftex.def 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s-common-pdf.def
+File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+ssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfsyssoftpath@smallbuffer@items=\count342
+\pgfsyssoftpath@bigbuffer@items=\count343
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+sprotocol.code.tex
+File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+e.code.tex
+Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code
+.tex
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.
+code.tex)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparse
+r.code.tex
+\pgfmath@dimen=\dimen273
+\pgfmath@count=\count344
+\pgfmath@box=\box67
+\pgfmath@toks=\toks42
+\pgfmath@stack@operand=\toks43
+\pgfmath@stack@operation=\toks44
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.code.tex)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.basic.code.tex)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.trigonometric.code.tex)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.random.code.tex)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.comparison.code.tex)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.base.code.tex)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.round.code.tex)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.misc.code.tex)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.integerarithmetics.code.tex)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.
+code.tex)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat
+.code.tex
+\c@pgfmathroundto@lastzeros=\count345
+))
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.
+tex)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epoints.code.tex
+File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@picminx=\dimen274
+\pgf@picmaxx=\dimen275
+\pgf@picminy=\dimen276
+\pgf@picmaxy=\dimen277
+\pgf@pathminx=\dimen278
+\pgf@pathmaxx=\dimen279
+\pgf@pathminy=\dimen280
+\pgf@pathmaxy=\dimen281
+\pgf@xx=\dimen282
+\pgf@xy=\dimen283
+\pgf@yx=\dimen284
+\pgf@yy=\dimen285
+\pgf@zx=\dimen286
+\pgf@zy=\dimen287
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@path@lastx=\dimen288
+\pgf@path@lasty=\dimen289
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathusage.code.tex
+File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@shorten@end@additional=\dimen290
+\pgf@shorten@start@additional=\dimen291
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+escopes.code.tex
+File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfpic=\box68
+\pgf@hbox=\box69
+\pgf@layerbox@main=\box70
+\pgf@picture@serial@count=\count346
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+egraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgflinewidth=\dimen292
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+etransformations.code.tex
+File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@pt@x=\dimen293
+\pgf@pt@y=\dimen294
+\pgf@pt@temp=\dimen295
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+equick.code.tex
+File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eobjects.code.tex
+File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+earrows.code.tex
+File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfarrowsep=\dimen296
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eshade.code.tex
+File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@max=\dimen297
+\pgf@sys@shading@range@num=\count347
+\pgf@shadingcount=\count348
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eimage.code.tex
+File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eexternal.code.tex
+File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfexternal@startupbox=\box71
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+elayers.code.tex
+File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+etransparency.code.tex
+File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epatterns.code.tex
+File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+erdf.code.tex
+File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+shapes.code.tex
+File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfnodeparttextbox=\box72
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+plot.code.tex
+File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
+mp-version-0-65.sty
+Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@nodesepstart=\dimen298
+\pgf@nodesepend=\dimen299
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
+mp-version-1-18.sty
+Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
+))
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.st
+y
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.s
+ty
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+.code.tex))
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code
+.tex))
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.
+code.tex
+Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
+\pgffor@iter=\dimen300
+\pgffor@skip=\dimen301
+\pgffor@stack=\toks45
+\pgffor@toks=\toks46
+))
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z\tikz.code.tex
+Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+aryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@plot@mark@count=\count349
+\pgfplotmarksize=\dimen302
+)
+\tikz@lastx=\dimen303
+\tikz@lasty=\dimen304
+\tikz@lastxsaved=\dimen305
+\tikz@lastysaved=\dimen306
+\tikz@lastmovetox=\dimen307
+\tikz@lastmovetoy=\dimen308
+\tikzleveldistance=\dimen309
+\tikzsiblingdistance=\dimen310
+\tikz@figbox=\box73
+\tikz@figbox@bg=\box74
+\tikz@tempbox=\box75
+\tikz@tempbox@bg=\box76
+\tikztreelevel=\count350
+\tikznumberofchildren=\count351
+\tikznumberofcurrentchild=\count352
+\tikz@fig@count=\count353
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+matrix.code.tex
+File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfmatrixcurrentrow=\count354
+\pgfmatrixcurrentcolumn=\count355
+\pgf@matrix@numberofcolumns=\count356
+)
+\tikz@expandcount=\count357
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibraryshapes.geometric.code.tex
+File: tikzlibraryshapes.geometric.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
+pgflibraryshapes.geometric.code.tex
+File: pgflibraryshapes.geometric.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibraryarrows.code.tex
+File: tikzlibraryarrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+aryarrows.code.tex
+File: pgflibraryarrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\arrowsize=\dimen311
+))
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibrarypositioning.code.tex
+File: tikzlibrarypositioning.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty
+Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+
+\f@nch@headwidth=\skip70
+\f@nch@offset@elh=\skip71
+\f@nch@offset@erh=\skip72
+\f@nch@offset@olh=\skip73
+\f@nch@offset@orh=\skip74
+\f@nch@offset@elf=\skip75
+\f@nch@offset@erf=\skip76
+\f@nch@offset@olf=\skip77
+\f@nch@offset@orf=\skip78
+\f@nch@height=\skip79
+\f@nch@footalignment=\skip80
+\f@nch@widthL=\skip81
+\f@nch@widthC=\skip82
+\f@nch@widthR=\skip83
+\@temptokenb=\toks47
+)
+
+! LaTeX Error: Command \Author already defined.
+               Or name \end... illegal, see p.192 of the manual.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.102 ...and{\Author}{Farrell Habibie Putra Haris}
+                                                  
+? 
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def
+File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count358
+) (main.aux (Cover.aux) (Lembar-Pengesahan.aux) (lembar-orisinalitas.aux) (Abst
+rak-Indo.aux) (Abstrak-English.aux) (kata-pengantar.aux)
+(Pendahuluan.aux) (Kajian-Pustaka.aux) (Metodologi.aux) (Hasil-Percobaan.aux)
+(Kesimpulan-Dan-Saran.aux) (Lampiran.aux))
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 116.
+LaTeX Font Info:    ... okay on input line 116.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 116.
+LaTeX Font Info:    ... okay on input line 116.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 116.
+LaTeX Font Info:    ... okay on input line 116.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 116.
+LaTeX Font Info:    ... okay on input line 116.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 116.
+LaTeX Font Info:    ... okay on input line 116.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 116.
+LaTeX Font Info:    ... okay on input line 116.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 116.
+LaTeX Font Info:    ... okay on input line 116.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 116.
+LaTeX Font Info:    ... okay on input line 116.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 116.
+LaTeX Font Info:    ... okay on input line 116.
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count359
+\scratchdimen=\dimen312
+\scratchbox=\box77
+\nofMPsegments=\count360
+\nofMParguments=\count361
+\everyMPshowfont=\toks48
+\MPscratchCnt=\count362
+\MPscratchDim=\dimen313
+\MPnumerator=\count363
+\makeMPintoPDFobject=\count364
+\everyMPtoPDFconversion=\toks49
+)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(89.62709pt, 418.25368pt, 89.6271pt)
+* v-part:(T,H,B)=(101.40665pt, 591.5302pt, 152.11pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=398.3386pt
+* \textheight=612.45653pt
+* \oddsidemargin=41.54103pt
+* \evensidemargin=13.08827pt
+* \topmargin=13.08827pt
+* \headheight=12.0pt
+* \headsep=19.8738pt
+* \topskip=12.0pt
+* \footskip=30.0pt
+* \marginparwidth=38.0pt
+* \marginparsep=7.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+Package hyperref Info: Link coloring OFF on input line 116.
+Package hyperref Info: Anchor `Doc-Start' on input line 116.
+Package hyperref Info: Anchor ` .0' on input line 124.
+\openout2 = `Cover.aux'.
+
+(Cover.tex
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <16> not available
+(Font)              size <17.28> substituted on input line 3.
+
+
+LaTeX Font Warning: Font shape `OT1/cmr/bx/n' in size <16> not available
+(Font)              size <17.28> substituted on input line 3.
+
+<Tel-U-Logo.png, id=6, 547.8066pt x 668.4975pt>
+File: Tel-U-Logo.png Graphic file (type png)
+<use Tel-U-Logo.png>
+Package pdftex.def Info: Tel-U-Logo.png  used on input line 15.
+(pdftex.def)             Requested size: 93.12589pt x 113.64307pt.
+)
+Package hyperref Info: Anchor `page.1' on input line 125.
+ [1
+
+
+
+{C:/Users/farre/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <./Tel-U-Logo
+.png>]
+Package hyperref Info: Anchor ` .0' on input line 128.
+
+pdfTeX warning (ext4): destination with the same identifier (name{\040.0}) has 
+been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.128 \pdfbookmark{Lembar Pengesahan}{ }
+                                        
+\openout2 = `Lembar-Pengesahan.aux'.
+
+ (Lembar-Pengesahan.tex
+LaTeX Font Info:    Trying to load font information for U+msa on input line 23.
+
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 23.
+
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+Overfull \hbox (23.99997pt too wide) in paragraph at lines 23--28
+ [] 
+ []
+
+)
+Package hyperref Info: Anchor `page.2' on input line 129.
+ [2
+
+
+
+]
+Package hyperref Info: Anchor ` .0' on input line 132.
+
+pdfTeX warning (ext4): destination with the same identifier (name{\040.0}) has 
+been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.132 \pdfbookmark{Lembar Orisinalitas}{ }
+                                          
+\openout2 = `lembar-orisinalitas.aux'.
+
+ (lembar-orisinalitas.tex
+Package hyperref Info: Anchor `chapter*.1' on input line 1.
+Package hyperref Info: bookmark on input line 2:
+(hyperref)             thecounter {}
+(hyperref)             text {PERNYATAAN ORISINALITAS}
+(hyperref)             reference {chapter*.1}
+(hyperref)             toclevel {0}
+(hyperref)             type {toc}.
+)
+Package hyperref Info: Anchor `page.3' on input line 133.
+ [3
+
+
+
+
+]
+Package hyperref Info: Anchor `section*.2' on input line 136.
+Package hyperref Info: bookmark on input line 137:
+(hyperref)             thecounter {}
+(hyperref)             text {Abstrak}
+(hyperref)             reference {section*.2}
+(hyperref)             toclevel {0}
+(hyperref)             type {toc}.
+\openout2 = `Abstrak-Indo.aux'.
+
+
+(Abstrak-Indo.tex
+Package hyperref Info: Anchor `chapter*.3' on input line 1.
+)
+Package hyperref Info: Anchor `page.4' on input line 139.
+ [1
+
+
+
+
+]
+\openout2 = `Abstrak-English.aux'.
+
+ (Abstrak-English.tex
+Package hyperref Info: Anchor `chapter*.4' on input line 1.
+)
+Package hyperref Info: Anchor `page.5' on input line 141.
+ [2
+
+
+
+
+
+]
+\openout2 = `kata-pengantar.aux'.
+
+ (kata-pengantar.tex
+Package hyperref Info: Anchor `chapter*.5' on input line 1.
+Package hyperref Info: bookmark on input line 2:
+(hyperref)             thecounter {}
+(hyperref)             text {Kata Pengantar}
+(hyperref)             reference {chapter*.5}
+(hyperref)             toclevel {0}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `Item.6' on input line 11.
+Package hyperref Info: Anchor `Item.7' on input line 13.
+Package hyperref Info: Anchor `Item.8' on input line 15.
+Package hyperref Info: Anchor `Item.9' on input line 17.
+Package hyperref Info: Anchor `page.6' on input line 19.
+ [3
+
+
+
+
+
+]
+Package hyperref Info: Anchor `Item.10' on input line 19.
+Package hyperref Info: Anchor `Item.11' on input line 21.
+Package hyperref Info: Anchor `Item.12' on input line 23.
+Package hyperref Info: Anchor `Item.13' on input line 25.
+Package hyperref Info: Anchor `Item.14' on input line 27.
+)
+Package hyperref Info: Anchor `page.7' on input line 143.
+
+[4]
+Package hyperref Info: Anchor `section*.15' on input line 145.
+Package hyperref Info: bookmark on input line 146:
+(hyperref)             thecounter {}
+(hyperref)             text {Daftar Isi}
+(hyperref)             reference {section*.15}
+(hyperref)             toclevel {0}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `chapter*.16' on input line 148.
+ (main.toc
+Package hyperref Info: Reference (link) `chapter*.1' on input line 2.
+Package hyperref Info: Reference (link) `section*.2' on input line 3.
+Package hyperref Info: Reference (link) `chapter*.5' on input line 4.
+Package hyperref Info: Reference (link) `section*.15' on input line 5.
+Package hyperref Info: Reference (link) `section*.17' on input line 6.
+Package hyperref Info: Reference (link) `section*.19' on input line 7.
+Package hyperref Info: Reference (link) `chapter.21' on input line 8.
+Package hyperref Info: Reference (link) `section.22' on input line 9.
+Package hyperref Info: Reference (link) `section.23' on input line 10.
+Package hyperref Info: Reference (link) `section.27' on input line 11.
+Package hyperref Info: Reference (link) `section.31' on input line 12.
+Package hyperref Info: Reference (link) `section.40' on input line 13.
+Package hyperref Info: Reference (link) `section.46' on input line 14.
+Package hyperref Info: Reference (link) `chapter.48' on input line 15.
+Package hyperref Info: Reference (link) `section.49' on input line 16.
+Package hyperref Info: Reference (link) `section.50' on input line 17.
+Package hyperref Info: Reference (link) `subsection.52' on input line 18.
+Package hyperref Info: Reference (link) `subsection.56' on input line 19.
+Package hyperref Info: Reference (link) `section.60' on input line 20.
+Package hyperref Info: Reference (link) `section.70' on input line 21.
+Package hyperref Info: Reference (link) `section.71' on input line 22.
+Package hyperref Info: Reference (link) `section.72' on input line 23.
+Package hyperref Info: Reference (link) `section.76' on input line 24.
+Package hyperref Info: Reference (link) `section.80' on input line 25.
+Package hyperref Info: Reference (link) `section.82' on input line 26.
+Package hyperref Info: Reference (link) `chapter.92' on input line 27.
+Package hyperref Info: Reference (link) `section.93' on input line 28.
+Package hyperref Info: Anchor `page.8' on input line 29.
+ [5
+
+
+
+
+Package `hyperref' Info: End of reference (link) `chapter*.1', line 2.
+Package `hyperref' Info: End of reference (link) `section*.2', line 3.
+Package `hyperref' Info: End of reference (link) `chapter*.5', line 4.
+Package `hyperref' Info: End of reference (link) `section*.15', line 5.
+Package `hyperref' Info: End of reference (link) `section*.17', line 6.
+Package `hyperref' Info: End of reference (link) `section*.19', line 7.
+Package `hyperref' Info: End of reference (link) `chapter.21', line 8.
+Package `hyperref' Info: End of reference (link) `section.22', line 9.
+Package `hyperref' Info: End of reference (link) `section.23', line 10.
+Package `hyperref' Info: End of reference (link) `section.27', line 11.
+Package `hyperref' Info: End of reference (link) `section.31', line 12.
+Package `hyperref' Info: End of reference (link) `section.40', line 13.
+Package `hyperref' Info: End of reference (link) `section.46', line 14.
+Package `hyperref' Info: End of reference (link) `chapter.48', line 15.
+Package `hyperref' Info: End of reference (link) `section.49', line 16.
+Package `hyperref' Info: End of reference (link) `section.50', line 17.
+Package `hyperref' Info: End of reference (link) `subsection.52', line 18.
+Package `hyperref' Info: End of reference (link) `subsection.56', line 19.
+Package `hyperref' Info: End of reference (link) `section.60', line 20.
+Package `hyperref' Info: End of reference (link) `section.70', line 21.
+Package `hyperref' Info: End of reference (link) `section.71', line 22.
+Package `hyperref' Info: End of reference (link) `section.72', line 23.
+Package `hyperref' Info: End of reference (link) `section.76', line 24.
+Package `hyperref' Info: End of reference (link) `section.80', line 25.
+Package `hyperref' Info: End of reference (link) `section.82', line 26.
+]
+Package hyperref Info: Reference (link) `subsection.95' on input line 29.
+Package hyperref Info: Reference (link) `subsection.97' on input line 30.
+Package hyperref Info: Reference (link) `subsection.99' on input line 31.
+Package hyperref Info: Reference (link) `subsection.101' on input line 32.
+Package hyperref Info: Reference (link) `subsection.103' on input line 33.
+
+Overfull \hbox (3.68645pt too wide) in paragraph at lines 33--33
+ [][] [][]\OT1/cmr/m/n/12 Distribusi Ke-las Emo-si Se-te-lah Map-ping ke 6 Emo-
+si Ekm- 
+ []
+
+Package hyperref Info: Reference (link) `subsection.105' on input line 34.
+Package hyperref Info: Reference (link) `section.113' on input line 35.
+Package hyperref Info: Reference (link) `section.118' on input line 36.
+Package hyperref Info: Reference (link) `subsection.119' on input line 37.
+Package hyperref Info: Reference (link) `subsection.121' on input line 38.
+Package hyperref Info: Reference (link) `subsection.123' on input line 39.
+Package hyperref Info: Reference (link) `subsection.125' on input line 40.
+Package hyperref Info: Reference (link) `subsection.127' on input line 41.
+Package hyperref Info: Reference (link) `subsection.129' on input line 42.
+Package hyperref Info: Reference (link) `section.131' on input line 43.
+Package hyperref Info: Reference (link) `subsection.132' on input line 44.
+Package hyperref Info: Reference (link) `subsection.133' on input line 45.
+Package hyperref Info: Reference (link) `subsection.137' on input line 46.
+Package hyperref Info: Reference (link) `subsection.148' on input line 50.
+Package hyperref Info: Reference (link) `section.150' on input line 51.
+Package hyperref Info: Reference (link) `subsection.151' on input line 52.
+Package hyperref Info: Reference (link) `subsection.156' on input line 53.
+Package hyperref Info: Reference (link) `subsection.160' on input line 54.
+Package hyperref Info: Reference (link) `chapter.161' on input line 55.
+Package hyperref Info: Reference (link) `section.162' on input line 56.
+Package hyperref Info: Reference (link) `subsection.163' on input line 57.
+Package hyperref Info: Reference (link) `subsection.165' on input line 58.
+Package hyperref Info: Reference (link) `subsection.176' on input line 63.
+Package hyperref Info: Reference (link) `subsection.187' on input line 68.
+Package hyperref Info: Reference (link) `subsection.198' on input line 73.
+Package hyperref Info: Reference (link) `section.199' on input line 74.
+Package hyperref Info: Reference (link) `subsection.200' on input line 75.
+Package hyperref Info: Reference (link) `subsection.202' on input line 76.
+Package hyperref Info: Reference (link) `subsection.204' on input line 77.
+Package hyperref Info: Reference (link) `subsection.208' on input line 81.
+Package hyperref Info: Reference (link) `subsection.210' on input line 82.
+Package hyperref Info: Reference (link) `subsection.211' on input line 83.
+Package hyperref Info: Anchor `page.9' on input line 84.
+[6
+Package `hyperref' Info: End of reference (link) `chapter.92', line 27.
+Package `hyperref' Info: End of reference (link) `section.93', line 28.
+Package `hyperref' Info: End of reference (link) `subsection.95', line 29.
+Package `hyperref' Info: End of reference (link) `subsection.97', line 30.
+Package `hyperref' Info: End of reference (link) `subsection.99', line 31.
+Package `hyperref' Info: End of reference (link) `subsection.101', line 32.
+Package `hyperref' Info: End of reference (link) `subsection.103', line 33.
+Package `hyperref' Info: End of reference (link) `subsection.105', line 34.
+Package `hyperref' Info: End of reference (link) `section.113', line 35.
+Package `hyperref' Info: End of reference (link) `section.118', line 36.
+Package `hyperref' Info: End of reference (link) `subsection.119', line 37.
+Package `hyperref' Info: End of reference (link) `subsection.121', line 38.
+Package `hyperref' Info: End of reference (link) `subsection.123', line 39.
+Package `hyperref' Info: End of reference (link) `subsection.125', line 40.
+Package `hyperref' Info: End of reference (link) `subsection.127', line 41.
+Package `hyperref' Info: End of reference (link) `subsection.129', line 42.
+Package `hyperref' Info: End of reference (link) `section.131', line 43.
+Package `hyperref' Info: End of reference (link) `subsection.132', line 44.
+Package `hyperref' Info: End of reference (link) `subsection.133', line 45.
+Package `hyperref' Info: End of reference (link) `subsection.137', line 46.
+Package `hyperref' Info: End of reference (link) `subsection.148', line 50.
+Package `hyperref' Info: End of reference (link) `section.150', line 51.
+Package `hyperref' Info: End of reference (link) `subsection.151', line 52.
+Package `hyperref' Info: End of reference (link) `subsection.156', line 53.
+Package `hyperref' Info: End of reference (link) `subsection.160', line 54.
+Package `hyperref' Info: End of reference (link) `chapter.161', line 55.
+Package `hyperref' Info: End of reference (link) `section.162', line 56.
+Package `hyperref' Info: End of reference (link) `subsection.163', line 57.
+Package `hyperref' Info: End of reference (link) `subsection.165', line 58.
+Package `hyperref' Info: End of reference (link) `subsection.176', line 63.
+Package `hyperref' Info: End of reference (link) `subsection.187', line 68.
+Package `hyperref' Info: End of reference (link) `subsection.198', line 73.
+Package `hyperref' Info: End of reference (link) `section.199', line 74.
+Package `hyperref' Info: End of reference (link) `subsection.200', line 75.
+Package `hyperref' Info: End of reference (link) `subsection.202', line 76.
+Package `hyperref' Info: End of reference (link) `subsection.204', line 77.
+Package `hyperref' Info: End of reference (link) `subsection.208', line 81.
+Package `hyperref' Info: End of reference (link) `subsection.210', line 82.
+]
+Package hyperref Info: Reference (link) `subsection.212' on input line 84.
+Package hyperref Info: Reference (link) `chapter.214' on input line 85.
+Package hyperref Info: Reference (link) `section.215' on input line 86.
+Package hyperref Info: Reference (link) `section.216' on input line 87.
+Package hyperref Info: Reference (link) `section.216' on input line 88.
+Package hyperref Info: Reference (link) `chapter*.217' on input line 89.
+)
+\tf@toc=\write4
+\openout4 = `main.toc'.
+
+Package hyperref Info: Anchor `page.10' on input line 150.
+ [7
+Package `hyperref' Info: End of reference (link) `subsection.211', line 83.
+Package `hyperref' Info: End of reference (link) `subsection.212', line 84.
+Package `hyperref' Info: End of reference (link) `chapter.214', line 85.
+Package `hyperref' Info: End of reference (link) `section.215', line 86.
+Package `hyperref' Info: End of reference (link) `section.216', line 87.
+Package `hyperref' Info: End of reference (link) `section.216', line 88.
+Package `hyperref' Info: End of reference (link) `chapter*.217', line 89.
+]
+Package hyperref Info: Anchor `section*.17' on input line 151.
+Package hyperref Info: bookmark on input line 152:
+(hyperref)             thecounter {}
+(hyperref)             text {Daftar Gambar}
+(hyperref)             reference {section*.17}
+(hyperref)             toclevel {0}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `chapter*.18' on input line 153.
+ (main.lof
+Package hyperref Info: Reference (link) `figure.51' on input line 4.
+Package hyperref Info: Reference (cite) `cite.devlin2019bert' on input line 4.
+Package hyperref Info: Reference (link) `figure.62' on input line 5.
+Package hyperref Info: Reference (cite) `cite.vaswani2017attention' on input li
+ne 5.
+Package hyperref Info: Reference (link) `figure.96' on input line 7.
+Package hyperref Info: Reference (link) `figure.98' on input line 8.
+Package hyperref Info: Reference (link) `figure.100' on input line 9.
+Package hyperref Info: Reference (link) `figure.102' on input line 10.
+
+Overfull \hbox (4.417pt too wide) in paragraph at lines 10--10
+ [][] [][]\OT1/cmr/m/n/12 Klasterisasi ke-las emo-si ber-da-sark-an sen-ti-men 
+meng-gu-nak-an den- 
+ []
+
+Package hyperref Info: Reference (link) `figure.104' on input line 11.
+Package hyperref Info: Reference (link) `figure.106' on input line 12.
+Package hyperref Info: Reference (link) `figure.107' on input line 13.
+Package hyperref Info: Reference (link) `figure.108' on input line 14.
+Package hyperref Info: Reference (link) `figure.109' on input line 15.
+Package hyperref Info: Reference (link) `figure.110' on input line 16.
+Package hyperref Info: Reference (link) `figure.111' on input line 17.
+Package hyperref Info: Reference (link) `figure.112' on input line 18.
+Package hyperref Info: Reference (link) `figure.117' on input line 19.
+Package hyperref Info: Reference (link) `figure.168' on input line 21.
+Package hyperref Info: Reference (link) `figure.171' on input line 22.
+Package hyperref Info: Reference (link) `figure.174' on input line 23.
+Package hyperref Info: Reference (link) `figure.179' on input line 24.
+Package hyperref Info: Reference (link) `figure.182' on input line 25.
+Package hyperref Info: Reference (link) `figure.185' on input line 26.
+Package hyperref Info: Reference (link) `figure.190' on input line 27.
+Package hyperref Info: Reference (link) `figure.193' on input line 28.
+Package hyperref Info: Reference (link) `figure.196' on input line 29.
+Package hyperref Info: Reference (link) `figure.201' on input line 30.
+Package hyperref Info: Reference (link) `figure.203' on input line 31.
+Package hyperref Info: Reference (link) `figure.209' on input line 32.
+Package hyperref Info: Reference (link) `figure.213' on input line 33.
+)
+\tf@lof=\write5
+\openout5 = `main.lof'.
+
+Package hyperref Info: Anchor `page.11' on input line 155.
+ [8
+
+
+Package `hyperref' Info: End of reference (cite) `cite.devlin2019bert', line 4.
+
+Package `hyperref' Info: End of reference (link) `figure.51', line 4.
+Package `hyperref' Info: End of reference (cite) `cite.vaswani2017attention', l
+ine 5.
+Package `hyperref' Info: End of reference (link) `figure.62', line 5.
+Package `hyperref' Info: End of reference (link) `figure.96', line 7.
+Package `hyperref' Info: End of reference (link) `figure.98', line 8.
+Package `hyperref' Info: End of reference (link) `figure.100', line 9.
+Package `hyperref' Info: End of reference (link) `figure.102', line 10.
+Package `hyperref' Info: End of reference (link) `figure.104', line 11.
+Package `hyperref' Info: End of reference (link) `figure.106', line 12.
+Package `hyperref' Info: End of reference (link) `figure.107', line 13.
+Package `hyperref' Info: End of reference (link) `figure.108', line 14.
+Package `hyperref' Info: End of reference (link) `figure.109', line 15.
+Package `hyperref' Info: End of reference (link) `figure.110', line 16.
+Package `hyperref' Info: End of reference (link) `figure.111', line 17.
+Package `hyperref' Info: End of reference (link) `figure.112', line 18.
+Package `hyperref' Info: End of reference (link) `figure.117', line 19.
+Package `hyperref' Info: End of reference (link) `figure.168', line 21.
+Package `hyperref' Info: End of reference (link) `figure.171', line 22.
+Package `hyperref' Info: End of reference (link) `figure.174', line 23.
+Package `hyperref' Info: End of reference (link) `figure.179', line 24.
+Package `hyperref' Info: End of reference (link) `figure.182', line 25.
+Package `hyperref' Info: End of reference (link) `figure.185', line 26.
+Package `hyperref' Info: End of reference (link) `figure.190', line 27.
+Package `hyperref' Info: End of reference (link) `figure.193', line 28.
+Package `hyperref' Info: End of reference (link) `figure.196', line 29.
+Package `hyperref' Info: End of reference (link) `figure.201', line 30.
+Package `hyperref' Info: End of reference (link) `figure.203', line 31.
+Package `hyperref' Info: End of reference (link) `figure.209', line 32.
+Package `hyperref' Info: End of reference (link) `figure.213', line 33.
+]
+Package hyperref Info: Anchor `section*.19' on input line 156.
+Package hyperref Info: bookmark on input line 157:
+(hyperref)             thecounter {}
+(hyperref)             text {Daftar Tabel}
+(hyperref)             reference {section*.19}
+(hyperref)             toclevel {0}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `chapter*.20' on input line 158.
+ (main.lot
+Package hyperref Info: Reference (link) `table.47' on input line 3.
+Package hyperref Info: Reference (link) `table.2.1' on input line 5.
+Package hyperref Info: Reference (link) `table.94' on input line 7.
+Package hyperref Info: Reference (link) `table.120' on input line 8.
+Package hyperref Info: Reference (link) `table.122' on input line 9.
+Package hyperref Info: Reference (link) `table.124' on input line 10.
+Package hyperref Info: Reference (link) `table.126' on input line 11.
+Package hyperref Info: Reference (link) `table.128' on input line 12.
+Package hyperref Info: Reference (link) `table.130' on input line 13.
+Package hyperref Info: Reference (link) `table.138' on input line 14.
+Package hyperref Info: Reference (link) `table.149' on input line 15.
+Package hyperref Info: Reference (link) `table.164' on input line 17.
+Package hyperref Info: Reference (link) `table.167' on input line 18.
+Package hyperref Info: Reference (link) `table.170' on input line 19.
+Package hyperref Info: Reference (link) `table.173' on input line 20.
+Package hyperref Info: Reference (link) `table.178' on input line 21.
+Package hyperref Info: Reference (link) `table.181' on input line 22.
+Package hyperref Info: Reference (link) `table.184' on input line 23.
+Package hyperref Info: Reference (link) `table.189' on input line 24.
+Package hyperref Info: Reference (link) `table.192' on input line 25.
+Package hyperref Info: Reference (link) `table.195' on input line 26.
+)
+\tf@lot=\write6
+\openout6 = `main.lot'.
+
+Package hyperref Info: Anchor `page.12' on input line 163.
+ [9
+
+
+Package `hyperref' Info: End of reference (link) `table.47', line 3.
+Package `hyperref' Info: End of reference (link) `table.2.1', line 5.
+Package `hyperref' Info: End of reference (link) `table.94', line 7.
+Package `hyperref' Info: End of reference (link) `table.120', line 8.
+Package `hyperref' Info: End of reference (link) `table.122', line 9.
+Package `hyperref' Info: End of reference (link) `table.124', line 10.
+Package `hyperref' Info: End of reference (link) `table.126', line 11.
+Package `hyperref' Info: End of reference (link) `table.128', line 12.
+Package `hyperref' Info: End of reference (link) `table.130', line 13.
+Package `hyperref' Info: End of reference (link) `table.138', line 14.
+Package `hyperref' Info: End of reference (link) `table.149', line 15.
+Package `hyperref' Info: End of reference (link) `table.164', line 17.
+Package `hyperref' Info: End of reference (link) `table.167', line 18.
+Package `hyperref' Info: End of reference (link) `table.170', line 19.
+Package `hyperref' Info: End of reference (link) `table.173', line 20.
+Package `hyperref' Info: End of reference (link) `table.178', line 21.
+Package `hyperref' Info: End of reference (link) `table.181', line 22.
+Package `hyperref' Info: End of reference (link) `table.184', line 23.
+Package `hyperref' Info: End of reference (link) `table.189', line 24.
+Package `hyperref' Info: End of reference (link) `table.192', line 25.
+Package `hyperref' Info: End of reference (link) `table.195', line 26.
+]
+\openout2 = `Pendahuluan.aux'.
+
+ (Pendahuluan.tex
+Package hyperref Info: Anchor `chapter.21' on input line 1.
+
+Bab I.
+Package hyperref Info: bookmark on input line 1:
+(hyperref)             thecounter {I}
+(hyperref)             text {\protect \numberline {\thechapter }Pendahuluan}
+(hyperref)             reference {chapter.21}
+(hyperref)             toclevel {0}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `section.22' on input line 3.
+Package hyperref Info: bookmark on input line 3:
+(hyperref)             thecounter {1.1}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Latar Belakang}
+(hyperref)             reference {section.22}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (cite) `cite.datareportal2024indonesia' on inp
+ut line 4.
+Package hyperref Info: Reference (cite) `cite.el2020towards' on input line 4.
+Package hyperref Info: Reference (cite) `cite.ashtar2024affect' on input line 4
+.
+Package hyperref Info: Reference (cite) `cite.schwarz2012feelings' on input lin
+e 4.
+Package hyperref Info: Reference (cite) `cite.albu2022emotion' on input line 6.
+
+Package hyperref Info: Reference (cite) `cite.cheng2024emotion' on input line 6
+.
+Package hyperref Info: Reference (cite) `cite.hosseini2024efficient' on input l
+ine 6.
+Package hyperref Info: Reference (cite) `cite.hosseini2024efficient' on input l
+ine 6.
+Package hyperref Info: Reference (cite) `cite.zhang2024llama' on input line 6.
+Package hyperref Info: Reference (cite) `cite.saputra2025prediksi' on input lin
+e 8.
+Package hyperref Info: Reference (cite) `cite.basbeth2024klasifikasi' on input 
+line 8.
+Package hyperref Info: Reference (cite) `cite.magister2024way' on input line 8.
+
+Package hyperref Info: Anchor `page.13' on input line 9.
+[1
+
+
+
+Package `hyperref' Info: End of reference (cite) `cite.datareportal2024indonesi
+a', line 4.
+Package `hyperref' Info: End of reference (cite) `cite.el2020towards', line 4.
+Package `hyperref' Info: End of reference (cite) `cite.ashtar2024affect', line 
+4.
+Package `hyperref' Info: End of reference (cite) `cite.schwarz2012feelings', li
+ne 4.
+Package `hyperref' Info: End of reference (cite) `cite.albu2022emotion', line 6
+.
+Package `hyperref' Info: End of reference (cite) `cite.cheng2024emotion', line 
+6.
+Package `hyperref' Info: End of reference (cite) `cite.hosseini2024efficient', 
+line 6.
+Package `hyperref' Info: End of reference (cite) `cite.hosseini2024efficient', 
+line 6.
+Package `hyperref' Info: End of reference (cite) `cite.zhang2024llama', line 6.
+
+]
+Package hyperref Info: Reference (cite) `cite.el2020towards' on input line 10.
+Package hyperref Info: Reference (cite) `cite.thorat2020review' on input line 1
+0.
+Package hyperref Info: Reference (cite) `cite.suta2020overview' on input line 1
+0.
+Package hyperref Info: Reference (cite) `cite.albu2022emotion' on input line 12
+.
+Package hyperref Info: Reference (cite) `cite.saputra2025prediksi' on input lin
+e 12.
+Package hyperref Info: Reference (cite) `cite.basbeth2024klasifikasi' on input 
+line 12.
+Package hyperref Info: Anchor `section.23' on input line 14.
+Package hyperref Info: bookmark on input line 14:
+(hyperref)             thecounter {1.2}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Rumusan Masalah}
+(hyperref)             reference {section.23}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `Item.24' on input line 17.
+Package hyperref Info: Anchor `Item.25' on input line 18.
+Package hyperref Info: Anchor `Item.26' on input line 19.
+Package hyperref Info: Anchor `section.27' on input line 22.
+Package hyperref Info: bookmark on input line 22:
+(hyperref)             thecounter {1.3}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Tujuan}
+(hyperref)             reference {section.27}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `Item.28' on input line 25.
+Package hyperref Info: Anchor `Item.29' on input line 26.
+Package hyperref Info: Anchor `Item.30' on input line 27.
+Package hyperref Info: Anchor `page.14' on input line 28.
+ [2
+Package `hyperref' Info: End of reference (cite) `cite.saputra2025prediksi', li
+ne 8.
+Package `hyperref' Info: End of reference (cite) `cite.basbeth2024klasifikasi',
+ line 8.
+Package `hyperref' Info: End of reference (cite) `cite.magister2024way', line 8
+.
+Package `hyperref' Info: End of reference (cite) `cite.el2020towards', line 10.
+
+Package `hyperref' Info: End of reference (cite) `cite.thorat2020review', line 
+10.
+Package `hyperref' Info: End of reference (cite) `cite.suta2020overview', line 
+10.
+Package `hyperref' Info: End of reference (cite) `cite.albu2022emotion', line 1
+2.
+Package `hyperref' Info: End of reference (cite) `cite.saputra2025prediksi', li
+ne 12.
+Package `hyperref' Info: End of reference (cite) `cite.basbeth2024klasifikasi',
+ line 12.
+]
+Package hyperref Info: Anchor `section.31' on input line 30.
+Package hyperref Info: bookmark on input line 30:
+(hyperref)             thecounter {1.4}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Batasan Masalah}
+(hyperref)             reference {section.31}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `Item.32' on input line 35.
+Package hyperref Info: Anchor `Item.33' on input line 36.
+Package hyperref Info: Anchor `Item.34' on input line 37.
+Package hyperref Info: Anchor `Item.35' on input line 38.
+Package hyperref Info: Anchor `Item.36' on input line 39.
+Package hyperref Info: Anchor `Item.37' on input line 40.
+Package hyperref Info: Anchor `Item.38' on input line 41.
+Package hyperref Info: Anchor `Item.39' on input line 42.
+Package hyperref Info: Anchor `section.40' on input line 45.
+Package hyperref Info: bookmark on input line 45:
+(hyperref)             thecounter {1.5}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Metode Penelitian}
+(hyperref)             reference {section.40}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `Item.41' on input line 49.
+Package hyperref Info: Anchor `Item.42' on input line 51.
+Package hyperref Info: Anchor `page.15' on input line 52.
+ [3]
+Package hyperref Info: Anchor `Item.43' on input line 53.
+Package hyperref Info: Anchor `Item.44' on input line 55.
+Package hyperref Info: Anchor `Item.45' on input line 57.
+Package hyperref Info: Anchor `section.46' on input line 60.
+Package hyperref Info: bookmark on input line 60:
+(hyperref)             thecounter {1.6}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Jadwal Kegiatan}
+(hyperref)             reference {section.46}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `table.47' on input line 61.
+Package hyperref Info: bookmark on input line 64:
+(hyperref)             thecounter {1.1}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Jadwal Kegiatan Tugas Akhir}}
+(hyperref)             reference {table.47}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.47' on input line 64.
+
+Underfull \hbox (badness 10000) in paragraph at lines 76--76
+[]|\OT1/cmr/m/n/12 Pengembangan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 76--76
+\OT1/cmr/m/n/12 Mo-del De-tek-si
+ []
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+Package hyperref Info: Anchor `page.16' on input line 86.
+[4
+Package `hyperref' Info: End of reference (link) `table.47', line 61.
+])
+Package hyperref Info: Anchor `page.17' on input line 165.
+ [5]
+\openout2 = `Kajian-Pustaka.aux'.
+
+ (Kajian-Pustaka.tex
+Package hyperref Info: Anchor `chapter.48' on input line 1.
+
+Bab II.
+Package hyperref Info: bookmark on input line 1:
+(hyperref)             thecounter {II}
+(hyperref)             text {\protect \numberline {\thechapter }Studi literatur
+}
+(hyperref)             reference {chapter.48}
+(hyperref)             toclevel {0}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `section.49' on input line 2.
+Package hyperref Info: bookmark on input line 2:
+(hyperref)             thecounter {2.1}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Tinjauan Pustaka}
+(hyperref)             reference {section.49}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `table.2.1' on input line 3.
+Package hyperref Info: bookmark on input line 5:
+(hyperref)             thecounter {2.1}
+(hyperref)             text {\protect \numberline {\@nameuse {the\LTcaptype }}{
+Literature Review}}
+(hyperref)             reference {table.2.1}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+
+Overfull \hbox (3.07921pt too wide) in paragraph at lines 7--7
+[]|\OT1/cmr/bx/n/12 No| 
+ []
+
+
+Overfull \hbox (37.59995pt too wide) in alignment at lines 4--9
+ [] [] [] 
+ []
+
+
+Overfull \hbox (3.07921pt too wide) in paragraph at lines 13--13
+[]|\OT1/cmr/bx/n/12 No| 
+ []
+
+
+Overfull \hbox (37.59995pt too wide) in alignment at lines 9--15
+ [] [] [] 
+ []
+
+
+Underfull \hbox (badness 1424) in paragraph at lines 18--18
+\OT1/cmr/m/n/12 a Bert and SVM
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 18--18
+\OT1/cmr/m/n/12 En-sem-ble Mo-del.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 18--18
+\OT1/cmr/m/n/12 Alexandru Al-bu,
+ []
+
+
+Underfull \hbox (badness 6047) in paragraph at lines 20--20
+[]|\OT1/cmr/m/n/12 When Lar-ge La-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 20--20
+\OT1/cmr/m/n/12 ngu-a-ge Mo-dels
+ []
+
+
+Underfull \hbox (badness 6741) in paragraph at lines 20--20
+\OT1/cmr/m/n/12 Me-et Per-so-na-li-za-
+ []
+
+
+Underfull \hbox (badness 1005) in paragraph at lines 20--20
+\OT1/cmr/m/n/12 of Cha-lle-nges and
+ []
+
+
+Underfull \hbox (badness 3386) in paragraph at lines 22--22
+[]|\OT1/cmr/m/n/12 Efficient So-lu-tions
+ []
+
+
+Underfull \hbox (badness 4108) in paragraph at lines 22--22
+\OT1/cmr/m/n/12 Fa-i-lu-re of LLMs:
+ []
+
+
+Underfull \hbox (badness 2368) in paragraph at lines 24--24
+\OT1/cmr/m/n/12 wi-th LLMs: As-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+[]|\OT1/cmr/m/n/12 BERT: Pre-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\OT1/cmr/m/n/12 training of De-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\OT1/cmr/m/n/12 ep Bi-di-re-ctio-nal
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\OT1/cmr/m/n/12 Tran-sfor-mers for
+ []
+
+
+Underfull \hbox (badness 3386) in paragraph at lines 26--26
+\OT1/cmr/m/n/12 La-ngu-a-ge Un-ders-
+ []
+
+
+Underfull \hbox (badness 5533) in paragraph at lines 26--26
+\OT1/cmr/m/n/12 tan-ding. Ja-cob
+ []
+
+
+Underfull \hbox (badness 4995) in paragraph at lines 26--26
+\OT1/cmr/m/n/12 De-vlin, Ming-Wei
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\OT1/cmr/m/n/12 Chang, Ken-ton
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\OT1/cmr/m/n/12 Lee, Kris-ti-na
+ []
+
+
+Overfull \hbox (37.59995pt too wide) in alignment at lines 15--28
+ [] [] [] 
+ []
+
+Package hyperref Info: Anchor `table.2.1' on input line 28.
+ignored error: Infinite glue shrinkage found in box being split
+Package hyperref Info: Anchor `page.18' on input line 28.
+ [6
+
+
+
+
+Package `hyperref' Info: End of reference (link) `table.2.1', line 3.
+]
+ignored error: Infinite glue shrinkage found in box being split
+Package hyperref Info: Anchor `page.19' on input line 28.
+ [7]
+Package hyperref Info: Anchor `section.50' on input line 30.
+Package hyperref Info: bookmark on input line 30:
+(hyperref)             thecounter {2.2}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi BERT Untuk Emotion Anal
+ysis}
+(hyperref)             reference {section.50}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (cite) `cite.kazi2023leveraging' on input line
+ 31.
+Package hyperref Info: Reference (link) `figure.51' on input line 31.
+<Screenshot 2025-05-09 091058.png, id=410, 419.31656pt x 371.13657pt>
+File: Screenshot 2025-05-09 091058.png Graphic file (type png)
+<use Screenshot 2025-05-09 091058.png>
+Package pdftex.def Info: Screenshot 2025-05-09 091058.png  used on input line 3
+5.
+(pdftex.def)             Requested size: 159.333pt x 141.02202pt.
+Package hyperref Info: bookmark on input line 36:
+(hyperref)             thecounter {2.1}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Arsitektur BERT \cite {devlin2019bert}}}
+(hyperref)             reference {figure.51}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.51' on input line 36.
+Package hyperref Info: Reference (cite) `cite.devlin2019bert' on input line 36.
+
+Package hyperref Info: Anchor `subsection.52' on input line 40.
+Package hyperref Info: bookmark on input line 40:
+(hyperref)             thecounter {2.2.1}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Arsitektur}
+(hyperref)             reference {subsection.52}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `Item.53' on input line 42.
+Package hyperref Info: Reference (cite) `cite.devlin2019bert' on input line 42.
+
+
+Overfull \hbox (2.06158pt too wide) in paragraph at lines 42--43
+[]\OT1/cmr/bx/n/12 Transformer Stru-ctu-re: \OT1/cmr/m/n/12 BERT di-ba-ngun ber
+-da-sark-an ar-si-tek-tur Tran-
+ []
+
+Package hyperref Info: Anchor `page.20' on input line 43.
+[8
+Package `hyperref' Info: End of reference (cite) `cite.kazi2023leveraging', lin
+e 31.
+Package `hyperref' Info: End of reference (link) `figure.51', line 31.
+Package `hyperref' Info: End of reference (cite) `cite.devlin2019bert', line 36
+.
+ <./Screenshot 2025-05-09 091058.png>]
+Package hyperref Info: Anchor `Item.54' on input line 44.
+Package hyperref Info: Reference (cite) `cite.podkorytov2020effects' on input l
+ine 44.
+Package hyperref Info: Anchor `Item.55' on input line 46.
+Package hyperref Info: Reference (cite) `cite.podkorytov2020effects' on input l
+ine 46.
+Package hyperref Info: Anchor `subsection.56' on input line 49.
+Package hyperref Info: bookmark on input line 49:
+(hyperref)             thecounter {2.2.2}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Pre-training dan Fine-t
+uning}
+(hyperref)             reference {subsection.56}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `Item.57' on input line 54.
+Package hyperref Info: Reference (cite) `cite.uribe2022fine' on input line 54.
+Package hyperref Info: Anchor `Item.58' on input line 56.
+Package hyperref Info: Reference (cite) `cite.devlin2019bert' on input line 56.
+
+Package hyperref Info: Anchor `Item.59' on input line 58.
+Package hyperref Info: Reference (cite) `cite.devlin2019bert' on input line 58.
+
+Package hyperref Info: Reference (cite) `cite.ramakrishnan2025improving' on inp
+ut line 61.
+Package hyperref Info: Reference (cite) `cite.soujanya2023comparative' on input
+ line 61.
+Package hyperref Info: Anchor `page.21' on input line 62.
+ [9
+Package `hyperref' Info: End of reference (cite) `cite.devlin2019bert', line 42
+.
+Package `hyperref' Info: End of reference (cite) `cite.podkorytov2020effects', 
+line 44.
+Package `hyperref' Info: End of reference (cite) `cite.podkorytov2020effects', 
+line 46.
+Package `hyperref' Info: End of reference (cite) `cite.uribe2022fine', line 54.
+
+Package `hyperref' Info: End of reference (cite) `cite.devlin2019bert', line 56
+.
+Package `hyperref' Info: End of reference (cite) `cite.devlin2019bert', line 58
+.
+]
+Package hyperref Info: Anchor `section.60' on input line 63.
+Package hyperref Info: bookmark on input line 63:
+(hyperref)             thecounter {2.3}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Large Language Model}
+(hyperref)             reference {section.60}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (cite) `cite.sindhu2024evolution' on input lin
+e 65.
+Package hyperref Info: Anchor `Item.61' on input line 69.
+Package hyperref Info: Reference (link) `figure.62' on input line 69.
+Package hyperref Info: Reference (cite) `cite.sindhu2024evolution' on input lin
+e 69.
+<transformer architecture.png, id=441, 339.51843pt x 481.8pt>
+File: transformer architecture.png Graphic file (type png)
+<use transformer architecture.png>
+Package pdftex.def Info: transformer architecture.png  used on input line 72.
+(pdftex.def)             Requested size: 159.333pt x 226.1005pt.
+Package hyperref Info: bookmark on input line 73:
+(hyperref)             thecounter {2.2}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Arsitektur Transformer \cite {vaswani2017attention}}}
+(hyperref)             reference {figure.62}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.62' on input line 73.
+Package hyperref Info: Reference (cite) `cite.vaswani2017attention' on input li
+ne 73.
+
+Overfull \hbox (15.62373pt too wide) in paragraph at lines 69--75
+\OT1/cmr/m/n/12 ar-si-tek-tur tran-sfor-mer meng-gu-nak-an me-ka-nis-me \OT1/cm
+r/m/it/12 self-attention \OT1/cmr/m/n/12 un-tuk memp-
+ []
+
+Package hyperref Info: Anchor `Item.63' on input line 77.
+Package hyperref Info: Reference (cite) `cite.sindhu2024evolution' on input lin
+e 77.
+Package hyperref Info: Anchor `page.22' on input line 78.
+[10
+Package `hyperref' Info: End of reference (cite) `cite.ramakrishnan2025improvin
+g', line 61.
+Package `hyperref' Info: End of reference (cite) `cite.soujanya2023comparative'
+, line 61.
+Package `hyperref' Info: End of reference (cite) `cite.sindhu2024evolution', li
+ne 65.
+Package `hyperref' Info: End of reference (link) `figure.62', line 69.
+Package `hyperref' Info: End of reference (cite) `cite.sindhu2024evolution', li
+ne 69.
+Package `hyperref' Info: End of reference (cite) `cite.vaswani2017attention', l
+ine 73.
+ <./transformer architecture.png>]
+Package hyperref Info: Anchor `Item.64' on input line 79.
+Package hyperref Info: Reference (cite) `cite.chen2024research' on input line 7
+9.
+Package hyperref Info: Anchor `Item.65' on input line 84.
+Package hyperref Info: Reference (cite) `cite.singh2024building' on input line 
+84.
+Package hyperref Info: Reference (cite) `cite.h2024technical' on input line 84.
+
+Package hyperref Info: Anchor `Item.66' on input line 86.
+Package hyperref Info: Reference (cite) `cite.h2024technical' on input line 86.
+
+Package hyperref Info: Anchor `Item.67' on input line 88.
+Package hyperref Info: Reference (cite) `cite.chen2024research' on input line 8
+8.
+Package hyperref Info: Anchor `Item.68' on input line 90.
+Package hyperref Info: Reference (cite) `cite.chen2024research' on input line 9
+0.
+Package hyperref Info: Anchor `Item.69' on input line 92.
+Package hyperref Info: Reference (cite) `cite.chen2024research' on input line 9
+2.
+Package hyperref Info: Anchor `section.70' on input line 95.
+Package hyperref Info: bookmark on input line 95:
+(hyperref)             thecounter {2.4}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Model Emosi Ekman}
+(hyperref)             reference {section.70}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (cite) `cite.martinez2021identification' on in
+put line 97.
+Package hyperref Info: Reference (cite) `cite.wang2019perceptual' on input line
+ 100.
+Package hyperref Info: Reference (cite) `cite.burke2017there' on input line 100
+.
+Package hyperref Info: Anchor `page.23' on input line 101.
+ [11
+Package `hyperref' Info: End of reference (cite) `cite.sindhu2024evolution', li
+ne 77.
+Package `hyperref' Info: End of reference (cite) `cite.chen2024research', line 
+79.
+Package `hyperref' Info: End of reference (cite) `cite.singh2024building', line
+ 84.
+Package `hyperref' Info: End of reference (cite) `cite.h2024technical', line 84
+.
+Package `hyperref' Info: End of reference (cite) `cite.h2024technical', line 86
+.
+Package `hyperref' Info: End of reference (cite) `cite.chen2024research', line 
+88.
+Package `hyperref' Info: End of reference (cite) `cite.chen2024research', line 
+90.
+Package `hyperref' Info: End of reference (cite) `cite.chen2024research', line 
+92.
+Package `hyperref' Info: End of reference (cite) `cite.martinez2021identificati
+on', line 97.
+]
+Package hyperref Info: Reference (cite) `cite.xie2022brain' on input line 104.
+Package hyperref Info: Reference (cite) `cite.hennenlotter2006partly' on input 
+line 104.
+Package hyperref Info: Reference (cite) `cite.wang2019perceptual' on input line
+ 108.
+Package hyperref Info: Reference (cite) `cite.strachan2017psychological' on inp
+ut line 108.
+Package hyperref Info: Anchor `section.71' on input line 110.
+Package hyperref Info: bookmark on input line 110:
+(hyperref)             thecounter {2.5}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Dataset GoEmotions}
+(hyperref)             reference {section.71}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (cite) `cite.zhang2024performance' on input li
+ne 111.
+Package hyperref Info: Reference (cite) `cite.ramakrishnan2025improving' on inp
+ut line 111.
+Package hyperref Info: Anchor `section.72' on input line 113.
+Package hyperref Info: bookmark on input line 113:
+(hyperref)             thecounter {2.6}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Precision}
+(hyperref)             reference {section.72}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `equation.73' on input line 114.
+Package hyperref Info: Anchor `equation.73' on input line 115.
+Package hyperref Info: Anchor `equation.73' on input line 115.
+Package hyperref Info: Anchor `equation.73' on input line 115.
+Package hyperref Info: Anchor `equation.73' on input line 115.
+Package hyperref Info: Anchor `Item.74' on input line 120.
+Package hyperref Info: Reference (cite) `cite.van1979information' on input line
+ 120.
+Package hyperref Info: Reference (cite) `cite.sokolova2009systematic' on input 
+line 120.
+Package hyperref Info: Anchor `Item.75' on input line 121.
+Package hyperref Info: Reference (cite) `cite.van1979information' on input line
+ 121.
+Package hyperref Info: Reference (cite) `cite.sokolova2009systematic' on input 
+line 121.
+Package hyperref Info: Anchor `page.24' on input line 122.
+ [12
+Package `hyperref' Info: End of reference (cite) `cite.wang2019perceptual', lin
+e 100.
+Package `hyperref' Info: End of reference (cite) `cite.burke2017there', line 10
+0.
+Package `hyperref' Info: End of reference (cite) `cite.xie2022brain', line 104.
+
+Package `hyperref' Info: End of reference (cite) `cite.hennenlotter2006partly',
+ line 104.
+Package `hyperref' Info: End of reference (cite) `cite.wang2019perceptual', lin
+e 108.
+Package `hyperref' Info: End of reference (cite) `cite.strachan2017psychologica
+l', line 108.
+Package `hyperref' Info: End of reference (cite) `cite.zhang2024performance', l
+ine 111.
+Package `hyperref' Info: End of reference (cite) `cite.ramakrishnan2025improvin
+g', line 111.
+Package `hyperref' Info: End of reference (link) `equation.73', line 114.
+Package `hyperref' Info: End of reference (cite) `cite.van1979information', lin
+e 120.
+Package `hyperref' Info: End of reference (cite) `cite.sokolova2009systematic',
+ line 120.
+]
+Package hyperref Info: Anchor `section.76' on input line 124.
+Package hyperref Info: bookmark on input line 124:
+(hyperref)             thecounter {2.7}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Recall}
+(hyperref)             reference {section.76}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `equation.77' on input line 125.
+Package hyperref Info: Anchor `equation.77' on input line 126.
+Package hyperref Info: Anchor `equation.77' on input line 126.
+Package hyperref Info: Anchor `equation.77' on input line 126.
+Package hyperref Info: Anchor `equation.77' on input line 126.
+Package hyperref Info: Anchor `Item.78' on input line 131.
+Package hyperref Info: Reference (cite) `cite.van1979information' on input line
+ 131.
+Package hyperref Info: Reference (cite) `cite.sokolova2009systematic' on input 
+line 131.
+Package hyperref Info: Anchor `Item.79' on input line 132.
+Package hyperref Info: Reference (cite) `cite.van1979information' on input line
+ 132.
+Package hyperref Info: Reference (cite) `cite.sokolova2009systematic' on input 
+line 132.
+Package hyperref Info: Anchor `section.80' on input line 135.
+Package hyperref Info: bookmark on input line 135:
+(hyperref)             thecounter {2.8}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi F1 Score}
+(hyperref)             reference {section.80}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `equation.81' on input line 136.
+Package hyperref Info: Anchor `equation.81' on input line 142.
+Package hyperref Info: Reference (cite) `cite.sokolova2009systematic' on input 
+line 143.
+
+Overfull \hbox (9.90953pt too wide) in paragraph at lines 142--144
+\OT1/cmr/m/n/12 Dalam kla-si-fi-ka-si multi[]kelas, F1 Sco-re yang di-gu-nak-an
+ ada-lah \OT1/cmr/bx/n/12 Macro[]Average\OT1/cmr/m/n/12 ,
+ []
+
+Package hyperref Info: Anchor `section.82' on input line 145.
+Package hyperref Info: bookmark on input line 145:
+(hyperref)             thecounter {2.9}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi A/B Testing}
+(hyperref)             reference {section.82}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (cite) `cite.watanabe2017automated' on input l
+ine 146.
+Package hyperref Info: Reference (cite) `cite.hoffmann2024b' on input line 146.
+
+Package hyperref Info: Reference (cite) `cite.kohavi2007practical' on input lin
+e 146.
+Package hyperref Info: Anchor `Item.83' on input line 151.
+Package hyperref Info: Reference (cite) `cite.chow2017sample' on input line 151
+.
+Package hyperref Info: Anchor `Item.84' on input line 152.
+Package hyperref Info: Reference (cite) `cite.kohavi2015online' on input line 1
+52.
+Package hyperref Info: Anchor `page.25' on input line 153.
+[13
+Package `hyperref' Info: End of reference (cite) `cite.van1979information', lin
+e 121.
+Package `hyperref' Info: End of reference (cite) `cite.sokolova2009systematic',
+ line 121.
+Package `hyperref' Info: End of reference (link) `equation.77', line 125.
+Package `hyperref' Info: End of reference (cite) `cite.van1979information', lin
+e 131.
+Package `hyperref' Info: End of reference (cite) `cite.sokolova2009systematic',
+ line 131.
+Package `hyperref' Info: End of reference (cite) `cite.van1979information', lin
+e 132.
+Package `hyperref' Info: End of reference (cite) `cite.sokolova2009systematic',
+ line 132.
+Package `hyperref' Info: End of reference (link) `equation.81', line 136.
+Package `hyperref' Info: End of reference (cite) `cite.sokolova2009systematic',
+ line 143.
+Package `hyperref' Info: End of reference (cite) `cite.watanabe2017automated', 
+line 146.
+Package `hyperref' Info: End of reference (cite) `cite.hoffmann2024b', line 146
+.
+Package `hyperref' Info: End of reference (cite) `cite.kohavi2007practical', li
+ne 146.
+]
+Package hyperref Info: Anchor `Item.85' on input line 153.
+Package hyperref Info: Reference (cite) `cite.kohavi2015online' on input line 1
+53.
+Package hyperref Info: Anchor `Item.86' on input line 154.
+Package hyperref Info: Reference (cite) `cite.kohavi2015online' on input line 1
+54.
+Package hyperref Info: Anchor `Item.87' on input line 155.
+Package hyperref Info: Reference (cite) `cite.kohavi2015online' on input line 1
+55.
+Package hyperref Info: Anchor `equation.88' on input line 163.
+Package hyperref Info: Anchor `equation.88' on input line 163.
+Package hyperref Info: Anchor `equation.88' on input line 163.
+Package hyperref Info: Anchor `equation.88' on input line 163.
+Package hyperref Info: Anchor `equation.89' on input line 171.
+Package hyperref Info: Anchor `equation.89' on input line 171.
+Package hyperref Info: Anchor `equation.89' on input line 171.
+Package hyperref Info: Anchor `equation.89' on input line 171.
+Package hyperref Info: Anchor `page.26' on input line 177.
+ [14
+Package `hyperref' Info: End of reference (cite) `cite.chow2017sample', line 15
+1.
+Package `hyperref' Info: End of reference (cite) `cite.kohavi2015online', line 
+152.
+Package `hyperref' Info: End of reference (cite) `cite.kohavi2015online', line 
+153.
+Package `hyperref' Info: End of reference (cite) `cite.kohavi2015online', line 
+154.
+Package `hyperref' Info: End of reference (cite) `cite.kohavi2015online', line 
+155.
+]
+Package hyperref Info: Anchor `equation.90' on input line 179.
+Package hyperref Info: Anchor `equation.90' on input line 179.
+Package hyperref Info: Anchor `equation.90' on input line 179.
+Package hyperref Info: Anchor `equation.90' on input line 179.
+Package hyperref Info: Anchor `equation.91' on input line 187.
+Package hyperref Info: Anchor `equation.91' on input line 187.
+Package hyperref Info: Anchor `equation.91' on input line 187.
+Package hyperref Info: Anchor `equation.91' on input line 187.
+Package hyperref Info: Reference (cite) `cite.cohen2013statistical' on input li
+ne 191.
+)
+Package hyperref Info: Anchor `page.27' on input line 167.
+ [15
+Package `hyperref' Info: End of reference (cite) `cite.cohen2013statistical', l
+ine 191.
+]
+\openout2 = `Metodologi.aux'.
+
+ (Metodologi.tex
+Package hyperref Info: Anchor `chapter.92' on input line 1.
+
+Bab III.
+Package hyperref Info: bookmark on input line 1:
+(hyperref)             thecounter {III}
+(hyperref)             text {\protect \numberline {\thechapter }Perancangan Sis
+tem}
+(hyperref)             reference {chapter.92}
+(hyperref)             toclevel {0}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `section.93' on input line 2.
+Package hyperref Info: bookmark on input line 2:
+(hyperref)             thecounter {3.1}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Eksplorasi Data}
+(hyperref)             reference {section.93}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `table.94' on input line 3.
+Package hyperref Info: bookmark on input line 7:
+(hyperref)             thecounter {3.1}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Contoh 5 data teratas dari dataset GoEmotions}}
+(hyperref)             reference {table.94}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.94' on input line 7.
+Package hyperref Info: Anchor `subsection.95' on input line 27.
+Package hyperref Info: bookmark on input line 27:
+(hyperref)             thecounter {3.1.1}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Distribusi Jumlah Kelas
+ per Teks}
+(hyperref)             reference {subsection.95}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `figure.96' on input line 31.
+<EDAlabel1.png, id=560, 455.301pt x 339.669pt>
+File: EDAlabel1.png Graphic file (type png)
+<use EDAlabel1.png>
+Package pdftex.def Info: EDAlabel1.png  used on input line 35.
+(pdftex.def)             Requested size: 239.00558pt x 178.30298pt.
+Package hyperref Info: bookmark on input line 36:
+(hyperref)             thecounter {3.1}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Distribusi jumlah label emosi per teks dalam dataset GoEmot
+ions}}
+(hyperref)             reference {figure.96}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.96' on input line 36.
+Package hyperref Info: Anchor `figure.96' on input line 36.
+Package hyperref Info: Anchor `page.28' on input line 39.
+[16
+
+
+
+
+Package `hyperref' Info: End of reference (link) `table.94', line 3.
+Package `hyperref' Info: End of reference (link) `figure.96', line 31.
+]
+Package hyperref Info: Reference (link) `figure.96' on input line 40.
+Package hyperref Info: Anchor `subsection.97' on input line 42.
+Package hyperref Info: bookmark on input line 42:
+(hyperref)             thecounter {3.1.2}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Distribusi Sentimen Pos
+itif, Negatif, dan Ambiguous pada Kelas Emosi}
+(hyperref)             reference {subsection.97}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `figure.98' on input line 44.
+<EDA6.png, id=567, 425.6703pt x 312.2064pt>
+File: EDA6.png Graphic file (type png)
+<use EDA6.png>
+Package pdftex.def Info: EDA6.png  used on input line 48.
+(pdftex.def)             Requested size: 239.00558pt x 175.30125pt.
+Package hyperref Info: bookmark on input line 49:
+(hyperref)             thecounter {3.2}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Distribusi jumlah data berdasarkan kategori sentimen}}
+(hyperref)             reference {figure.98}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.98' on input line 49.
+Package hyperref Info: Anchor `page.29' on input line 52.
+ [17
+Package `hyperref' Info: End of reference (link) `figure.96', line 40.
+Package `hyperref' Info: End of reference (link) `figure.98', line 44.
+ <./EDAlabel1.png>]
+Package hyperref Info: Reference (link) `figure.98' on input line 53.
+Package hyperref Info: Anchor `subsection.99' on input line 56.
+Package hyperref Info: bookmark on input line 56:
+(hyperref)             thecounter {3.1.3}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Distribusi Sentimen Kel
+as Emosi dalam Dataset GoEmotions}
+(hyperref)             reference {subsection.99}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `figure.100' on input line 58.
+Package hyperref Info: Reference (link) `figure.102' on input line 58.
+<EDA4.png, id=576, 506.6127pt x 450.2421pt>
+File: EDA4.png Graphic file (type png)
+<use EDA4.png>
+Package pdftex.def Info: EDA4.png  used on input line 62.
+(pdftex.def)             Requested size: 358.50229pt x 318.62299pt.
+Package hyperref Info: bookmark on input line 63:
+(hyperref)             thecounter {3.3}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Distribusi jumlah emosi berdasarkan sentimen dalam dataset 
+GoEmotions}}
+(hyperref)             reference {figure.100}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.100' on input line 63.
+Package hyperref Info: Anchor `figure.100' on input line 63.
+Package hyperref Info: Anchor `page.30' on input line 66.
+ [18
+Package `hyperref' Info: End of reference (link) `figure.98', line 53.
+Package `hyperref' Info: End of reference (link) `figure.100', line 58.
+Package `hyperref' Info: End of reference (link) `figure.102', line 58.
+ <./EDA6.png>]
+Package hyperref Info: Reference (link) `figure.100' on input line 67.
+Package hyperref Info: Reference (link) `figure.100' on input line 69.
+Package hyperref Info: Anchor `subsection.101' on input line 71.
+Package hyperref Info: bookmark on input line 71:
+(hyperref)             thecounter {3.1.4}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Hierarchical Clustering
+ Kelas Emosi}
+(hyperref)             reference {subsection.101}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `figure.102' on input line 72.
+<EDA1.png, id=585, 2006.49625pt x 795.97375pt>
+File: EDA1.png Graphic file (type png)
+<use EDA1.png>
+Package pdftex.def Info: EDA1.png  used on input line 75.
+(pdftex.def)             Requested size: 358.50229pt x 142.21243pt.
+Package hyperref Info: bookmark on input line 76:
+(hyperref)             thecounter {3.4}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Klasterisasi kelas emosi berdasarkan sentimen menggunakan d
+endrogram}}
+(hyperref)             reference {figure.102}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.102' on input line 76.
+Package hyperref Info: Anchor `figure.102' on input line 76.
+Package hyperref Info: Anchor `page.31' on input line 78.
+ [19
+Package `hyperref' Info: End of reference (link) `figure.100', line 67.
+Package `hyperref' Info: End of reference (link) `figure.100', line 69.
+Package `hyperref' Info: End of reference (link) `figure.102', line 72.
+ <./EDA4.png>]
+Package hyperref Info: Anchor `subsection.103' on input line 82.
+
+Overfull \hbox (3.4627pt too wide) in paragraph at lines 82--82
+|[]\OT1/cmr/bx/n/14.4 Distribusi Ke-las Emo-si Se-te-lah Map-ping ke 6 Emo-
+ []
+
+Package hyperref Info: bookmark on input line 82:
+(hyperref)             thecounter {3.1.5}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Distribusi Kelas Emosi 
+Setelah Mapping ke 6 Emosi Ekman}
+(hyperref)             reference {subsection.103}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `figure.104' on input line 84.
+<EDA8.png, id=593, 666.99188pt x 714.41907pt>
+File: EDA8.png Graphic file (type png)
+<use EDA8.png>
+Package pdftex.def Info: EDA8.png  used on input line 88.
+(pdftex.def)             Requested size: 239.00558pt x 256.00244pt.
+Package hyperref Info: bookmark on input line 89:
+(hyperref)             thecounter {3.5}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Distribusi kelas emosi setelah dimapping ke 6 emosi dasar E
+kman}}
+(hyperref)             reference {figure.104}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.104' on input line 89.
+Package hyperref Info: Anchor `figure.104' on input line 89.
+Package hyperref Info: Anchor `page.32' on input line 92.
+[20
+Package `hyperref' Info: End of reference (link) `figure.104', line 84.
+ <./EDA1.png>]
+Package hyperref Info: Reference (link) `figure.104' on input line 93.
+Package hyperref Info: Anchor `subsection.105' on input line 95.
+Package hyperref Info: bookmark on input line 95:
+(hyperref)             thecounter {3.1.6}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Wordcloud Tiap Kelas Em
+osi Ekman}
+(hyperref)             reference {subsection.105}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+<JoyEDA.png, id=599, 1694.7315pt x 854.2314pt>
+File: JoyEDA.png Graphic file (type png)
+<use JoyEDA.png>
+Package pdftex.def Info: JoyEDA.png  used on input line 103.
+(pdftex.def)             Requested size: 119.50279pt x 60.23244pt.
+Package hyperref Info: bookmark on input line 104:
+(hyperref)             thecounter {3.6}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces \textit {Joy}}}
+(hyperref)             reference {figure.106}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.106' on input line 104.
+<AngerEDA.png, id=600, 1694.7315pt x 854.2314pt>
+File: AngerEDA.png Graphic file (type png)
+<use AngerEDA.png>
+Package pdftex.def Info: AngerEDA.png  used on input line 110.
+(pdftex.def)             Requested size: 119.50279pt x 60.23244pt.
+Package hyperref Info: bookmark on input line 111:
+(hyperref)             thecounter {3.7}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces \textit {Anger}}}
+(hyperref)             reference {figure.107}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.107' on input line 111.
+<SadnessEDA.png, id=601, 1694.7315pt x 854.2314pt>
+File: SadnessEDA.png Graphic file (type png)
+<use SadnessEDA.png>
+Package pdftex.def Info: SadnessEDA.png  used on input line 117.
+(pdftex.def)             Requested size: 119.50279pt x 60.23244pt.
+Package hyperref Info: bookmark on input line 118:
+(hyperref)             thecounter {3.8}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces \textit {Sadness}}}
+(hyperref)             reference {figure.108}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.108' on input line 118.
+<FearEDA.png, id=602, 1694.7315pt x 854.2314pt>
+File: FearEDA.png Graphic file (type png)
+<use FearEDA.png>
+Package pdftex.def Info: FearEDA.png  used on input line 126.
+(pdftex.def)             Requested size: 119.50279pt x 60.23244pt.
+Package hyperref Info: bookmark on input line 127:
+(hyperref)             thecounter {3.9}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces \textit {Fear}}}
+(hyperref)             reference {figure.109}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.109' on input line 127.
+<DisgustEDA.png, id=603, 1694.7315pt x 854.2314pt>
+File: DisgustEDA.png Graphic file (type png)
+<use DisgustEDA.png>
+Package pdftex.def Info: DisgustEDA.png  used on input line 133.
+(pdftex.def)             Requested size: 119.50279pt x 60.23244pt.
+Package hyperref Info: bookmark on input line 134:
+(hyperref)             thecounter {3.10}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces \textit {Disgust}}}
+(hyperref)             reference {figure.110}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.110' on input line 134.
+<SurpriseEDA.png, id=604, 1694.7315pt x 854.2314pt>
+File: SurpriseEDA.png Graphic file (type png)
+<use SurpriseEDA.png>
+Package pdftex.def Info: SurpriseEDA.png  used on input line 140.
+(pdftex.def)             Requested size: 119.50279pt x 60.23244pt.
+Package hyperref Info: bookmark on input line 141:
+(hyperref)             thecounter {3.11}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces \textit {Surprise}}}
+(hyperref)             reference {figure.111}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.111' on input line 141.
+Package hyperref Info: bookmark on input line 145:
+(hyperref)             thecounter {3.12}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces \textit {Wordcloud} untuk masing-masing kelas emosi Ekman}}
+
+(hyperref)             reference {figure.112}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.112' on input line 145.
+Package hyperref Info: Anchor `page.33' on input line 148.
+ [21
+Package `hyperref' Info: End of reference (link) `figure.104', line 93.
+ <./EDA8.png (PNG copy)>]
+Package hyperref Info: Reference (link) `figure.106' on input line 149.
+Package hyperref Info: Reference (link) `figure.107' on input line 149.
+Package hyperref Info: Reference (link) `figure.108' on input line 149.
+Package hyperref Info: Reference (link) `figure.109' on input line 149.
+Package hyperref Info: Reference (link) `figure.110' on input line 149.
+Package hyperref Info: Reference (link) `figure.111' on input line 149.
+Package hyperref Info: Anchor `section.113' on input line 151.
+Package hyperref Info: bookmark on input line 151:
+(hyperref)             thecounter {3.2}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Gambaran Umum Sistem}
+(hyperref)             reference {section.113}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `Item.114' on input line 156.
+Package hyperref Info: Anchor `Item.115' on input line 157.
+Package hyperref Info: Anchor `Item.116' on input line 158.
+Package hyperref Info: Anchor `page.34' on input line 159.
+ [22
+Package `hyperref' Info: End of reference (link) `figure.106', line 149.
+Package `hyperref' Info: End of reference (link) `figure.107', line 149.
+Package `hyperref' Info: End of reference (link) `figure.108', line 149.
+Package `hyperref' Info: End of reference (link) `figure.109', line 149.
+Package `hyperref' Info: End of reference (link) `figure.110', line 149.
+Package `hyperref' Info: End of reference (link) `figure.111', line 149.
+ <./JoyEDA.png> <./AngerEDA.png> <./SadnessEDA.png> <./FearEDA.png> <./DisgustE
+DA.png> <./SurpriseEDA.png>]
+<FlowChartTA5.png, id=628, 804.00375pt x 844.15375pt>
+File: FlowChartTA5.png Graphic file (type png)
+<use FlowChartTA5.png>
+Package pdftex.def Info: FlowChartTA5.png  used on input line 163.
+(pdftex.def)             Requested size: 358.50229pt x 376.40076pt.
+Package hyperref Info: bookmark on input line 164:
+(hyperref)             thecounter {3.13}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Gambaran umum sistem yang dikembangkan}}
+(hyperref)             reference {figure.117}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.117' on input line 164.
+Package hyperref Info: Anchor `section.118' on input line 170.
+Package hyperref Info: bookmark on input line 170:
+(hyperref)             thecounter {3.3}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Preprocessing}
+(hyperref)             reference {section.118}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `page.35' on input line 174.
+
+[23 <./FlowChartTA5.png>]
+Package hyperref Info: Anchor `subsection.119' on input line 174.
+Package hyperref Info: bookmark on input line 174:
+(hyperref)             thecounter {3.3.1}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Case Folding}
+(hyperref)             reference {subsection.119}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `table.120' on input line 176.
+Package hyperref Info: bookmark on input line 180:
+(hyperref)             thecounter {3.2}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Contoh transformasi Case Folding}}
+(hyperref)             reference {table.120}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.120' on input line 180.
+Package hyperref Info: Anchor `subsection.121' on input line 196.
+Package hyperref Info: bookmark on input line 196:
+(hyperref)             thecounter {3.3.2}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Cleaning}
+(hyperref)             reference {subsection.121}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `table.122' on input line 198.
+Package hyperref Info: bookmark on input line 202:
+(hyperref)             thecounter {3.3}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Contoh transformasi Cleaning}}
+(hyperref)             reference {table.122}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.122' on input line 202.
+Package hyperref Info: Anchor `subsection.123' on input line 218.
+Package hyperref Info: bookmark on input line 218:
+(hyperref)             thecounter {3.3.3}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Normalization}
+(hyperref)             reference {subsection.123}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `table.124' on input line 220.
+Package hyperref Info: bookmark on input line 224:
+(hyperref)             thecounter {3.4}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Contoh transformasi Normalization}}
+(hyperref)             reference {table.124}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.124' on input line 224.
+Package hyperref Info: Anchor `subsection.125' on input line 240.
+Package hyperref Info: bookmark on input line 240:
+(hyperref)             thecounter {3.3.4}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Stopword Removal}
+(hyperref)             reference {subsection.125}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `table.126' on input line 242.
+Package hyperref Info: bookmark on input line 246:
+(hyperref)             thecounter {3.5}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Contoh transformasi Stopword Removal}}
+(hyperref)             reference {table.126}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.126' on input line 246.
+Package hyperref Info: Anchor `page.36' on input line 261.
+ [24
+Package `hyperref' Info: End of reference (link) `table.120', line 176.
+Package `hyperref' Info: End of reference (link) `table.122', line 198.
+Package `hyperref' Info: End of reference (link) `table.124', line 220.
+Package `hyperref' Info: End of reference (link) `table.126', line 242.
+]
+Package hyperref Info: Anchor `subsection.127' on input line 262.
+Package hyperref Info: bookmark on input line 262:
+(hyperref)             thecounter {3.3.5}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Stemming}
+(hyperref)             reference {subsection.127}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `table.128' on input line 264.
+Package hyperref Info: bookmark on input line 268:
+(hyperref)             thecounter {3.6}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Contoh transformasi Stemming}}
+(hyperref)             reference {table.128}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.128' on input line 268.
+Package hyperref Info: Anchor `subsection.129' on input line 284.
+Package hyperref Info: bookmark on input line 284:
+(hyperref)             thecounter {3.3.6}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Mapping 28 Kelas ke 6 E
+mosi Ekman}
+(hyperref)             reference {subsection.129}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `table.130' on input line 286.
+Package hyperref Info: bookmark on input line 289:
+(hyperref)             thecounter {3.7}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Contoh entri kamus pemetaan 28 label GoEmotions ke 6 emosi 
+Ekman}}
+(hyperref)             reference {table.130}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.130' on input line 289.
+Package hyperref Info: Anchor `table.130' on input line 289.
+Package hyperref Info: Anchor `section.131' on input line 307.
+Package hyperref Info: bookmark on input line 307:
+(hyperref)             thecounter {3.4}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Fine Tuning}
+(hyperref)             reference {section.131}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `subsection.132' on input line 311.
+Package hyperref Info: bookmark on input line 311:
+(hyperref)             thecounter {3.4.1}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Pembagian Data}
+(hyperref)             reference {subsection.132}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `page.37' on input line 314.
+ [25
+Package `hyperref' Info: End of reference (link) `table.128', line 264.
+Package `hyperref' Info: End of reference (link) `table.130', line 286.
+]
+Package hyperref Info: Anchor `subsection.133' on input line 315.
+Package hyperref Info: bookmark on input line 315:
+(hyperref)             thecounter {3.4.2}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Embedding}
+(hyperref)             reference {subsection.133}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (cite) `cite.devlin2019bert' on input line 317
+.
+Package hyperref Info: Anchor `Item.134' on input line 319.
+Package hyperref Info: Anchor `Item.135' on input line 320.
+Package hyperref Info: Reference (cite) `cite.vaswani2017attention' on input li
+ne 320.
+Package hyperref Info: Anchor `Item.136' on input line 321.
+Package hyperref Info: Anchor `subsection.137' on input line 324.
+Package hyperref Info: bookmark on input line 324:
+(hyperref)             thecounter {3.4.3}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Eksperimen dan Optimasi
+ BERT}
+(hyperref)             reference {subsection.137}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `table.138' on input line 327.
+Package hyperref Info: bookmark on input line 331:
+(hyperref)             thecounter {3.8}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Matriks Skenario Eksperimen Model BERT}}
+(hyperref)             reference {table.138}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.138' on input line 331.
+
+Overfull \hbox (2.27644pt too wide) in paragraph at lines 333--346
+ [][] 
+ []
+
+Package hyperref Info: Anchor `page.38' on input line 347.
+[26
+Package `hyperref' Info: End of reference (cite) `cite.devlin2019bert', line 31
+7.
+Package `hyperref' Info: End of reference (cite) `cite.vaswani2017attention', l
+ine 320.
+Package `hyperref' Info: End of reference (link) `table.138', line 327.
+]
+Package hyperref Info: Anchor `subsubsection*.139' on input line 348.
+Package hyperref Info: bookmark on input line 348:
+(hyperref)             thecounter {3.4.3.0}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Strategi Penanganan Ket
+idakseimbangan Kelas}
+(hyperref)             reference {subsubsection*.139}
+(hyperref)             toclevel {3}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `Item.140' on input line 351.
+Package hyperref Info: Anchor `Item.141' on input line 352.
+Package hyperref Info: Anchor `Item.142' on input line 353.
+Package hyperref Info: Anchor `subsubsection*.143' on input line 356.
+Package hyperref Info: bookmark on input line 356:
+(hyperref)             thecounter {3.4.3.0}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Arsitektur Model}
+(hyperref)             reference {subsubsection*.143}
+(hyperref)             toclevel {3}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `Item.144' on input line 359.
+Package hyperref Info: Anchor `Item.145' on input line 360.
+Package hyperref Info: Anchor `Item.146' on input line 361.
+
+Overfull \hbox (7.76524pt too wide) in paragraph at lines 361--362
+[]\OT1/cmr/bx/n/12 Single-model BERT (Multi-Class Clas-si-fi-ca-tion, Sof-tmax 
++ Cros-
+ []
+
+Package hyperref Info: Anchor `subsubsection*.147' on input line 364.
+Package hyperref Info: bookmark on input line 364:
+(hyperref)             thecounter {3.4.3.0}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Hyperparameter Pelatiha
+n}
+(hyperref)             reference {subsubsection*.147}
+(hyperref)             toclevel {3}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `page.39' on input line 367.
+[27]
+Package hyperref Info: Reference (cite) `cite.devlin2019bert' on input line 367
+.
+Package hyperref Info: Reference (cite) `cite.loshchilov2017decoupled' on input
+ line 371.
+Package hyperref Info: Anchor `subsection.148' on input line 374.
+Package hyperref Info: bookmark on input line 374:
+(hyperref)             thecounter {3.4.4}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Evaluasi}
+(hyperref)             reference {subsection.148}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `table.149' on input line 383.
+Package hyperref Info: bookmark on input line 387:
+(hyperref)             thecounter {3.9}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Hasil evaluasi model pada test set (dummy)}}
+(hyperref)             reference {table.149}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.149' on input line 387.
+Package hyperref Info: Anchor `section.150' on input line 407.
+Package hyperref Info: bookmark on input line 407:
+(hyperref)             thecounter {3.5}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Pipeline A/B Testing}
+(hyperref)             reference {section.150}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `page.40' on input line 410.
+ [28
+Package `hyperref' Info: End of reference (cite) `cite.devlin2019bert', line 36
+7.
+Package `hyperref' Info: End of reference (cite) `cite.loshchilov2017decoupled'
+, line 371.
+Package `hyperref' Info: End of reference (link) `table.149', line 383.
+]
+Package hyperref Info: Anchor `subsection.151' on input line 411.
+Package hyperref Info: bookmark on input line 411:
+(hyperref)             thecounter {3.5.1}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Pipeline A: Respons Ber
+basis Emosi}
+(hyperref)             reference {subsection.151}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `Item.152' on input line 414.
+Package hyperref Info: Anchor `Item.153' on input line 416.
+Package hyperref Info: Anchor `Item.154' on input line 422.
+LaTeX Font Info:    Trying to load font information for OMS+cmr on input line 4
+26.
+
+(C:\Users\farre\AppData\Local\Programs\MiKTeX\tex/latex/base\omscmr.fd
+File: omscmr.fd 2024/11/19 v2.5n Standard LaTeX font definitions
+)
+LaTeX Font Info:    Font shape `OMS/cmr/m/n' in size <12> not available
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 426.
+LaTeX Font Info:    Trying to load font information for OMS+cmtt on input line 
+429.
+LaTeX Font Info:    No file OMScmtt.fd. on input line 429.
+
+
+LaTeX Font Warning: Font shape `OMS/cmtt/m/n' undefined
+(Font)              using `OMS/cmsy/m/n' instead
+(Font)              for symbol `textbraceleft' on input line 429.
+
+Package hyperref Info: Anchor `page.41' on input line 435.
+[29]
+Package hyperref Info: Anchor `Item.155' on input line 439.
+Package hyperref Info: Anchor `subsection.156' on input line 443.
+Package hyperref Info: bookmark on input line 443:
+(hyperref)             thecounter {3.5.2}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Pipeline B: Respons Gen
+erik}
+(hyperref)             reference {subsection.156}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `Item.157' on input line 446.
+Package hyperref Info: Anchor `Item.158' on input line 448.
+Package hyperref Info: Anchor `Item.159' on input line 457.
+Package hyperref Info: Anchor `subsection.160' on input line 461.
+Package hyperref Info: bookmark on input line 461:
+(hyperref)             thecounter {3.5.3}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Evaluasi A/B}
+(hyperref)             reference {subsection.160}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+)
+Package hyperref Info: Anchor `page.42' on input line 169.
+ [30]
+Package hyperref Info: Anchor `page.43' on input line 169.
+ [31]
+\openout2 = `Hasil-Percobaan.aux'.
+
+ (Hasil-Percobaan.tex
+Package hyperref Info: Anchor `chapter.161' on input line 1.
+
+Bab IV.
+Package hyperref Info: bookmark on input line 1:
+(hyperref)             thecounter {IV}
+(hyperref)             text {\protect \numberline {\thechapter }Hasil Percobaan
+ dan Analisis}
+(hyperref)             reference {chapter.161}
+(hyperref)             toclevel {0}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `section.162' on input line 3.
+Package hyperref Info: bookmark on input line 3:
+(hyperref)             thecounter {4.1}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Analisis Optimasi Model
+ BERT}
+(hyperref)             reference {section.162}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `subsection.163' on input line 6.
+Package hyperref Info: bookmark on input line 6:
+(hyperref)             thecounter {4.1.1}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Ringkasan Performa Arsi
+tektur dan Teknik Sampling}
+(hyperref)             reference {subsection.163}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `table.164' on input line 11.
+Package hyperref Info: bookmark on input line 15:
+(hyperref)             thecounter {4.1}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Hasil Performa Seluruh Eksperimen BERT (nilai F1)}}
+(hyperref)             reference {table.164}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.164' on input line 15.
+Package hyperref Info: Reference (link) `table.164' on input line 34.
+Package hyperref Info: Anchor `page.44' on input line 40.
+[32
+
+
+
+
+Package `hyperref' Info: End of reference (link) `table.164', line 11.
+Package `hyperref' Info: End of reference (link) `table.164', line 34.
+]
+Package hyperref Info: Anchor `subsection.165' on input line 48.
+Package hyperref Info: bookmark on input line 48:
+(hyperref)             thecounter {4.1.2}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Skenario 1: 6 Model BER
+T Binary}
+(hyperref)             reference {subsection.165}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `subsubsection*.166' on input line 51.
+Package hyperref Info: bookmark on input line 51:
+(hyperref)             thecounter {4.1.2.0}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Hasil Eksperimen Tanpa 
+Balancing (Nosampling)}
+(hyperref)             reference {subsubsection*.166}
+(hyperref)             toclevel {3}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `table.167' on input line 58.
+Package hyperref Info: bookmark on input line 62:
+(hyperref)             thecounter {4.2}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Detail Performa Model BERT Binary (Nosampling)}}
+(hyperref)             reference {table.167}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.167' on input line 62.
+Package hyperref Info: Anchor `page.45' on input line 75.
+ [33
+Package `hyperref' Info: End of reference (link) `table.167', line 58.
+]
+Package hyperref Info: Reference (link) `figure.168' on input line 76.
+<image_training/6_bert/training_history_nosampling.png, id=715, 1292.9103pt x 7
+14.7503pt>
+File: image_training/6_bert/training_history_nosampling.png Graphic file (type 
+png)
+<use image_training/6_bert/training_history_nosampling.png>
+Package pdftex.def Info: image_training/6_bert/training_history_nosampling.png 
+ used on input line 80.
+(pdftex.def)             Requested size: 358.50229pt x 198.18741pt.
+Package hyperref Info: bookmark on input line 81:
+(hyperref)             thecounter {4.1}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Riwayat Pelatihan Model BERT Binary (Nosampling)}}
+(hyperref)             reference {figure.168}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.168' on input line 81.
+Package hyperref Info: Anchor `subsubsection*.169' on input line 85.
+Package hyperref Info: bookmark on input line 85:
+(hyperref)             thecounter {4.1.2.0}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Hasil Eksperimen dengan
+ Undersampling (Desampling)}
+(hyperref)             reference {subsubsection*.169}
+(hyperref)             toclevel {3}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `table.170' on input line 90.
+Package hyperref Info: Anchor `page.46' on input line 91.
+ [34
+Package `hyperref' Info: End of reference (link) `figure.168', line 76.
+ <./image_training/6_bert/training_history_nosampling.png>]
+Package hyperref Info: bookmark on input line 95:
+(hyperref)             thecounter {4.3}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Detail Performa Model BERT Binary (Desampling)}}
+(hyperref)             reference {table.170}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.170' on input line 95.
+Package hyperref Info: Reference (link) `figure.171' on input line 109.
+<image_training/6_bert/training_history_desampling.png, id=724, 1292.9103pt x 7
+14.7503pt>
+File: image_training/6_bert/training_history_desampling.png Graphic file (type 
+png)
+<use image_training/6_bert/training_history_desampling.png>
+Package pdftex.def Info: image_training/6_bert/training_history_desampling.png 
+ used on input line 113.
+(pdftex.def)             Requested size: 358.50229pt x 198.18741pt.
+Package hyperref Info: bookmark on input line 114:
+(hyperref)             thecounter {4.2}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Riwayat Pelatihan Model BERT Binary (Desampling)}}
+(hyperref)             reference {figure.171}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.171' on input line 114.
+Package hyperref Info: Anchor `subsubsection*.172' on input line 118.
+Package hyperref Info: bookmark on input line 118:
+(hyperref)             thecounter {4.1.2.0}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Hasil Eksperimen dengan
+ Weighted Loss}
+(hyperref)             reference {subsubsection*.172}
+(hyperref)             toclevel {3}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `page.47' on input line 123.
+
+[35
+Package `hyperref' Info: End of reference (link) `table.170', line 90.
+Package `hyperref' Info: End of reference (link) `figure.171', line 109.
+ <./image_training/6_bert/training_history_desampling.png>]
+Package hyperref Info: Reference (link) `table.173' on input line 126.
+Package hyperref Info: bookmark on input line 130:
+(hyperref)             thecounter {4.4}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Detail Performa Model BERT Binary (Weighted Loss)}}
+(hyperref)             reference {table.173}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.173' on input line 130.
+Package hyperref Info: Reference (link) `figure.174' on input line 144.
+<image_training/6_bert/training_history_weightedloss.png, id=733, 1292.9103pt x
+ 714.7503pt>
+File: image_training/6_bert/training_history_weightedloss.png Graphic file (typ
+e png)
+<use image_training/6_bert/training_history_weightedloss.png>
+Package pdftex.def Info: image_training/6_bert/training_history_weightedloss.pn
+g  used on input line 148.
+(pdftex.def)             Requested size: 358.50229pt x 198.18741pt.
+Package hyperref Info: bookmark on input line 149:
+(hyperref)             thecounter {4.3}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Riwayat Pelatihan Model BERT Binary (Weighted Loss)}}
+(hyperref)             reference {figure.174}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.174' on input line 149.
+Package hyperref Info: Anchor `page.48' on input line 152.
+ [36
+Package `hyperref' Info: End of reference (link) `table.173', line 126.
+Package `hyperref' Info: End of reference (link) `figure.174', line 144.
+]
+Package hyperref Info: Anchor `subsubsection*.175' on input line 153.
+Package hyperref Info: bookmark on input line 153:
+(hyperref)             thecounter {4.1.2.0}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Kesimpulan Skenario 1}
+(hyperref)             reference {subsubsection*.175}
+(hyperref)             toclevel {3}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `subsection.176' on input line 156.
+Package hyperref Info: bookmark on input line 156:
+(hyperref)             thecounter {4.1.3}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Skenario 2: Single Mult
+i-Label BERT (Sigmoid)}
+(hyperref)             reference {subsection.176}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `subsubsection*.177' on input line 159.
+Package hyperref Info: bookmark on input line 159:
+(hyperref)             thecounter {4.1.3.0}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Hasil Eksperimen Tanpa 
+Balancing (Nosampling)}
+(hyperref)             reference {subsubsection*.177}
+(hyperref)             toclevel {3}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `page.49' on input line 164.
+ [37 <./image_training/6_bert/training_history_weightedloss.png>]
+Package hyperref Info: Reference (link) `table.178' on input line 167.
+Package hyperref Info: bookmark on input line 171:
+(hyperref)             thecounter {4.5}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Detail Performa Model Multi-Label BERT (Nosampling)}}
+(hyperref)             reference {table.178}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.178' on input line 171.
+Package hyperref Info: Reference (link) `figure.179' on input line 185.
+<image_training/multilabel/training_history_multilabel_nosampling.png, id=748, 
+1148.3703pt x 860.013pt>
+File: image_training/multilabel/training_history_multilabel_nosampling.png Grap
+hic file (type png)
+<use image_training/multilabel/training_history_multilabel_nosampling.png>
+Package pdftex.def Info: image_training/multilabel/training_history_multilabel_
+nosampling.png  used on input line 189.
+(pdftex.def)             Requested size: 358.50229pt x 268.47781pt.
+Package hyperref Info: bookmark on input line 190:
+(hyperref)             thecounter {4.4}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Riwayat Pelatihan Model Multi-Label BERT (Nosampling)}}
+(hyperref)             reference {figure.179}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.179' on input line 190.
+Package hyperref Info: Anchor `page.50' on input line 193.
+ [38
+Package `hyperref' Info: End of reference (link) `table.178', line 167.
+Package `hyperref' Info: End of reference (link) `figure.179', line 185.
+]
+Package hyperref Info: Anchor `subsubsection*.180' on input line 194.
+Package hyperref Info: bookmark on input line 194:
+(hyperref)             thecounter {4.1.3.0}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Hasil Eksperimen dengan
+ Undersampling (Desampling)}
+(hyperref)             reference {subsubsection*.180}
+(hyperref)             toclevel {3}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `table.181' on input line 202.
+Package hyperref Info: bookmark on input line 206:
+(hyperref)             thecounter {4.6}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Detail Performa Model Multi-Label BERT (Desampling)}}
+(hyperref)             reference {table.181}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.181' on input line 206.
+Package hyperref Info: Anchor `page.51' on input line 219.
+ [39
+Package `hyperref' Info: End of reference (link) `table.181', line 202.
+ <./image_training/multilabel/training_history_multilabel_nosampling.png>]
+<image_training/multilabel/training_history_multilabel_desampling.png, id=760, 
+1148.3703pt x 860.013pt>
+File: image_training/multilabel/training_history_multilabel_desampling.png Grap
+hic file (type png)
+<use image_training/multilabel/training_history_multilabel_desampling.png>
+Package pdftex.def Info: image_training/multilabel/training_history_multilabel_
+desampling.png  used on input line 222.
+(pdftex.def)             Requested size: 358.50229pt x 268.47781pt.
+Package hyperref Info: bookmark on input line 223:
+(hyperref)             thecounter {4.5}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Riwayat Pelatihan Model Multi-Label BERT (Desampling)}}
+(hyperref)             reference {figure.182}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.182' on input line 223.
+Package hyperref Info: Anchor `subsubsection*.183' on input line 227.
+Package hyperref Info: bookmark on input line 227:
+(hyperref)             thecounter {4.1.3.0}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Hasil Eksperimen dengan
+ Weighted Loss}
+(hyperref)             reference {subsubsection*.183}
+(hyperref)             toclevel {3}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `page.52' on input line 232.
+ [40 <./image_training/multilabel/training_history_multilabel_desampling.png>]
+Package hyperref Info: Reference (link) `table.184' on input line 235.
+Package hyperref Info: bookmark on input line 239:
+(hyperref)             thecounter {4.7}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Detail Performa Model Multi-Label BERT (Weighted Loss)}}
+(hyperref)             reference {table.184}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.184' on input line 239.
+<image_training/multilabel/training_history_multilabel_weightedloss.png, id=768
+, 1148.3703pt x 860.013pt>
+File: image_training/multilabel/training_history_multilabel_weightedloss.png Gr
+aphic file (type png)
+<use image_training/multilabel/training_history_multilabel_weightedloss.png>
+Package pdftex.def Info: image_training/multilabel/training_history_multilabel_
+weightedloss.png  used on input line 255.
+(pdftex.def)             Requested size: 358.50229pt x 268.47781pt.
+Package hyperref Info: bookmark on input line 256:
+(hyperref)             thecounter {4.6}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Riwayat Pelatihan Model Multi-Label BERT (Weighted Loss)}}
+(hyperref)             reference {figure.185}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.185' on input line 256.
+Package hyperref Info: Anchor `subsubsection*.186' on input line 260.
+Package hyperref Info: bookmark on input line 260:
+(hyperref)             thecounter {4.1.3.0}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Kesimpulan Skenario 2}
+(hyperref)             reference {subsubsection*.186}
+(hyperref)             toclevel {3}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `page.53' on input line 262.
+ [41
+Package `hyperref' Info: End of reference (link) `table.184', line 235.
+ <./image_training/multilabel/training_history_multilabel_weightedloss.png>]
+Package hyperref Info: Anchor `subsection.187' on input line 263.
+Package hyperref Info: bookmark on input line 263:
+(hyperref)             thecounter {4.1.4}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Skenario 3: Single Mult
+i-Class BERT (Softmax)}
+(hyperref)             reference {subsection.187}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `subsubsection*.188' on input line 266.
+Package hyperref Info: bookmark on input line 266:
+(hyperref)             thecounter {4.1.4.0}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Hasil Eksperimen Tanpa 
+Balancing (Nosampling)}
+(hyperref)             reference {subsubsection*.188}
+(hyperref)             toclevel {3}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `table.189' on input line 274.
+Package hyperref Info: bookmark on input line 278:
+(hyperref)             thecounter {4.8}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Detail Performa Model Multi-Class BERT (Nosampling)}}
+(hyperref)             reference {table.189}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.189' on input line 278.
+Package hyperref Info: Anchor `page.54' on input line 291.
+ [42
+Package `hyperref' Info: End of reference (link) `table.189', line 274.
+]
+<image_training/multiclass/training_history_multiclass_nosampling.png, id=781, 
+1003.8303pt x 354.123pt>
+File: image_training/multiclass/training_history_multiclass_nosampling.png Grap
+hic file (type png)
+<use image_training/multiclass/training_history_multiclass_nosampling.png>
+Package pdftex.def Info: image_training/multiclass/training_history_multiclass_
+nosampling.png  used on input line 294.
+(pdftex.def)             Requested size: 358.50229pt x 126.46832pt.
+Package hyperref Info: bookmark on input line 295:
+(hyperref)             thecounter {4.7}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Riwayat Pelatihan Model Multi-Class BERT (Nosampling)}}
+(hyperref)             reference {figure.190}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.190' on input line 295.
+Package hyperref Info: Anchor `subsubsection*.191' on input line 299.
+Package hyperref Info: bookmark on input line 299:
+(hyperref)             thecounter {4.1.4.0}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Hasil Eksperimen dengan
+ Undersampling (Desampling)}
+(hyperref)             reference {subsubsection*.191}
+(hyperref)             toclevel {3}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `table.192' on input line 307.
+Package hyperref Info: bookmark on input line 311:
+(hyperref)             thecounter {4.9}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Detail Performa Model Multi-Class BERT (Desampling)}}
+(hyperref)             reference {table.192}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.192' on input line 311.
+Package hyperref Info: Anchor `page.55' on input line 324.
+ [43
+Package `hyperref' Info: End of reference (link) `table.192', line 307.
+ <./image_training/multiclass/training_history_multiclass_nosampling.png>]
+<image_training/multiclass/training_history_multiclass_desampling.png, id=790, 
+1003.8303pt x 354.123pt>
+File: image_training/multiclass/training_history_multiclass_desampling.png Grap
+hic file (type png)
+<use image_training/multiclass/training_history_multiclass_desampling.png>
+Package pdftex.def Info: image_training/multiclass/training_history_multiclass_
+desampling.png  used on input line 327.
+(pdftex.def)             Requested size: 358.50229pt x 126.46832pt.
+Package hyperref Info: bookmark on input line 328:
+(hyperref)             thecounter {4.8}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Riwayat Pelatihan Model Multi-Class BERT (Desampling)}}
+(hyperref)             reference {figure.193}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.193' on input line 328.
+Package hyperref Info: Anchor `subsubsection*.194' on input line 332.
+Package hyperref Info: bookmark on input line 332:
+(hyperref)             thecounter {4.1.4.0}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Hasil Eksperimen dengan
+ Weighted Loss}
+(hyperref)             reference {subsubsection*.194}
+(hyperref)             toclevel {3}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `table.195' on input line 340.
+Package hyperref Info: bookmark on input line 344:
+(hyperref)             thecounter {4.10}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Detail Performa Model Multi-Class BERT (Weighted Loss)}}
+(hyperref)             reference {table.195}
+(hyperref)             toclevel {0}
+(hyperref)             type {lot}.
+Package hyperref Info: Anchor `table.195' on input line 344.
+Package hyperref Info: Anchor `page.56' on input line 357.
+ [44
+Package `hyperref' Info: End of reference (link) `table.195', line 340.
+ <./image_training/multiclass/training_history_multiclass_desampling.png>]
+<image_training/multiclass/training_history_multiclass_weightedloss.png, id=798
+, 1003.8303pt x 354.123pt>
+File: image_training/multiclass/training_history_multiclass_weightedloss.png Gr
+aphic file (type png)
+<use image_training/multiclass/training_history_multiclass_weightedloss.png>
+Package pdftex.def Info: image_training/multiclass/training_history_multiclass_
+weightedloss.png  used on input line 360.
+(pdftex.def)             Requested size: 358.50229pt x 126.46832pt.
+Package hyperref Info: bookmark on input line 361:
+(hyperref)             thecounter {4.9}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Riwayat Pelatihan Model Multi-Class BERT (Weighted Loss)}}
+(hyperref)             reference {figure.196}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.196' on input line 361.
+Package hyperref Info: Anchor `subsubsection*.197' on input line 365.
+Package hyperref Info: bookmark on input line 365:
+(hyperref)             thecounter {4.1.4.0}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Kesimpulan Skenario 3}
+(hyperref)             reference {subsubsection*.197}
+(hyperref)             toclevel {3}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `subsection.198' on input line 368.
+Package hyperref Info: bookmark on input line 368:
+(hyperref)             thecounter {4.1.5}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Pemilihan Model Final u
+ntuk Implementasi Chatbot}
+(hyperref)             reference {subsection.198}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `page.57' on input line 372.
+ [45 <./image_training/multiclass/training_history_multiclass_weightedloss.png>
+]
+Package hyperref Info: Anchor `section.199' on input line 373.
+Package hyperref Info: bookmark on input line 373:
+(hyperref)             thecounter {4.2}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Analisis Kinerja Model 
+Qwen dan Qwen-BERT}
+(hyperref)             reference {section.199}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `subsection.200' on input line 383.
+Package hyperref Info: bookmark on input line 383:
+(hyperref)             thecounter {4.2.1}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Demografi Partisipan}
+(hyperref)             reference {subsection.200}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `figure.201' on input line 392.
+<../data/demographics.png, id=806, 1063.3326pt x 350.7504pt>
+File: ../data/demographics.png Graphic file (type png)
+<use ../data/demographics.png>
+Package pdftex.def Info: ../data/demographics.png  used on input line 396.
+(pdftex.def)             Requested size: 398.3386pt x 131.39728pt.
+Package hyperref Info: bookmark on input line 397:
+(hyperref)             thecounter {4.10}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Distribusi Demografi Partisipan (Gender, Usia, dan Angkatan
+)}}
+(hyperref)             reference {figure.201}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.201' on input line 397.
+Package hyperref Info: Anchor `page.58' on input line 400.
+ [46
+Package `hyperref' Info: End of reference (link) `figure.201', line 392.
+]
+Package hyperref Info: Anchor `subsection.202' on input line 403.
+Package hyperref Info: bookmark on input line 403:
+(hyperref)             thecounter {4.2.2}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Preferensi Pengguna Sec
+ara Keseluruhan}
+(hyperref)             reference {subsection.202}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `figure.203' on input line 409.
+<../data/overall_preference.png, id=812, 961.6728pt x 350.2686pt>
+File: ../data/overall_preference.png Graphic file (type png)
+<use ../data/overall_preference.png>
+Package pdftex.def Info: ../data/overall_preference.png  used on input line 413
+.
+(pdftex.def)             Requested size: 318.67209pt x 116.07pt.
+Package hyperref Info: bookmark on input line 414:
+(hyperref)             thecounter {4.11}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Distribusi Preferensi Pengguna (Model A vs Model B)}}
+(hyperref)             reference {figure.203}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.203' on input line 414.
+Package hyperref Info: Anchor `subsection.204' on input line 418.
+Package hyperref Info: bookmark on input line 418:
+(hyperref)             thecounter {4.2.3}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Uji Signifikansi Statis
+tik}
+(hyperref)             reference {subsection.204}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `subsubsection*.205' on input line 421.
+Package hyperref Info: bookmark on input line 421:
+(hyperref)             thecounter {4.2.3.0}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Uji Binomial (Interacti
+on-Level)}
+(hyperref)             reference {subsubsection*.205}
+(hyperref)             toclevel {3}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `page.59' on input line 425.
+ [47
+Package `hyperref' Info: End of reference (link) `figure.203', line 409.
+ <../data/demographics.png> <../data/overall_preference.png>]
+Package hyperref Info: Anchor `subsubsection*.206' on input line 428.
+Package hyperref Info: bookmark on input line 428:
+(hyperref)             thecounter {4.2.3.0}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Uji Hipotesis Tingkat P
+engguna (User-Level)}
+(hyperref)             reference {subsubsection*.206}
+(hyperref)             toclevel {3}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `subsubsection*.207' on input line 432.
+Package hyperref Info: bookmark on input line 432:
+(hyperref)             thecounter {4.2.3.0}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Ukuran Efek (Effect Siz
+e)}
+(hyperref)             reference {subsubsection*.207}
+(hyperref)             toclevel {3}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `subsection.208' on input line 435.
+Package hyperref Info: bookmark on input line 435:
+(hyperref)             thecounter {4.2.4}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Analisis Berdasarkan Ka
+tegori Emosi}
+(hyperref)             reference {subsection.208}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Reference (link) `figure.209' on input line 436.
+<../data/emotion_analysis.png, id=820, 1144.7568pt x 423.0204pt>
+File: ../data/emotion_analysis.png Graphic file (type png)
+<use ../data/emotion_analysis.png>
+Package pdftex.def Info: ../data/emotion_analysis.png  used on input line 440.
+(pdftex.def)             Requested size: 398.3386pt x 147.19441pt.
+Package hyperref Info: bookmark on input line 441:
+(hyperref)             thecounter {4.12}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Analisis Preferensi Pengguna Berdasarkan Emosi yang Terdete
+ksi}}
+(hyperref)             reference {figure.209}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.209' on input line 441.
+Package hyperref Info: Anchor `figure.209' on input line 441.
+Package hyperref Info: Anchor `page.60' on input line 447.
+ [48
+Package `hyperref' Info: End of reference (link) `figure.209', line 436.
+ <../data/emotion_analysis.png>]
+Package hyperref Info: Anchor `subsection.210' on input line 452.
+Package hyperref Info: bookmark on input line 452:
+(hyperref)             thecounter {4.2.5}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Analisis Berdasarkan To
+pik Percakapan}
+(hyperref)             reference {subsection.210}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `subsection.211' on input line 460.
+Package hyperref Info: bookmark on input line 460:
+(hyperref)             thecounter {4.2.6}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Konsistensi Preferensi 
+Pengguna}
+(hyperref)             reference {subsection.211}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `subsection.212' on input line 469.
+Package hyperref Info: bookmark on input line 469:
+(hyperref)             thecounter {4.2.7}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Analisis Two-Stage Pipe
+line}
+(hyperref)             reference {subsection.212}
+(hyperref)             toclevel {2}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `page.61' on input line 471.
+ [49]
+Package hyperref Info: Reference (link) `figure.213' on input line 479.
+<../data/comprehensive_analysis.png, id=835, 1430.2233pt x 886.39156pt>
+File: ../data/comprehensive_analysis.png Graphic file (type png)
+<use ../data/comprehensive_analysis.png>
+Package pdftex.def Info: ../data/comprehensive_analysis.png  used on input line
+ 483.
+(pdftex.def)             Requested size: 398.3386pt x 246.86247pt.
+Package hyperref Info: bookmark on input line 484:
+(hyperref)             thecounter {4.13}
+(hyperref)             text {\protect \numberline {\csname the\@captype \endcsn
+ame }{\ignorespaces Ringkasan Analisis Komprehensif Eksperimen A/B Testing}}
+(hyperref)             reference {figure.213}
+(hyperref)             toclevel {0}
+(hyperref)             type {lof}.
+Package hyperref Info: Anchor `figure.213' on input line 484.
+)
+Package hyperref Info: Anchor `page.62' on input line 171.
+ [50
+Package `hyperref' Info: End of reference (link) `figure.213', line 479.
+ <../data/comprehensive_analysis.png>]
+\openout2 = `Kesimpulan-Dan-Saran.aux'.
+
+
+(Kesimpulan-Dan-Saran.tex
+Package hyperref Info: Anchor `chapter.214' on input line 1.
+
+Bab V.
+Package hyperref Info: bookmark on input line 1:
+(hyperref)             thecounter {V}
+(hyperref)             text {\protect \numberline {\thechapter }Kesimpulan dan 
+Saran}
+(hyperref)             reference {chapter.214}
+(hyperref)             toclevel {0}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `section.215' on input line 3.
+Package hyperref Info: bookmark on input line 3:
+(hyperref)             thecounter {5.1}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Kesimpulan}
+(hyperref)             reference {section.215}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `section.216' on input line 12.
+Package hyperref Info: bookmark on input line 12:
+(hyperref)             thecounter {5.2}
+(hyperref)             text {\ifttl@toclabel \ttl@a \fi Saran}
+(hyperref)             reference {section.216}
+(hyperref)             toclevel {1}
+(hyperref)             type {toc}.
+Package hyperref Info: Anchor `page.63' on input line 15.
+[51
+
+
+
+
+])
+Package hyperref Info: Anchor `page.64' on input line 173.
+ [52]
+Package hyperref Info: bookmark on input line 184:
+(hyperref)             thecounter {V}
+(hyperref)             text {Daftar Pustaka}
+(hyperref)             reference {section.216}
+(hyperref)             toclevel {0}
+(hyperref)             type {toc}.
+ (main.bbl
+Package hyperref Info: Anchor `chapter*.217' on input line 2.
+Package hyperref Info: Anchor `cite.devlin2019bert' on input line 24.
+Package hyperref Info: Anchor `cite.vaswani2017attention' on input line 31.
+Package hyperref Info: Anchor `cite.datareportal2024indonesia' on input line 36
+.
+Package hyperref Info: Anchor `cite.el2020towards' on input line 42.
+Package hyperref Info: Anchor `cite.ashtar2024affect' on input line 50.
+Package hyperref Info: Anchor `cite.schwarz2012feelings' on input line 56.
+Package hyperref Info: Anchor `cite.albu2022emotion' on input line 60.
+Package hyperref Info: Anchor `cite.cheng2024emotion' on input line 64.
+Package hyperref Info: Anchor `cite.hosseini2024efficient' on input line 70.
+Package hyperref Info: Anchor `page.65' on input line 75.
+ [53
+
+
+
+
+Package `hyperref' Info: End of reference (link) `figure.213', line 479.
+]
+Package hyperref Info: Anchor `cite.zhang2024llama' on input line 76.
+Package hyperref Info: Anchor `cite.saputra2025prediksi' on input line 82.
+Package hyperref Info: Anchor `cite.basbeth2024klasifikasi' on input line 88.
+Package hyperref Info: Anchor `cite.magister2024way' on input line 93.
+Package hyperref Info: Anchor `cite.thorat2020review' on input line 98.
+Package hyperref Info: Anchor `cite.suta2020overview' on input line 103.
+Package hyperref Info: Anchor `cite.kazi2023leveraging' on input line 108.
+Package hyperref Info: Anchor `cite.podkorytov2020effects' on input line 115.
+Package hyperref Info: Anchor `cite.uribe2022fine' on input line 121.
+Package hyperref Info: Anchor `cite.ramakrishnan2025improving' on input line 12
+7.
+Package hyperref Info: Anchor `page.66' on input line 132.
+ [54]
+Package hyperref Info: Anchor `cite.soujanya2023comparative' on input line 132.
+
+Package hyperref Info: Anchor `cite.sindhu2024evolution' on input line 139.
+Package hyperref Info: Anchor `cite.chen2024research' on input line 145.
+Package hyperref Info: Anchor `cite.singh2024building' on input line 151.
+Package hyperref Info: Anchor `cite.h2024technical' on input line 155.
+Package hyperref Info: Anchor `cite.martinez2021identification' on input line 1
+61.
+Package hyperref Info: Anchor `cite.wang2019perceptual' on input line 167.
+Package hyperref Info: Anchor `cite.burke2017there' on input line 172.
+Package hyperref Info: Anchor `cite.xie2022brain' on input line 177.
+Package hyperref Info: Anchor `cite.hennenlotter2006partly' on input line 183.
+Package hyperref Info: Anchor `page.67' on input line 187.
+ [55]
+Package hyperref Info: Anchor `cite.strachan2017psychological' on input line 18
+8.
+Package hyperref Info: Anchor `cite.zhang2024performance' on input line 192.
+Package hyperref Info: Anchor `cite.van1979information' on input line 199.
+Package hyperref Info: Anchor `cite.sokolova2009systematic' on input line 204.
+Package hyperref Info: Anchor `cite.watanabe2017automated' on input line 209.
+Package hyperref Info: Anchor `cite.hoffmann2024b' on input line 215.
+Package hyperref Info: Anchor `cite.kohavi2007practical' on input line 221.
+Package hyperref Info: Anchor `cite.chow2017sample' on input line 227.
+Package hyperref Info: Anchor `cite.kohavi2015online' on input line 232.
+Package hyperref Info: Anchor `cite.cohen2013statistical' on input line 236.
+Package hyperref Info: Anchor `cite.loshchilov2017decoupled' on input line 240.
+
+)
+Package hyperref Info: Anchor `page.68' on input line 193.
+ [56]
+Package hyperref Info: bookmark on input line 194:
+(hyperref)             thecounter {V}
+(hyperref)             text {Lampiran}
+(hyperref)             reference {chapter*.217}
+(hyperref)             toclevel {0}
+(hyperref)             type {toc}.
+\openout2 = `Lampiran.aux'.
+
+ (Lampiran.tex
+Package hyperref Info: Anchor `chapter*.218' on input line 1.
+)
+Package hyperref Info: Anchor `page.69' on input line 195.
+ [57
+
+
+
+] (main.aux
+(Cover.aux) (Lembar-Pengesahan.aux) (lembar-orisinalitas.aux) (Abstrak-Indo.aux
+) (Abstrak-English.aux) (kata-pengantar.aux) (Pendahuluan.aux)
+(Kajian-Pustaka.aux) (Metodologi.aux) (Hasil-Percobaan.aux)
+(Kesimpulan-Dan-Saran.aux) (Lampiran.aux))
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-11-06>
+ ***********
+
+
+LaTeX Font Warning: Size substitutions with differences
+(Font)              up to 1.28pt have occurred.
+
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 26397 strings out of 467871
+ 500882 string characters out of 5418376
+ 909185 words of memory out of 5000000
+ 54415 multiletter control sequences out of 15000+600000
+ 635702 words of font info for 69 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 84i,13n,94p,1769b,699s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\farre\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm
+1200.pk><C:/Users/farre/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfon
+ts/cm/cmbx12.pfb><C:/Users/farre/AppData/Local/Programs/MiKTeX/fonts/type1/publ
+ic/amsfonts/cm/cmbxti10.pfb><C:/Users/farre/AppData/Local/Programs/MiKTeX/fonts
+/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/farre/AppData/Local/Programs/MiK
+TeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/farre/AppData/Local/Pro
+grams/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/farre/AppData/L
+ocal/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/farre/A
+ppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users
+/farre/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C
+:/Users/farre/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy
+10.pfb><C:/Users/farre/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfont
+s/cm/cmsy8.pfb><C:/Users/farre/AppData/Local/Programs/MiKTeX/fonts/type1/public
+/amsfonts/cm/cmti12.pfb><C:/Users/farre/AppData/Local/Programs/MiKTeX/fonts/typ
+e1/public/amsfonts/cm/cmtt12.pfb>
+Output written on main.pdf (69 pages, 9135510 bytes).
+PDF statistics:
+ 1218 PDF objects out of 1440 (max. 8388607)
+ 330 named destinations out of 1000 (max. 500000)
+ 737 words of extra memory for PDF output out of 10000 (max. 10000000)
+

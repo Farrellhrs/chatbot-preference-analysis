@@ -1,0 +1,34 @@
+\babel@toc {bahasa}{}\relax 
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {2.1}{\ignorespaces Arsitektur BERT \cite {devlin2019bert}}}{8}{figure.51}%
+\contentsline {figure}{\numberline {2.2}{\ignorespaces Arsitektur Transformer \cite {vaswani2017attention}}}{10}{figure.62}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Distribusi jumlah label emosi per teks dalam dataset GoEmotions}}{17}{figure.96}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Distribusi jumlah data berdasarkan kategori sentimen}}{18}{figure.98}%
+\contentsline {figure}{\numberline {3.3}{\ignorespaces Distribusi jumlah emosi berdasarkan sentimen dalam dataset GoEmotions}}{19}{figure.100}%
+\contentsline {figure}{\numberline {3.4}{\ignorespaces Klasterisasi kelas emosi berdasarkan sentimen menggunakan dendrogram}}{20}{figure.102}%
+\contentsline {figure}{\numberline {3.5}{\ignorespaces Distribusi kelas emosi setelah dimapping ke 6 emosi dasar Ekman}}{21}{figure.104}%
+\contentsline {figure}{\numberline {3.6}{\ignorespaces \textit {Joy}}}{22}{figure.106}%
+\contentsline {figure}{\numberline {3.7}{\ignorespaces \textit {Anger}}}{22}{figure.107}%
+\contentsline {figure}{\numberline {3.8}{\ignorespaces \textit {Sadness}}}{22}{figure.108}%
+\contentsline {figure}{\numberline {3.9}{\ignorespaces \textit {Fear}}}{22}{figure.109}%
+\contentsline {figure}{\numberline {3.10}{\ignorespaces \textit {Disgust}}}{22}{figure.110}%
+\contentsline {figure}{\numberline {3.11}{\ignorespaces \textit {Surprise}}}{22}{figure.111}%
+\contentsline {figure}{\numberline {3.12}{\ignorespaces \textit {Wordcloud} untuk masing-masing kelas emosi Ekman}}{22}{figure.112}%
+\contentsline {figure}{\numberline {3.13}{\ignorespaces Gambaran umum sistem yang dikembangkan}}{23}{figure.117}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Riwayat Pelatihan Model BERT Binary (Nosampling)}}{34}{figure.168}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Riwayat Pelatihan Model BERT Binary (Desampling)}}{35}{figure.171}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Riwayat Pelatihan Model BERT Binary (Weighted Loss)}}{37}{figure.174}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Riwayat Pelatihan Model Multi-Label BERT (Nosampling)}}{39}{figure.179}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces Riwayat Pelatihan Model Multi-Label BERT (Desampling)}}{40}{figure.182}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces Riwayat Pelatihan Model Multi-Label BERT (Weighted Loss)}}{41}{figure.185}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces Riwayat Pelatihan Model Multi-Class BERT (Nosampling)}}{43}{figure.190}%
+\contentsline {figure}{\numberline {4.8}{\ignorespaces Riwayat Pelatihan Model Multi-Class BERT (Desampling)}}{44}{figure.193}%
+\contentsline {figure}{\numberline {4.9}{\ignorespaces Riwayat Pelatihan Model Multi-Class BERT (Weighted Loss)}}{45}{figure.196}%
+\contentsline {figure}{\numberline {4.10}{\ignorespaces Distribusi Demografi Partisipan (Gender, Usia, dan Angkatan)}}{47}{figure.201}%
+\contentsline {figure}{\numberline {4.11}{\ignorespaces Distribusi Preferensi Pengguna (Model A vs Model B)}}{47}{figure.203}%
+\contentsline {figure}{\numberline {4.12}{\ignorespaces Analisis Preferensi Pengguna Berdasarkan Emosi yang Terdeteksi}}{48}{figure.209}%
+\contentsline {figure}{\numberline {4.13}{\ignorespaces Ringkasan Analisis Komprehensif Eksperimen A/B Testing}}{50}{figure.213}%
+\addvspace {10\p@ }
